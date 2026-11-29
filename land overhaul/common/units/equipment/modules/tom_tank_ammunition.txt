@@ -128,7 +128,6 @@ equipment_modules = {
 	tank_smoke = {
 		abbreviation = "tsmo"
 		category = tank_ammo
-		gui_category = tank_medium_ammo
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
