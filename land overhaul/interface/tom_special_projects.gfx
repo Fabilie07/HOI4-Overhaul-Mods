@@ -11,6 +11,11 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+		name = "GFX_sp_land_oscillating_turret"
+		texturefile = "gfx/interface/special_project/project_icons/sp_land_oscillating_turret.dds"
+	}
+	
+	SpriteType = {
 		name = "GFX_sp_land_rocket_mortars"
 		texturefile = "gfx/interface/special_project/project_icons/sp_land_rocket_mortars.dds"
 	}

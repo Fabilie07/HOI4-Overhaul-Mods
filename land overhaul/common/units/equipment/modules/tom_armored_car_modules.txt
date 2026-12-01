@@ -27,6 +27,25 @@ equipment_modules = {
 		xp_cost = 1
 		dismantle_cost_ic = 0.5
 	}
+	
+	ac_oscillating_turret = {
+		abbreviation = "ac2m"
+		category = ac_turret_type
+		sfx = sfx_ui_sd_module_turret
+
+		add_stats = {
+			build_cost_ic = 1.5
+			breakthrough = 6
+			defense = 2
+		}
+		allowed_module_categories = {
+			ac_main_armament_slot = {
+				ac_large_main_armament
+			}
+		}
+		xp_cost = 1
+		dismantle_cost_ic = 0.5
+	}
 
 	ac_open_top_turret = {
 		abbreviation = "acot"

@@ -4,6 +4,8 @@
  sp_land_two_plane_stabilizer_desc:0 "Compensating for the tank turning means adding complex mechanisation to the turret drive, but it greatly improves the tank's ability to fire on the move."
  sp_land_night_vision:0 "Vehicle-Mounted Night Vision Equipment"
  sp_land_night_vision_desc:0 "Using infrared light and cameras, tanks can be fitted with spotlights invisble to the enemy."
+ sp_land_oscillating_turret:0 "Oscillating Turret"
+ sp_land_oscillating_turret_desc:0 "Instead of elevating and depressing the gun inside a turret, the turret itself moves. This creates additional room for movement and cannon size."
  sp_land_rocket_mortars:0 "Rocket Mortars"
  sp_land_rocket_mortars_desc:0 "Rocket-propelled projectiles are slow and have little range, but they can carry devastating amounts of explosives. They are excellent at destroying fortifications and the like."
  sp_land_amphibious_tank:0 "Amphibious Tank"

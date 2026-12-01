@@ -112,6 +112,93 @@ sp_land_night_vision = {
 	}
 }
 
+sp_land_oscillating_turret = {
+	specialization = specialization_land
+
+	project_tags = sp_tag_tank
+
+	ai_will_do = {
+		base = 1
+	}
+
+	allowed = {
+		has_dlc = "No Step Back"
+	}
+	
+	available = {
+		FROM = {
+			has_tech = advanced_light_tank_chassis
+		}
+	}
+
+	breakthrough_cost = {
+		specialization_land = 1
+	}
+	
+	resource_cost = {
+		resources = {
+			steel = 8
+		}
+	}
+	
+	prototype_time = sp_time.prototype.short
+
+	complexity = sp_complexity.medium
+	
+	project_output = {
+		enable_equipment_modules = {
+			tank_light_oscillating_tank_turret
+			tank_heavy_oscillating_tank_turret
+			
+			ac_oscillating_turret
+		}
+		
+		sub_unit_bonus = {
+			armored_car = {
+				hills = {
+					attack = 0.05
+				}
+			}
+			light_armor = {
+				hills = {
+					attack = 0.05
+				}
+			}
+			medium_armor = {
+				hills = {
+					attack = 0.05
+				}
+			}
+			heavy_armor = {
+				hills = {
+					attack = 0.05
+				}
+			}
+			modern_armor = {
+				hills = {
+					attack = 0.05
+				}
+			}
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_land_generic_reward_scientist_xp_1
+		sp_land_generic_reward_scientist_xp_2
+		sp_land_generic_reward_scientist_xp_3
+		sp_land_generic_reward_army_xp_1
+		sp_land_generic_reward_army_xp_2
+		sp_land_generic_reward_army_xp_3
+		sp_land_generic_reward_major_progress_1
+		sp_land_generic_reward_major_progress_2
+		sp_land_generic_reward_major_progress_3
+		sp_land_generic_reward_test_failure_1
+		sp_land_generic_reward_test_failure_2
+		sp_land_generic_reward_test_failure_3
+		sp_land_generic_reward_resource_scarcity
+	}
+}
+
 sp_land_rocket_mortars = {
 	specialization = specialization_land
 

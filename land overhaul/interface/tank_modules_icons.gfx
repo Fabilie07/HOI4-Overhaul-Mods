@@ -225,6 +225,12 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_machine_gun_4x.dds"
 		legacy_lazy_load = no
 	}
+	
+	spriteType = {
+		name = "GFX_EMI_tank_heavy_oscillating_tank_turret"
+		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_oscillating_turret.dds"
+		legacy_lazy_load = no
+	}
 
 	spriteType = {
 		name = "GFX_EMI_tank_heavy_three_man_tank_turret"
@@ -271,6 +277,12 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_tank_light_fixed_superstructure_turret"
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_light_fixed_superstructure.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_EMI_tank_light_oscillating_tank_turret"
+		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_oscillating_turret.dds"
 		legacy_lazy_load = no
 	}
 
@@ -804,6 +816,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EMI_ac_open_top_turret"
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_light_open_top_turret.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_ac_oscillating_turret"
+		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_oscillating_turret.dds"
 		legacy_lazy_load = no
 	}
 	spriteType = {
