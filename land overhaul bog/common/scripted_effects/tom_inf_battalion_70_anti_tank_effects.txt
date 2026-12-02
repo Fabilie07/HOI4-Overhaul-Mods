@@ -1,0 +1,296 @@
+
+tom_inf_bat_startup_effect_anti_tank = {
+	# Set anti_tank Battalion Arrays to Start Values
+	resize_array = { tom_inf_bat_anti_tank_base_stats_array = 11 }
+	resize_array = { tom_inf_bat_anti_tank_combat_stats_array = 11 }
+	resize_array = { tom_inf_bat_anti_tank_equipment_stats_array_1 = 2 }
+	add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_type = token:anti_tank_equipment }
+	add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_count = 36 }
+	add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_type = token:tom_inf_horse }
+	add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_count = 36 }
+	
+	add_to_array = { tom_inf_bat_anti_tank_companies_array = 70 }
+	add_to_array = { tom_inf_bat_anti_tank_companies_array = 79 }
+	
+	# Company IDs
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 70 }
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 70 }
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 70 }
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_company_array = 0 }
+	
+	# Platoon IDs
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 7000 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_anti_tank_platoon_array = 0 }
+	
+	set_variable = { tom_inf_bat_anti_tank_70_count = 3 }
+	set_variable = { tom_inf_bat_anti_tank_79_count = 0 }
+	
+	set_variable = { tom_inf_bat_anti_tank_7000_count = 9 }
+	set_variable = { tom_inf_bat_anti_tank_1001_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1002_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1003_count = 0 }
+	
+	set_variable = { tom_inf_bat_anti_tank_1220_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1221_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1222_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1230_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_1240_count = 0 }
+	set_variable = { tom_inf_bat_anti_tank_3850_count = 0 }
+	
+	
+	set_variable = { tom_inf_bat_anti_tank_70_max = 4 }
+	set_variable = { tom_inf_bat_anti_tank_79_max = 1 }
+	
+	set_variable = { tom_inf_bat_anti_tank_7000_max = 16 }
+	set_variable = { tom_inf_bat_anti_tank_1001_max = 4 }
+	set_variable = { tom_inf_bat_anti_tank_1002_max = 4 }
+	set_variable = { tom_inf_bat_anti_tank_1003_max = 4 }
+	
+	set_variable = { tom_inf_bat_anti_tank_7000_min = 4 }
+	
+	set_variable = { tom_inf_bat_anti_tank_platoon_count_org = 9 }
+}
+
+
+tom_inf_bat_open_designer_anti_tank_effect = {
+	for_each_loop = {
+		array = tom_inf_battalion_anti_tank_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_anti_tank_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_platoon_array = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_base_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_base_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_combat_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_combat_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_equipment_stats_array_1
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_1 = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_equipment_stats_array_2_type
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_needed = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_terrain_bonus_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_bonus_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_terrain_movement_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_movement_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_terrain_attack_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_attack_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_anti_tank_terrain_defense_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_defense_array = temp_v }
+	}
+	
+	tom_inf_bat_open_subunit_counts_anti_tank_effect = yes	
+}
+
+tom_inf_bat_open_subunit_counts_anti_tank_effect = {
+	set_variable = { tom_inf_bat_popup_70_count = tom_inf_bat_anti_tank_70_count }
+	set_variable = { tom_inf_bat_popup_79_count = tom_inf_bat_anti_tank_79_count }
+	
+	set_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_anti_tank_7000_count }
+	set_variable = { tom_inf_bat_popup_1001_count = tom_inf_bat_anti_tank_1001_count }
+	set_variable = { tom_inf_bat_popup_1002_count = tom_inf_bat_anti_tank_1002_count }
+	set_variable = { tom_inf_bat_popup_1003_count = tom_inf_bat_anti_tank_1003_count }
+	
+	set_variable = { tom_inf_bat_popup_1220_count = tom_inf_bat_anti_tank_1220_count }
+	set_variable = { tom_inf_bat_popup_1221_count = tom_inf_bat_anti_tank_1221_count }
+	set_variable = { tom_inf_bat_popup_1222_count = tom_inf_bat_anti_tank_1222_count }
+	set_variable = { tom_inf_bat_popup_1230_count = tom_inf_bat_anti_tank_1230_count }
+	set_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_anti_tank_1240_count }
+	set_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_anti_tank_3850_count }
+	
+	
+	set_variable = { tom_inf_bat_popup_70_max = tom_inf_bat_anti_tank_70_max }
+	set_variable = { tom_inf_bat_popup_79_max = tom_inf_bat_anti_tank_79_max }
+	
+	set_variable = { tom_inf_bat_popup_7000_max = tom_inf_bat_anti_tank_7000_max }
+	set_variable = { tom_inf_bat_popup_1001_max = tom_inf_bat_anti_tank_1001_max }
+	set_variable = { tom_inf_bat_popup_1002_max = tom_inf_bat_anti_tank_1002_max }
+	set_variable = { tom_inf_bat_popup_1003_max = tom_inf_bat_anti_tank_1003_max }
+	
+	set_variable = { tom_inf_bat_popup_7000_min = tom_inf_bat_anti_tank_7000_min }
+}
+
+
+tom_inf_bat_save_designer_anti_tank_effect = {
+	if = {
+		limit = {
+			OR = {
+				tom_inf_save_button_increase_anti_tank_trigger = yes
+				tom_inf_save_button_decrease_anti_tank_trigger = yes
+			}
+		}
+		tom_inf_bat_add_effect_anti_tank = yes
+		tom_inf_bat_remove_effect_anti_tank = yes
+		
+		if = {
+			limit = {
+				check_variable = { tom_inf_bat_popup_platoon_count_org > tom_inf_bat_anti_tank_platoon_count_org }
+			}
+			tom_inf_bat_increase_platoon_org_anti_tank = yes
+		}
+		else_if = {
+			limit = {
+				check_variable = { tom_inf_bat_popup_platoon_count_org < tom_inf_bat_anti_tank_platoon_count_org }
+			}
+			tom_inf_bat_decrease_platoon_org_anti_tank = yes
+		}
+		
+		clear_array = tom_inf_bat_anti_tank_base_stats_array
+		clear_array = tom_inf_bat_anti_tank_combat_stats_array
+		clear_array = tom_inf_bat_anti_tank_equipment_stats_array_1
+		clear_array = tom_inf_bat_anti_tank_equipment_stats_array_2_type
+		clear_array = tom_inf_bat_anti_tank_equipment_stats_array_2_count
+		
+		clear_array = tom_inf_bat_anti_tank_terrain_bonus_array
+		clear_array = tom_inf_bat_anti_tank_terrain_movement_array
+		clear_array = tom_inf_bat_anti_tank_terrain_attack_array
+		clear_array = tom_inf_bat_anti_tank_terrain_defense_array
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_base_stats_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_base_stats_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_combat_stats_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_combat_stats_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_1
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_1 = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_type = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_count
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_equipment_stats_array_2_count = temp_v }
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_bonus_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_terrain_bonus_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_movement_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_terrain_movement_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_attack_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_terrain_attack_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_defense_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_anti_tank_terrain_defense_array = temp_v }
+		}
+	}
+	
+	clear_array = tom_inf_battalion_anti_tank_company_array
+	clear_array = tom_inf_battalion_anti_tank_platoon_array
+	
+	for_each_loop = {
+		array = tom_inf_battalion_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_anti_tank_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_anti_tank_platoon_array = temp_v }
+	}
+	
+	set_variable = { tom_inf_bat_anti_tank_70_count = tom_inf_bat_popup_70_count }
+	set_variable = { tom_inf_bat_anti_tank_79_count = tom_inf_bat_popup_79_count }
+	
+	set_variable = { tom_inf_bat_anti_tank_7000_count = tom_inf_bat_popup_7000_count }
+	set_variable = { tom_inf_bat_anti_tank_1001_count = tom_inf_bat_popup_1001_count }
+	set_variable = { tom_inf_bat_anti_tank_1002_count = tom_inf_bat_popup_1002_count }
+	set_variable = { tom_inf_bat_anti_tank_1003_count = tom_inf_bat_popup_1003_count }
+	
+	set_variable = { tom_inf_bat_anti_tank_1220_count = tom_inf_bat_popup_1220_count }
+	set_variable = { tom_inf_bat_anti_tank_1221_count = tom_inf_bat_popup_1221_count }
+	set_variable = { tom_inf_bat_anti_tank_1222_count = tom_inf_bat_popup_1222_count }
+	set_variable = { tom_inf_bat_anti_tank_1230_count = tom_inf_bat_popup_1230_count }
+	set_variable = { tom_inf_bat_anti_tank_1240_count = tom_inf_bat_popup_1240_count }
+	set_variable = { tom_inf_bat_anti_tank_3850_count = tom_inf_bat_popup_3850_count }
+}

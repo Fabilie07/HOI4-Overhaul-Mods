@@ -14,12 +14,7 @@ technologies = {
 				tom_inf_horse = 20
 			}
 		}
-
-		anti_tank_brigade = {
-			need = {
-				tom_inf_horse = 36
-			}
-		}
+		
 		anti_air_brigade = {
 			need = {
 				tom_inf_horse = 36

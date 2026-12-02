@@ -187,6 +187,12 @@ tom_inf_save_button_instant_click_trigger = {
 		}
 		tom_inf_save_button_instant_click_modern_spg_trigger = yes
 	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		tom_inf_save_button_instant_click_anti_tank_trigger = yes
+	}
 }
 
 tom_inf_battalion_minimum_size_trigger = {
@@ -376,6 +382,12 @@ tom_inf_battalion_minimum_size_trigger = {
 		}
 		check_variable = { tom_inf_bat_popup_6600_count > 5 }
 	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		check_variable = { tom_inf_bat_popup_7000_count > 3 }
+	}
 }
 
 tom_inf_save_button_increase_trigger = {
@@ -559,6 +571,12 @@ tom_inf_save_button_increase_trigger = {
 			has_country_flag = tom_inf_bat_current_modern_spg
 		}
 		tom_inf_save_button_increase_modern_spg_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		tom_inf_save_button_increase_anti_tank_trigger = yes
 	}
 }
 
@@ -749,6 +767,12 @@ tom_inf_save_button_decrease_trigger = {
 			has_country_flag = tom_inf_bat_current_modern_spg
 		}
 		tom_inf_save_button_decrease_modern_spg_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		tom_inf_save_button_decrease_anti_tank_trigger = yes
 	}
 }
 
@@ -1127,6 +1151,24 @@ tom_inf_company_icon_trigger = {
 			}
 		}
 		set_temp_variable = { company_icon_frame = 60 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 70 }
+				check_variable = { v = 70 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 11 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 79 }
+				check_variable = { v = 79 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 15 }
 	}
 	else_if = {
 		limit = {
@@ -1794,6 +1836,15 @@ tom_inf_platoon_icon_trigger = {
 			}
 		}
 		set_temp_variable = { platoon_icon_frame = 60 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 7000 }
+				check_variable = { v = 7000 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 11 }
 	}
 	else_if = {
 		limit = {

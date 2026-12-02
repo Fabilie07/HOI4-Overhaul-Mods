@@ -1,0 +1,54 @@
+tom_inf_save_button_instant_click_anti_tank_trigger = {
+	check_variable = { tom_inf_bat_popup_70_count = tom_inf_bat_anti_tank_70_count }
+	check_variable = { tom_inf_bat_popup_79_count = tom_inf_bat_anti_tank_79_count }
+	
+	check_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_anti_tank_7000_count }
+	check_variable = { tom_inf_bat_popup_1001_count = tom_inf_bat_anti_tank_1001_count }
+	check_variable = { tom_inf_bat_popup_1002_count = tom_inf_bat_anti_tank_1002_count }
+	check_variable = { tom_inf_bat_popup_1003_count = tom_inf_bat_anti_tank_1003_count }
+	
+	check_variable = { tom_inf_bat_popup_1220_count = tom_inf_bat_anti_tank_1220_count }
+	check_variable = { tom_inf_bat_popup_1221_count = tom_inf_bat_anti_tank_1221_count }
+	check_variable = { tom_inf_bat_popup_1222_count = tom_inf_bat_anti_tank_1222_count }
+	check_variable = { tom_inf_bat_popup_1230_count = tom_inf_bat_anti_tank_1230_count }
+	check_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_anti_tank_1240_count }
+	check_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_anti_tank_3850_count }
+}
+
+tom_inf_save_button_increase_anti_tank_trigger = {
+	OR = {
+		check_variable = { tom_inf_bat_popup_70_count > tom_inf_bat_anti_tank_70_count }
+		check_variable = { tom_inf_bat_popup_79_count > tom_inf_bat_anti_tank_79_count }
+
+		check_variable = { tom_inf_bat_popup_7000_count > tom_inf_bat_anti_tank_7000_count }
+		check_variable = { tom_inf_bat_popup_1001_count > tom_inf_bat_anti_tank_1001_count }
+		check_variable = { tom_inf_bat_popup_1002_count > tom_inf_bat_anti_tank_1002_count }
+		check_variable = { tom_inf_bat_popup_1003_count > tom_inf_bat_anti_tank_1003_count }
+		
+		check_variable = { tom_inf_bat_popup_1220_count > tom_inf_bat_anti_tank_1220_count }
+		check_variable = { tom_inf_bat_popup_1221_count > tom_inf_bat_anti_tank_1221_count }
+		check_variable = { tom_inf_bat_popup_1222_count > tom_inf_bat_anti_tank_1222_count }
+		check_variable = { tom_inf_bat_popup_1230_count > tom_inf_bat_anti_tank_1230_count }
+		check_variable = { tom_inf_bat_popup_1240_count > tom_inf_bat_anti_tank_1240_count }
+		check_variable = { tom_inf_bat_popup_3850_count > tom_inf_bat_anti_tank_3850_count }
+	}
+}
+
+tom_inf_save_button_decrease_anti_tank_trigger = {
+	OR = {
+		check_variable = { tom_inf_bat_popup_70_count < tom_inf_bat_anti_tank_70_count }
+		check_variable = { tom_inf_bat_popup_79_count < tom_inf_bat_anti_tank_79_count }
+
+		check_variable = { tom_inf_bat_popup_7000_count < tom_inf_bat_anti_tank_7000_count }
+		check_variable = { tom_inf_bat_popup_1001_count < tom_inf_bat_anti_tank_1001_count }
+		check_variable = { tom_inf_bat_popup_1002_count < tom_inf_bat_anti_tank_1002_count }
+		check_variable = { tom_inf_bat_popup_1003_count < tom_inf_bat_anti_tank_1003_count }
+		
+		check_variable = { tom_inf_bat_popup_1220_count < tom_inf_bat_anti_tank_1220_count }
+		check_variable = { tom_inf_bat_popup_1221_count < tom_inf_bat_anti_tank_1221_count }
+		check_variable = { tom_inf_bat_popup_1222_count < tom_inf_bat_anti_tank_1222_count }
+		check_variable = { tom_inf_bat_popup_1230_count < tom_inf_bat_anti_tank_1230_count }
+		check_variable = { tom_inf_bat_popup_1240_count < tom_inf_bat_anti_tank_1240_count }
+		check_variable = { tom_inf_bat_popup_3850_count < tom_inf_bat_anti_tank_3850_count }
+	}
+}

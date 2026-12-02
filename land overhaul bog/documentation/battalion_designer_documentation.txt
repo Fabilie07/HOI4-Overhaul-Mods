@@ -114,6 +114,7 @@ COMPANY IDs:
 75: Medium Tank Destroyer
 76: Heavy Tank Destroyer
 77: Modern Tank Destroyer
+79: Anti Tank Service
 
 80: Anti Air
 81: Motorized Anti Air

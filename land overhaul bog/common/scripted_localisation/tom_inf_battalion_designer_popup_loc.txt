@@ -323,6 +323,12 @@ defined_text = {
 		}
 		localization_key = modern_sp_artillery_brigade
 	}
+	text = {
+		trigger = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		localization_key = anti_tank_brigade
+	}
 }
 
 defined_text = {
@@ -744,6 +750,12 @@ defined_text = {
 		localization_key = "Modern SPG"
 	}
 	text = {
+		trigger = {
+			has_country_flag = tom_inf_bat_current_anti_tank
+		}
+		localization_key = "Anti Tank"
+	}
+	text = {
 		localization_key = "Error"
 	}
 }
@@ -990,6 +1002,18 @@ defined_text = {
 			check_variable = { v = 66 }
 		}
 		localization_key = tom_inf_company_66
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 70 }
+		}
+		localization_key = tom_inf_company_70
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 79 }
+		}
+		localization_key = tom_inf_company_79
 	}
 	text = {
 		trigger = {
@@ -1453,6 +1477,12 @@ defined_text = {
 		}
 		localization_key = tom_inf_platoon_6600
 	}
+	text = {
+		trigger = {
+			check_variable = { v = 7000 }
+		}
+		localization_key = tom_inf_platoon_7000
+	}
 }
 
 
@@ -1704,6 +1734,18 @@ defined_text = {
 			check_variable = { v = 66 }
 		}
 		localization_key = tom_inf_company_66_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 70 }
+		}
+		localization_key = tom_inf_company_70_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 79 }
+		}
+		localization_key = tom_inf_company_79_desc
 	}
 	text = {
 		trigger = {
@@ -2166,6 +2208,12 @@ defined_text = {
 			check_variable = { v = 6600 }
 		}
 		localization_key = tom_inf_platoon_6600_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 7000 }
+		}
+		localization_key = tom_inf_platoon_7000_desc
 	}
 }
 
@@ -2718,5 +2766,11 @@ defined_text = {
 			check_variable = { v = 6600 }
 		}
 		localization_key = tom_inf_platoon_6600_stats
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 7000 }
+		}
+		localization_key = tom_inf_platoon_7000_stats
 	}
 }
