@@ -8,6 +8,7 @@ mechanized_equipment
 amphibious_mechanized_equipment
 super_heavy_artillery_equipment
 rocket_artillery_equipment
+motorized_rocket_equipment
 lmg_chassis
 mmg_chassis
 hmg_chassis
@@ -17,6 +18,14 @@ at_rifle_chassis
 at_rocket_chassis
 radio_equipment
 modern_tank_chassis
+light_tank_artillery_chassis
+medium_tank_artillery_chassis
+heavy_tank_artillery_chassis
+modern_tank_artillery_chassis
+light_tank_destroyer_chassis
+medium_tank_destroyer_chassis
+heavy_tank_destroyer_chassis
+modern_tank_destroyer_chassis
 
 militia
 irregular_infantry
@@ -33,3 +42,14 @@ light_armor
 medium_armor
 modern_armor
 armored_car
+artillery_brigade
+mot_artillery_brigade
+rocket_artillery_brigade
+mot_rocket_artillery_brigade
+motorized_rocket_brigade
+anti_tank_brigade
+mot_anti_tank_brigade
+light_tank_destroyer_brigade
+medium_tank_destroyer_brigade
+heavy_tank_destroyer_brigade
+modern_tank_destroyer_brigade

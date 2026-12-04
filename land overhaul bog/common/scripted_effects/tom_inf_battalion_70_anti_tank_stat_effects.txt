@@ -9,9 +9,11 @@ tom_inf_bat_add_effect_anti_tank = {
 		add_unit_bonus = {
 			anti_tank_brigade = {
 				max_strength = 0.2
+				max_organisation = 1.5
 				hard_attack = 0.05
 				need = {
 					anti_tank_equipment = 4
+					tom_inf_horse = 4
 				}
 			}
 		}
@@ -240,16 +242,18 @@ tom_inf_bat_add_effect_anti_tank = {
 
 tom_inf_bat_remove_effect_anti_tank = {
 	### PLATOONS
-	# Rifle
+	# Anti Tank
 	set_temp_variable = { platoon_difference = tom_inf_bat_anti_tank_7000_count }
 	while_loop_effect = {
 		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_7000_count } }
 		add_unit_bonus = {
 			anti_tank_brigade = {
 				max_strength = -0.2
+				max_organisation = -1.5
 				hard_attack = -0.05
 				need = {
 					anti_tank_equipment = -4
+					tom_inf_horse = -4
 				}
 			}
 		}

@@ -1,0 +1,284 @@
+
+tom_inf_bat_startup_effect_heavy_tank_destroyer = {
+	# Set heavy_tank_destroyer Battalion Arrays to Start Values
+	resize_array = { tom_inf_bat_heavy_tank_destroyer_base_stats_array = 11 }
+	resize_array = { tom_inf_bat_heavy_tank_destroyer_combat_stats_array = 11 }
+	resize_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_1 = 2 }
+	add_to_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_type = token:heavy_tank_destroyer_chassis }
+	add_to_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_count = 36 }
+	
+	add_to_array = { tom_inf_bat_heavy_tank_destroyer_companies_array = 76 }
+	add_to_array = { tom_inf_bat_heavy_tank_destroyer_companies_array = 79 }
+	
+	# Company IDs
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 76 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 76 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 76 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = 0 }
+	
+	# Platoon IDs
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 7600 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = 0 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_76_count = 3 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_79_count = 0 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_7600_count = 9 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_4010_count = 0 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1220_count = 0 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1221_count = 0 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1222_count = 0 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1230_count = 0 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1240_count = 0 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_3850_count = 0 }
+	
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_76_max = 4 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_79_max = 1 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_7600_max = 16 }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_4010_max = 4 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_7600_min = 4 }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org = 9 }
+}
+
+
+tom_inf_bat_open_designer_heavy_tank_destroyer_effect = {
+	for_each_loop = {
+		array = tom_inf_battalion_heavy_tank_destroyer_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_heavy_tank_destroyer_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_platoon_array = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_base_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_base_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_combat_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_combat_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_1
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_1 = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_type
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_needed = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_terrain_bonus_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_bonus_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_terrain_movement_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_movement_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_terrain_attack_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_attack_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_heavy_tank_destroyer_terrain_defense_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_defense_array = temp_v }
+	}
+	
+	tom_inf_bat_open_subunit_counts_heavy_tank_destroyer_effect = yes	
+}
+
+tom_inf_bat_open_subunit_counts_heavy_tank_destroyer_effect = {
+	set_variable = { tom_inf_bat_popup_76_count = tom_inf_bat_heavy_tank_destroyer_76_count }
+	set_variable = { tom_inf_bat_popup_79_count = tom_inf_bat_heavy_tank_destroyer_79_count }
+	
+	set_variable = { tom_inf_bat_popup_7600_count = tom_inf_bat_heavy_tank_destroyer_7600_count }
+	set_variable = { tom_inf_bat_popup_4010_count = tom_inf_bat_heavy_tank_destroyer_4010_count }
+	
+	set_variable = { tom_inf_bat_popup_1220_count = tom_inf_bat_heavy_tank_destroyer_1220_count }
+	set_variable = { tom_inf_bat_popup_1221_count = tom_inf_bat_heavy_tank_destroyer_1221_count }
+	set_variable = { tom_inf_bat_popup_1222_count = tom_inf_bat_heavy_tank_destroyer_1222_count }
+	set_variable = { tom_inf_bat_popup_1230_count = tom_inf_bat_heavy_tank_destroyer_1230_count }
+	set_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_heavy_tank_destroyer_1240_count }
+	set_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_heavy_tank_destroyer_3850_count }
+	
+	
+	set_variable = { tom_inf_bat_popup_76_max = tom_inf_bat_heavy_tank_destroyer_76_max }
+	set_variable = { tom_inf_bat_popup_79_max = tom_inf_bat_heavy_tank_destroyer_79_max }
+	
+	set_variable = { tom_inf_bat_popup_7600_max = tom_inf_bat_heavy_tank_destroyer_7600_max }
+	set_variable = { tom_inf_bat_popup_4010_max = tom_inf_bat_heavy_tank_destroyer_4010_max }
+	
+	set_variable = { tom_inf_bat_popup_7600_min = tom_inf_bat_heavy_tank_destroyer_7600_min }
+}
+
+
+tom_inf_bat_save_designer_heavy_tank_destroyer_effect = {
+	if = {
+		limit = {
+			OR = {
+				tom_inf_save_button_increase_heavy_tank_destroyer_trigger = yes
+				tom_inf_save_button_decrease_heavy_tank_destroyer_trigger = yes
+			}
+		}
+		tom_inf_bat_add_effect_heavy_tank_destroyer = yes
+		tom_inf_bat_remove_effect_heavy_tank_destroyer = yes
+		
+		if = {
+			limit = {
+				check_variable = { tom_inf_bat_popup_platoon_count_org > tom_inf_bat_heavy_tank_destroyer_platoon_count_org }
+			}
+			tom_inf_bat_increase_platoon_org_heavy_tank_destroyer = yes
+		}
+		else_if = {
+			limit = {
+				check_variable = { tom_inf_bat_popup_platoon_count_org < tom_inf_bat_heavy_tank_destroyer_platoon_count_org }
+			}
+			tom_inf_bat_decrease_platoon_org_heavy_tank_destroyer = yes
+		}
+		
+		clear_array = tom_inf_bat_heavy_tank_destroyer_base_stats_array
+		clear_array = tom_inf_bat_heavy_tank_destroyer_combat_stats_array
+		clear_array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_1
+		clear_array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_type
+		clear_array = tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_count
+		
+		clear_array = tom_inf_bat_heavy_tank_destroyer_terrain_bonus_array
+		clear_array = tom_inf_bat_heavy_tank_destroyer_terrain_movement_array
+		clear_array = tom_inf_bat_heavy_tank_destroyer_terrain_attack_array
+		clear_array = tom_inf_bat_heavy_tank_destroyer_terrain_defense_array
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_base_stats_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_base_stats_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_combat_stats_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_combat_stats_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_1
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_1 = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_type = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_count
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_equipment_stats_array_2_count = temp_v }
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_bonus_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_terrain_bonus_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_movement_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_terrain_movement_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_attack_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_terrain_attack_array = temp_v }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_popup_terrain_defense_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_heavy_tank_destroyer_terrain_defense_array = temp_v }
+		}
+	}
+	
+	clear_array = tom_inf_battalion_heavy_tank_destroyer_company_array
+	clear_array = tom_inf_battalion_heavy_tank_destroyer_platoon_array
+	
+	for_each_loop = {
+		array = tom_inf_battalion_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_heavy_tank_destroyer_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_heavy_tank_destroyer_platoon_array = temp_v }
+	}
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_76_count = tom_inf_bat_popup_76_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_79_count = tom_inf_bat_popup_79_count }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_7600_count = tom_inf_bat_popup_7600_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_4010_count = tom_inf_bat_popup_4010_count }
+	
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1220_count = tom_inf_bat_popup_1220_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1221_count = tom_inf_bat_popup_1221_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1222_count = tom_inf_bat_popup_1222_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1230_count = tom_inf_bat_popup_1230_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_1240_count = tom_inf_bat_popup_1240_count }
+	set_variable = { tom_inf_bat_heavy_tank_destroyer_3850_count = tom_inf_bat_popup_3850_count }
+}

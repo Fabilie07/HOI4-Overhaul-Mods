@@ -206,6 +206,31 @@ tom_inf_subunit_unavailable_trigger = {
 		}
 		
 		AND = {
+			check_variable = { v = 71 }
+			check_variable = { tom_inf_bat_popup_71_count = tom_inf_bat_popup_71_max }
+		}
+		
+		AND = {
+			check_variable = { v = 74 }
+			check_variable = { tom_inf_bat_popup_70_count = tom_inf_bat_popup_74_max }
+		}
+		
+		AND = {
+			check_variable = { v = 75 }
+			check_variable = { tom_inf_bat_popup_70_count = tom_inf_bat_popup_75_max }
+		}
+		
+		AND = {
+			check_variable = { v = 76 }
+			check_variable = { tom_inf_bat_popup_76_count = tom_inf_bat_popup_76_max }
+		}
+		
+		AND = {
+			check_variable = { v = 77 }
+			check_variable = { tom_inf_bat_popup_77_count = tom_inf_bat_popup_77_max }
+		}
+		
+		AND = {
 			check_variable = { v = 79 }
 			check_variable = { tom_inf_bat_popup_79_count = tom_inf_bat_popup_79_max }
 		}
@@ -738,6 +763,31 @@ tom_inf_subunit_unavailable_trigger = {
 			check_variable = { v = 7000 }
 			check_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_popup_7000_max }
 		}
+		
+		AND = {
+			check_variable = { v = 7100 }
+			check_variable = { tom_inf_bat_popup_7100_count = tom_inf_bat_popup_7100_max }
+		}
+		
+		AND = {
+			check_variable = { v = 7400 }
+			check_variable = { tom_inf_bat_popup_7400_count = tom_inf_bat_popup_7400_max }
+		}
+		
+		AND = {
+			check_variable = { v = 7500 }
+			check_variable = { tom_inf_bat_popup_7500_count = tom_inf_bat_popup_7500_max }
+		}
+		
+		AND = {
+			check_variable = { v = 7600 }
+			check_variable = { tom_inf_bat_popup_7600_count = tom_inf_bat_popup_7600_max }
+		}
+		
+		AND = {
+			check_variable = { v = 7700 }
+			check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_max }
+		}
 	}
 }
 
@@ -870,5 +920,25 @@ tom_inf_remove_unavailable_trigger = {
 	AND = {
 		check_variable = { tom_inf_bat_current_value = 7000 }
 		check_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_popup_7000_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 7100 }
+		check_variable = { tom_inf_bat_popup_7100_count = tom_inf_bat_popup_7100_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 7400 }
+		check_variable = { tom_inf_bat_popup_7400_count = tom_inf_bat_popup_7400_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 7500 }
+		check_variable = { tom_inf_bat_popup_7500_count = tom_inf_bat_popup_7500_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 7600 }
+		check_variable = { tom_inf_bat_popup_7600_count = tom_inf_bat_popup_7600_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 7700 }
+		check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_min }
 	}
 }

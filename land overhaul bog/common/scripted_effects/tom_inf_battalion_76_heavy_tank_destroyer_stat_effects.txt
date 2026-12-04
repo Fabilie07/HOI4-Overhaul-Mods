@@ -1,0 +1,436 @@
+tom_inf_bat_add_effect_heavy_tank_destroyer = {
+	# Adds necessary stats after saving a larger Battalion.
+	
+	### PLATOONS
+	# AT Gun
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_7600_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_7600_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = 0.2
+				max_organisation = 1.5
+				hard_attack = 0.05
+				need = {
+					heavy_tank_destroyer_chassis = 4
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Maintenance
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_4010_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_4010_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = 0.5
+				default_morale = 0.1
+				need = {
+					motorized_equipment = 2
+					support_equipment = 1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Cav Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1220_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_1220_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					tom_inf_horse = 20
+					infantry_equipment = 8
+				}
+				
+				forest = {
+					movement = 0.1
+				}
+
+				jungle = {
+					movement = 0.1
+				}
+
+				mountain = {
+					movement = 0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Mot Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1221_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_1221_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					motorized_equipment = 4
+					infantry_equipment = 8
+				}
+				
+				plains = {
+					movement = 0.1
+				}
+
+				hills = {
+					movement = 0.1
+				}
+
+				desert = {
+					movement = 0.1
+				}
+				
+				urban = {
+					movement = 0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Armored Car Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1222_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_1222_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					armored_car_equipment = 4
+				}
+				soft_attack = -0.35
+				hard_attack = -0.3
+				breakthrough = -0.5
+				armor_value = -0.6
+				hardness = -1
+				
+				plains = {
+					movement = 0.1
+					defence = 0.1
+				}
+
+				desert = {
+					movement = 0.1
+					defence = 0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Field Hospital
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1230_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_1230_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = 0.1
+				default_morale = 0.1
+				casualty_trickleback = 0.02
+				experience_loss_factor = -0.02
+				need = {
+					support_equipment = 8
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Signal
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1240_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_1240_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				initiative = 0.02
+				max_organisation = 5
+				need = {
+					radio_equipment = 6
+					support_equipment = 6
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+	
+	# Central Maintenance
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_3850_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference < tom_inf_bat_popup_3850_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				reliability_factor = 0.02
+				need = {
+					motorized_equipment = 8
+					support_equipment = 4
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = 1 }
+	}
+}
+
+
+tom_inf_bat_remove_effect_heavy_tank_destroyer = {
+	### PLATOONS
+	# Anti Tank
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_7600_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_7600_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = -0.2
+				max_organisation = -1.5
+				hard_attack = -0.05
+				need = {
+					heavy_tank_destroyer_chassis = -4
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Maintenance
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_4010_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_4010_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = -0.5
+				default_morale = -0.1
+				need = {
+					motorized_equipment = -2
+					support_equipment = -1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Cav Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1220_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_1220_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					tom_inf_horse = -20
+					infantry_equipment = -8
+				}
+				
+				forest = {
+					movement = -0.1
+				}
+
+				jungle = {
+					movement = -0.1
+				}
+
+				mountain = {
+					movement = -0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Mot Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1221_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_1221_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					motorized_equipment = -4
+					infantry_equipment = -8
+				}
+				
+				plains = {
+					movement = -0.1
+				}
+
+				hills = {
+					movement = -0.1
+				}
+
+				desert = {
+					movement = -0.1
+				}
+				
+				urban = {
+					movement = -0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Armored Car Recon
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1222_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_1222_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				need = {
+					armored_car_equipment = -4
+				}
+				soft_attack = 0.35
+				hard_attack = 0.3
+				breakthrough = 0.5
+				armor_value = 0.6
+				hardness = 1
+				
+				plains = {
+					movement = -0.1
+					defence = -0.1
+				}
+
+				desert = {
+					movement = -0.1
+					defence = -0.1
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Field Hospital
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1230_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_1230_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				max_strength = -0.1
+				default_morale = -0.1
+				casualty_trickleback = -0.02
+				experience_loss_factor = 0.02
+				need = {
+					support_equipment = -8
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Signal
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_1240_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_1240_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				initiative = -0.02
+				max_organisation = -5
+				need = {
+					radio_equipment = -6
+					support_equipment = -6
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+	
+	# Central Maintenance
+	set_temp_variable = { platoon_difference = tom_inf_bat_heavy_tank_destroyer_3850_count }
+	while_loop_effect = {
+		limit = { check_variable = { platoon_difference > tom_inf_bat_popup_3850_count } }
+		add_unit_bonus = {
+			heavy_tank_destroyer_brigade = {
+				reliability_factor = -0.02
+				need = {
+					motorized_equipment = -8
+					support_equipment = -4
+				}
+			}
+		}
+		
+		add_to_temp_variable = { platoon_difference = -1 }
+	}
+}
+
+tom_inf_bat_increase_platoon_org_heavy_tank_destroyer = {
+	while_loop_effect = {
+		limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org < tom_inf_bat_popup_platoon_count_org } }
+		
+		if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 19 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = -9
+					soft_attack = -0.1
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 15 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = -6
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 11 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = -3
+				}
+			}
+		}
+		
+		add_to_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org = 1 }
+	}
+}
+
+tom_inf_bat_decrease_platoon_org_heavy_tank_destroyer = {
+	while_loop_effect = {
+		limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > tom_inf_bat_popup_platoon_count_org } }
+		
+		if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 20 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = 9
+					soft_attack = 0.1
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 16 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = 6
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org > 12 } }
+			add_unit_bonus = {
+				heavy_tank_destroyer_brigade = {
+					max_organisation = 3
+				}
+			}
+		}
+		
+		add_to_variable = { tom_inf_bat_heavy_tank_destroyer_platoon_count_org = -1 }
+	}
+}

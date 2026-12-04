@@ -37,6 +37,7 @@ sub_units = {
 		weight = 0.5
 
 		supply_consumption = 0.1
+		own_equipment_fuel_consumption_mult = 0.25
 		transport = anti_tank_equipment
 
 		forest = {

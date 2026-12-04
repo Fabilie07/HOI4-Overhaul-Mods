@@ -251,6 +251,61 @@ All else: Empty Add
 # Armored Car
 4700: Armored Car
 
+# Artillery
+5000: Artillery
+
+# Mot Artillery
+5100: Motorized Artillery
+
+# Rocket Artillery
+5200: Rocket Artillery
+
+# Mot Rocket Artillery
+5300: Motorized Rocket Artillery
+
+# Truck Rocket Artillery
+5400: Truck Rocket Artillery
+
+# Artillery Service
+5900: Fire Control
+5910: Survey
+5911: Motorized Survey
+5920: Flash Observation
+5921: Sound Observation
+5922: Radar Observation
+5923: Balloon Observation
+5924: Aircraft Observation
+
+# Light SPG
+6000: Light Self-Propelled Artillery
+
+# Medium SPG
+6200: Medium Self-Propelled Artillery
+
+# Heavy SPG
+6400: Heavy Self-Propelled Artillery
+
+# Modern SPG
+6600: Modern Self-Propelled Artillery
+
+# Anti Tank
+7000: Anti-Tank Gun
+
+# Mot Anti Tank
+7100: Motorized Anti-Tank Gun
+
+# Light Tank Destroyer
+7400: Light Tank Destroyer
+
+# Medium Tank Destroyer
+7500: Medium Tank Destroyer
+
+# Heavy Tank Destroyer
+7600: Heavy Tank Destroyer
+
+# Modern Tank Destroyer
+7700: Modern Tank Destroyer
+
 
 PLATOON GUI IDs: # The Frame of STRIP_subunit_slot_icon
 1: Empty Add
