@@ -101,6 +101,11 @@
  tom_inf_company_77:0 "Modern Tank Destroyer Company"
  tom_inf_company_79:0 "HQ Battery"
  tom_inf_company_80:0 "Anti-Air Battery"
+ tom_inf_company_81:0 "Motorized Anti-Air Battery"
+ tom_inf_company_84:0 "Light SPAA Battery"
+ tom_inf_company_85:0 "Medium SPAA Battery"
+ tom_inf_company_86:0 "Heavy SPAA Battery"
+ tom_inf_company_87:0 "Modern SPAA Battery"
  tom_inf_company_89:0 "HQ Battery"
  
  tom_inf_platoon_1000:0 "Rifle Platoon"
@@ -203,6 +208,11 @@
  tom_inf_platoon_7700:0 "Modern Tank Destroyer Platoon"
  
  tom_inf_platoon_8000:0 "Anti-Air Platoon"
+ tom_inf_platoon_8100:0 "Motorized Anti-Air Platoon"
+ tom_inf_platoon_8400:0 "Light SPAA Platoon"
+ tom_inf_platoon_8500:0 "Medium SPAA Platoon"
+ tom_inf_platoon_8600:0 "Heavy SPAA Platoon"
+ tom_inf_platoon_8700:0 "Modern SPAA Platoon"
  
  tom_inf_platoon_8900:0 "Ranging Platoon"
  
@@ -254,6 +264,11 @@
  tom_inf_company_77_desc:0 "-- Modern Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_79_desc:0 "-- Support Company offering services to AT guns --\n\nMax Amount: §Y1§!"
  tom_inf_company_80_desc:0 "-- Horse-Drawn Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_81_desc:0 "-- Truck-Drawn Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_84_desc:0 "-- Light Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_85_desc:0 "-- Medium Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_86_desc:0 "-- Heavy Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_87_desc:0 "-- Modern Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_89_desc:0 "-- Support Company offering services to AA guns --\n\nMax Amount: §Y1§!"
  
  tom_inf_platoon_1000_desc:0 "-- Rank and File Infantry Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_1000_min]§!\n\n[tom_inf_platoon_stats_loc]Infantry Equipment: §Y10§!"
@@ -356,6 +371,11 @@
  tom_inf_platoon_7700_desc:0 "-- A Modern Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7700_min]§!\n\n[tom_inf_platoon_stats_loc]Modern Tank Destroyer: §Y5§!"
  
  tom_inf_platoon_8000_desc:0 "-- An Anti-Air Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8000_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Air Equipment: §Y4§!\nHorse: §Y4§!"
+ tom_inf_platoon_8100_desc:0 "-- A Truck-Drawn Anti-Air Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8100_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Air Equipment: §Y4§!\nMotorized Equipment: §Y4§!"
+ tom_inf_platoon_8400_desc:0 "-- A Light Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8400_min]§!\n\n[tom_inf_platoon_stats_loc]Light SPAA: §Y4§!"
+ tom_inf_platoon_8500_desc:0 "-- A Medium Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8500_min]§!\n\n[tom_inf_platoon_stats_loc]Medium SPAA: §Y4§!"
+ tom_inf_platoon_8600_desc:0 "-- A Heavy Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8600_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy SPAA: §Y4§!"
+ tom_inf_platoon_8700_desc:0 "-- A Modern Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8700_min]§!\n\n[tom_inf_platoon_stats_loc]Modern SPAA: §Y4§!"
  
  tom_inf_platoon_8900_desc:0 "-- A Rangefinding Platoon communicating the desired altitude --\n\nMax Amount: §Y1§!\n\n[tom_inf_platoon_stats_loc]Support Equipment: §Y4§!"
  
@@ -470,6 +490,11 @@
  tom_inf_platoon_7700_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  
  tom_inf_platoon_8000_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8100_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8400_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8500_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8600_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8700_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  
  tom_inf_platoon_8900_stats:0 "Air Attack: §G+10%§!\n\n"
  

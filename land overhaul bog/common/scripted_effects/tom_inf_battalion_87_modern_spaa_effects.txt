@@ -1,0 +1,265 @@
+
+tom_inf_bat_startup_effect_modern_spaa = {
+	# Set anti_air Battalion Arrays to Start Values
+	resize_array = { tom_inf_bat_modern_spaa_base_stats_array = 11 }
+	resize_array = { tom_inf_bat_modern_spaa_combat_stats_array = 11 }
+	resize_array = { tom_inf_bat_modern_spaa_equipment_stats_array_1 = 2 }
+	add_to_array = { tom_inf_bat_modern_spaa_equipment_stats_array_2_type = token:modern_tank_aa_chassis }
+	add_to_array = { tom_inf_bat_modern_spaa_equipment_stats_array_2_count = 36 }
+	
+	add_to_array = { tom_inf_bat_modern_spaa_companies_array = 87 }
+	add_to_array = { tom_inf_bat_modern_spaa_companies_array = 89 }
+	
+	# Company IDs
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 87 }
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 87 }
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 87 }
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_company_array = 0 }
+	
+	# Platoon IDs
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 8700 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = 0 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_87_count = 3 }
+	set_variable = { tom_inf_bat_modern_spaa_89_count = 0 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8700_count = 9 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8900_count = 0 }
+	set_variable = { tom_inf_bat_modern_spaa_1230_count = 0 }
+	set_variable = { tom_inf_bat_modern_spaa_1240_count = 0 }
+	set_variable = { tom_inf_bat_modern_spaa_3850_count = 0 }
+	
+	
+	set_variable = { tom_inf_bat_modern_spaa_87_max = 4 }
+	set_variable = { tom_inf_bat_modern_spaa_89_max = 1 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8700_max = 16 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8700_min = 4 }
+	
+	set_variable = { tom_inf_bat_modern_spaa_platoon_count_org = 9 }
+}
+
+
+tom_inf_bat_open_designer_modern_spaa_effect = {
+	for_each_loop = {
+		array = tom_inf_battalion_modern_spaa_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_modern_spaa_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_platoon_array = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_base_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_base_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_combat_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_combat_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_equipment_stats_array_1
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_1 = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_equipment_stats_array_2_type
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_needed = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_terrain_bonus_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_bonus_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_terrain_movement_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_movement_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_terrain_attack_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_attack_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_modern_spaa_terrain_defense_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_popup_terrain_defense_array = temp_v }
+	}
+	
+	tom_inf_bat_open_subunit_counts_modern_spaa_effect = yes	
+}
+
+tom_inf_bat_open_subunit_counts_modern_spaa_effect = {
+	set_variable = { tom_inf_bat_popup_87_count = tom_inf_bat_modern_spaa_87_count }
+	set_variable = { tom_inf_bat_popup_89_count = tom_inf_bat_modern_spaa_89_count }
+	
+	set_variable = { tom_inf_bat_popup_8700_count = tom_inf_bat_modern_spaa_8700_count }
+	
+	set_variable = { tom_inf_bat_popup_8900_count = tom_inf_bat_modern_spaa_8900_count }
+	set_variable = { tom_inf_bat_popup_1230_count = tom_inf_bat_modern_spaa_1230_count }
+	set_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_modern_spaa_1240_count }
+	set_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_modern_spaa_3850_count }
+	
+	
+	set_variable = { tom_inf_bat_popup_87_max = tom_inf_bat_modern_spaa_87_max }
+	set_variable = { tom_inf_bat_popup_89_max = tom_inf_bat_modern_spaa_89_max }
+	
+	set_variable = { tom_inf_bat_popup_8700_max = tom_inf_bat_modern_spaa_8700_max }
+	
+	set_variable = { tom_inf_bat_popup_8700_min = tom_inf_bat_modern_spaa_8700_min }
+}
+
+
+tom_inf_bat_save_designer_modern_spaa_effect = {
+	tom_inf_bat_add_effect_modern_spaa = yes
+	tom_inf_bat_remove_effect_modern_spaa = yes
+	
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_popup_platoon_count_org > tom_inf_bat_modern_spaa_platoon_count_org }
+		}
+		tom_inf_bat_increase_platoon_org_modern_spaa = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_popup_platoon_count_org < tom_inf_bat_modern_spaa_platoon_count_org }
+		}
+		tom_inf_bat_decrease_platoon_org_modern_spaa = yes
+	}
+	
+	clear_array = tom_inf_bat_modern_spaa_base_stats_array
+	clear_array = tom_inf_bat_modern_spaa_combat_stats_array
+	clear_array = tom_inf_bat_modern_spaa_equipment_stats_array_1
+	clear_array = tom_inf_bat_modern_spaa_equipment_stats_array_2_type
+	clear_array = tom_inf_bat_modern_spaa_equipment_stats_array_2_count
+	
+	clear_array = tom_inf_bat_modern_spaa_terrain_bonus_array
+	clear_array = tom_inf_bat_modern_spaa_terrain_movement_array
+	clear_array = tom_inf_bat_modern_spaa_terrain_attack_array
+	clear_array = tom_inf_bat_modern_spaa_terrain_defense_array
+	
+	for_each_loop = {
+		array = tom_inf_bat_popup_base_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_base_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_combat_stats_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_combat_stats_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_equipment_stats_array_1
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_equipment_stats_array_1 = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_equipment_stats_array_2_type
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_equipment_stats_array_2_type = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_equipment_stats_array_2_count
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_equipment_stats_array_2_count = temp_v }
+	}
+	
+	for_each_loop = {
+		array = tom_inf_bat_popup_terrain_bonus_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_terrain_bonus_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_terrain_movement_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_terrain_movement_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_terrain_attack_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_terrain_attack_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_bat_popup_terrain_defense_array
+		value = temp_v
+		add_to_array = { tom_inf_bat_modern_spaa_terrain_defense_array = temp_v }
+	}
+	
+	clear_array = tom_inf_battalion_modern_spaa_company_array
+	clear_array = tom_inf_battalion_modern_spaa_platoon_array
+	
+	for_each_loop = {
+		array = tom_inf_battalion_company_array
+		value = temp_v # Avoid any potential name overlap
+		add_to_array = { tom_inf_battalion_modern_spaa_company_array = temp_v }
+	}
+	for_each_loop = {
+		array = tom_inf_battalion_platoon_array
+		value = temp_v
+		add_to_array = { tom_inf_battalion_modern_spaa_platoon_array = temp_v }
+	}
+	
+	set_variable = { tom_inf_bat_modern_spaa_87_count = tom_inf_bat_popup_87_count }
+	set_variable = { tom_inf_bat_modern_spaa_89_count = tom_inf_bat_popup_89_count }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8700_count = tom_inf_bat_popup_8700_count }
+	
+	set_variable = { tom_inf_bat_modern_spaa_8900_count = tom_inf_bat_popup_8900_count }
+	set_variable = { tom_inf_bat_modern_spaa_1230_count = tom_inf_bat_popup_1230_count }
+	set_variable = { tom_inf_bat_modern_spaa_1240_count = tom_inf_bat_popup_1240_count }
+	set_variable = { tom_inf_bat_modern_spaa_3850_count = tom_inf_bat_popup_3850_count }
+}

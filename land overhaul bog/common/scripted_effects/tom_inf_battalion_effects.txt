@@ -268,6 +268,41 @@ tom_inf_bat_open_designer_effect = {
 		
 		tom_inf_bat_open_designer_anti_air_effect = yes
 	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_motorized_anti_air
+		}
+		
+		tom_inf_bat_open_designer_motorized_anti_air_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_light_spaa
+		}
+		
+		tom_inf_bat_open_designer_light_spaa_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_medium_spaa
+		}
+		
+		tom_inf_bat_open_designer_medium_spaa_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_heavy_spaa
+		}
+		
+		tom_inf_bat_open_designer_heavy_spaa_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_modern_spaa
+		}
+		
+		tom_inf_bat_open_designer_modern_spaa_effect = yes
+	}
 
 	tom_inf_bat_compute_platoon_count = yes
 }
@@ -728,6 +763,61 @@ tom_inf_company_reference_effect = {
 		
 		for_each_loop = {
 			array = tom_inf_bat_anti_air_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_motorized_anti_air
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_motorized_anti_air_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_light_spaa
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_light_spaa_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_medium_spaa
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_medium_spaa_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_heavy_spaa
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_heavy_spaa_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_modern_spaa
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_modern_spaa_companies_array
 			value = temp_v
 			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
 		}
@@ -1218,6 +1308,56 @@ tom_inf_company_platoon_reference_effect = {
 		}
 		for_each_loop = {
 			array = tom_inf_bat_80_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_battalion_company_array^company_index = 81 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_81_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_battalion_company_array^company_index = 84 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_84_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_battalion_company_array^company_index = 85 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_85_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_battalion_company_array^company_index = 86 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_86_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_battalion_company_array^company_index = 87 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_87_platoons_array
 			value = temp_v
 			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
 		}
@@ -4591,6 +4731,160 @@ tom_inf_battalion_platoon_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 8100 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8100_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:anti_air_equipment }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:anti_air_equipment } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:anti_air_equipment }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:motorized_equipment }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:motorized_equipment }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 8400 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8400_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:light_tank_aa_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:light_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:light_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 8500 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8500_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:medium_tank_aa_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:medium_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:medium_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 8600 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8600_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:heavy_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 8700 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8700_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:heavy_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 8900 }
 		}
 		add_to_variable = { tom_inf_bat_popup_8900_count = 1 }
@@ -6803,6 +7097,106 @@ tom_inf_battalion_platoon_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 8100 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8100_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:anti_air_equipment } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 8400 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8400_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:light_tank_aa_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 8500 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8500_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:medium_tank_aa_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 8600 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8600_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:heavy_tank_aa_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 8700 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8700_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:modern_tank_aa_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 8900 }
 		}
 		add_to_variable = { tom_inf_bat_popup_8900_count = -1 }
@@ -7124,6 +7518,36 @@ tom_inf_battalion_company_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 81 }
+		}
+		add_to_variable = { tom_inf_bat_popup_81_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 84 }
+		}
+		add_to_variable = { tom_inf_bat_popup_84_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 85 }
+		}
+		add_to_variable = { tom_inf_bat_popup_85_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 86 }
+		}
+		add_to_variable = { tom_inf_bat_popup_86_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 87 }
+		}
+		add_to_variable = { tom_inf_bat_popup_87_count = 1 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 89 }
 		}
 		add_to_variable = { tom_inf_bat_popup_89_count = 1 }
@@ -7427,6 +7851,36 @@ tom_inf_battalion_company_remove_effect = {
 			check_variable = { tom_inf_bat_current_value = 80 }
 		}
 		add_to_variable = { tom_inf_bat_popup_80_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 81 }
+		}
+		add_to_variable = { tom_inf_bat_popup_81_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 84 }
+		}
+		add_to_variable = { tom_inf_bat_popup_84_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 85 }
+		}
+		add_to_variable = { tom_inf_bat_popup_85_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 86 }
+		}
+		add_to_variable = { tom_inf_bat_popup_86_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 87 }
+		}
+		add_to_variable = { tom_inf_bat_popup_87_count = -1 }
 	}
 	else_if = {
 		limit = {
@@ -8568,6 +9022,41 @@ tom_inf_bat_add_battalion_flag_effect = {
 		set_country_flag = tom_inf_bat_current_anti_air
 		set_variable = { tom_inf_battalion_frame = 12 }
 	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 81 }
+		}
+		set_country_flag = tom_inf_bat_current_motorized_anti_air
+		set_variable = { tom_inf_battalion_frame = 79 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 84 }
+		}
+		set_country_flag = tom_inf_bat_current_light_spaa
+		set_variable = { tom_inf_battalion_frame = 44 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 85 }
+		}
+		set_country_flag = tom_inf_bat_current_medium_spaa
+		set_variable = { tom_inf_battalion_frame = 49 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 86 }
+		}
+		set_country_flag = tom_inf_bat_current_heavy_spaa
+		set_variable = { tom_inf_battalion_frame = 54 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 87 }
+		}
+		set_country_flag = tom_inf_bat_current_modern_spaa
+		set_variable = { tom_inf_battalion_frame = 59 }
+	}
 	
 	tom_inf_bat_left_icon_effect = yes
 	tom_inf_bat_right_icon_effect = yes
@@ -8863,6 +9352,36 @@ tom_inf_bat_left_icon_effect = {
 			check_variable = { current_bat_id = 80 }
 		}
 		set_variable = { tom_inf_battalion_frame_left = 12 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 81 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 79 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 84 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 44 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 85 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 49 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 86 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 54 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 87 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 59 }
 	}
 }
 
@@ -9176,6 +9695,36 @@ tom_inf_bat_right_icon_effect = {
 		}
 		set_variable = { tom_inf_battalion_frame_right = 12 }
 	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 81 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 79 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 84 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 44 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 85 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 49 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 86 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 54 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 87 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 59 }
+	}
 }
 
 tom_inf_bat_add_subunit_effect = {
@@ -9442,6 +9991,42 @@ tom_inf_bat_add_subunit_effect = {
 		}
 		add_to_array = { tom_inf_bat_combat_support_array = 80 }
 	}
+	if = {
+		limit = {
+			has_tech = interwar_antiair
+			has_tech = tech_trucks
+			NOT = { is_in_array = { tom_inf_bat_mobile_combat_support_array = 81 } }
+		}
+		add_to_array = { tom_inf_bat_mobile_combat_support_array = 81 }
+	}
+	if = {
+		limit = {
+			has_tech = gwtank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 84 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 84 }
+	}
+	if = {
+		limit = {
+			has_tech = gwtank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 85 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 85 }
+	}
+	if = {
+		limit = {
+			has_tech = gwtank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 86 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 86 }
+	}
+	if = {
+		limit = {
+			has_tech = main_battle_tank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 87 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 87 }
+	}
 }
 
 tom_inf_bat_clear_battalion_flag_effect = {
@@ -9483,4 +10068,9 @@ tom_inf_bat_clear_battalion_flag_effect = {
 	clr_country_flag = tom_inf_bat_current_heavy_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_modern_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_anti_air
+	clr_country_flag = tom_inf_bat_current_motorized_anti_air
+	clr_country_flag = tom_inf_bat_current_light_spaa
+	clr_country_flag = tom_inf_bat_current_medium_spaa
+	clr_country_flag = tom_inf_bat_current_heavy_spaa
+	clr_country_flag = tom_inf_bat_current_modern_spaa
 }

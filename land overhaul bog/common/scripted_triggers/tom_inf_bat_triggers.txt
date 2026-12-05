@@ -229,6 +229,36 @@ tom_inf_save_button_instant_click_trigger = {
 		}
 		tom_inf_save_button_instant_click_anti_air_trigger = yes
 	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_motorized_anti_air
+		}
+		tom_inf_save_button_instant_click_motorized_anti_air_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_light_spaa
+		}
+		tom_inf_save_button_instant_click_light_spaa_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_medium_spaa
+		}
+		tom_inf_save_button_instant_click_medium_spaa_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_heavy_spaa
+		}
+		tom_inf_save_button_instant_click_heavy_spaa_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_modern_spaa
+		}
+		tom_inf_save_button_instant_click_modern_spaa_trigger = yes
+	}
 }
 
 tom_inf_battalion_minimum_size_trigger = {
@@ -459,6 +489,36 @@ tom_inf_battalion_minimum_size_trigger = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		check_variable = { tom_inf_bat_popup_8000_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_motorized_anti_air
+		}
+		check_variable = { tom_inf_bat_popup_8100_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_light_spaa
+		}
+		check_variable = { tom_inf_bat_popup_8400_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_medium_spaa
+		}
+		check_variable = { tom_inf_bat_popup_8500_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_heavy_spaa
+		}
+		check_variable = { tom_inf_bat_popup_8600_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_modern_spaa
+		}
+		check_variable = { tom_inf_bat_popup_8700_count > 3 }
 	}
 }
 
@@ -909,6 +969,51 @@ tom_inf_company_icon_trigger = {
 			}
 		}
 		set_temp_variable = { company_icon_frame = 12 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 81 }
+				check_variable = { v = 81 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 79 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 84 }
+				check_variable = { v = 84 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 44 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 85 }
+				check_variable = { v = 85 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 49 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 86 }
+				check_variable = { v = 86 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 54 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 87 }
+				check_variable = { v = 87 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 59 }
 	}
 	else_if = {
 		limit = {
@@ -1648,6 +1753,51 @@ tom_inf_platoon_icon_trigger = {
 			}
 		}
 		set_temp_variable = { platoon_icon_frame = 12 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8100 }
+				check_variable = { v = 8100 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 79 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8400 }
+				check_variable = { v = 8400 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 44 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8500 }
+				check_variable = { v = 8500 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 49 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8600 }
+				check_variable = { v = 8600 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 54 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8700 }
+				check_variable = { v = 8700 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 59 }
 	}
 	else_if = {
 		limit = {
