@@ -100,6 +100,8 @@
  tom_inf_company_76:0 "Heavy Tank Destroyer Company"
  tom_inf_company_77:0 "Modern Tank Destroyer Company"
  tom_inf_company_79:0 "HQ Battery"
+ tom_inf_company_80:0 "Anti-Air Battery"
+ tom_inf_company_89:0 "HQ Battery"
  
  tom_inf_platoon_1000:0 "Rifle Platoon"
  tom_inf_platoon_1001:0 "Line LMG"
@@ -200,6 +202,10 @@
  tom_inf_platoon_7600:0 "Heavy Tank Destroyer Platoon"
  tom_inf_platoon_7700:0 "Modern Tank Destroyer Platoon"
  
+ tom_inf_platoon_8000:0 "Anti-Air Platoon"
+ 
+ tom_inf_platoon_8900:0 "Ranging Platoon"
+ 
  
  tom_inf_company_10_desc:0 "-- Rank and File Infantry Company --\n\nMax Amount: §Y4§!\nMin Amount: §Y1§!\n\nIncreases the size of Support Platoons that can be used as Frontline Platoons as well"
  tom_inf_company_11_desc:0 "-- Specialized Fire Support Platoons --\n\nMax Amount: §Y1§!"
@@ -246,7 +252,9 @@
  tom_inf_company_75_desc:0 "-- Medium Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_76_desc:0 "-- Heavy Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_77_desc:0 "-- Modern Tank Destroyer Company --\n\nMax Amount: §Y4§!"
- tom_inf_company_79_desc:0 "-- Support Platoon offering services to AT guns --\n\nMax Amount: §Y1§!"
+ tom_inf_company_79_desc:0 "-- Support Company offering services to AT guns --\n\nMax Amount: §Y1§!"
+ tom_inf_company_80_desc:0 "-- Horse-Drawn Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_89_desc:0 "-- Support Company offering services to AA guns --\n\nMax Amount: §Y1§!"
  
  tom_inf_platoon_1000_desc:0 "-- Rank and File Infantry Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_1000_min]§!\n\n[tom_inf_platoon_stats_loc]Infantry Equipment: §Y10§!"
  tom_inf_platoon_1001_desc:0 "-- Light MGs issued to frontline Troops --\n\nMax Amount: §Y4§!\nMutually Exclusive: §Y$tom_inf_platoon_1100$§!\n\n[tom_inf_platoon_stats_loc]LMG Equipment: §Y4§!"
@@ -346,6 +354,10 @@
  tom_inf_platoon_7500_desc:0 "-- A Medium Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7500_min]§!\n\n[tom_inf_platoon_stats_loc]Medium Tank Destroyer: §Y5§!"
  tom_inf_platoon_7600_desc:0 "-- A Heavy Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7600_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy Tank Destroyer: §Y4§!"
  tom_inf_platoon_7700_desc:0 "-- A Modern Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7700_min]§!\n\n[tom_inf_platoon_stats_loc]Modern Tank Destroyer: §Y5§!"
+ 
+ tom_inf_platoon_8000_desc:0 "-- An Anti-Air Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8000_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Air Equipment: §Y4§!\nHorse: §Y4§!"
+ 
+ tom_inf_platoon_8900_desc:0 "-- A Rangefinding Platoon communicating the desired altitude --\n\nMax Amount: §Y1§!\n\n[tom_inf_platoon_stats_loc]Support Equipment: §Y4§!"
  
  
  tom_inf_platoon_1000_stats:0 "Organization: §G+3.0§!\nHP: §G+3§!\n\n"
@@ -457,10 +469,14 @@
  tom_inf_platoon_7600_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_7700_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  
+ tom_inf_platoon_8000_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ 
+ tom_inf_platoon_8900_stats:0 "Air Attack: §G+10%§!\n\n"
+ 
  tom_inf_platoon_equipment_stats:0 "Adds the Stats from: "
  tom_inf_platoon_line_stats:0 "Land Doctrine Mastery Gain: §G+1%§!\n\n"
  tom_inf_platoon_support_stats:0 "Artillery & Combat Support Doctrine Mastery Gain: §G+6%§!\n\n"
 
- debug_current_tt:0 "Current: [tom_inf_bat_current_loc]"
+ debug_current_tt:0 "Current: [tom_inf_bat_designer_battalion_name]"
  
  debug_counts_infantry_tt:0 "Count - Current Max - Absolute Max\n 10: [?tom_inf_bat_popup_10_count] - [?tom_inf_bat_infantry_10_count] - [?tom_inf_bat_infantry_10_max]\n 11: [?tom_inf_bat_popup_11_count] - [?tom_inf_bat_infantry_11_count] - [?tom_inf_bat_infantry_11_max]\n 12: [?tom_inf_bat_popup_12_count] - [?tom_inf_bat_infantry_12_count] - [?tom_inf_bat_infantry_12_max]\n\n 1000: [?tom_inf_bat_popup_1000_count] - [?tom_inf_bat_infantry_1000_count] - [?tom_inf_bat_infantry_1000_max]\n 1001: [?tom_inf_bat_popup_1001_count] - [?tom_inf_bat_infantry_1001_count] - [?tom_inf_bat_infantry_1001_max]\n 1002: [?tom_inf_bat_popup_1002_count] - [?tom_inf_bat_infantry_1002_count] - [?tom_inf_bat_infantry_1002_max]\n 1003: [?tom_inf_bat_popup_1003_count] - [?tom_inf_bat_infantry_1003_count] - [?tom_inf_bat_infantry_1003_max]\n 1010: [?tom_inf_bat_popup_1010_count] - [?tom_inf_bat_infantry_1010_count] - [?tom_inf_bat_infantry_1010_max]\n 1020: [?tom_inf_bat_popup_1020_count] - [?tom_inf_bat_infantry_1020_count] - [?tom_inf_bat_infantry_1020_max]\n 1021: [?tom_inf_bat_popup_1021_count] - [?tom_inf_bat_infantry_1021_count] - [?tom_inf_bat_infantry_1021_max]\n\n 1111: [?tom_inf_bat_popup_1111_count] - [?tom_inf_bat_infantry_1111_count] - [?tom_inf_bat_infantry_1111_max]\n 1112: [?tom_inf_bat_popup_1112_count] - [?tom_inf_bat_infantry_1112_count] - [?tom_inf_bat_infantry_1112_max]\n 1121: [?tom_inf_bat_popup_1121_count] - [?tom_inf_bat_infantry_1121_count] - [?tom_inf_bat_infantry_1121_max]\n 1130: [?tom_inf_bat_popup_1130_count] - [?tom_inf_bat_infantry_1130_count] - [?tom_inf_bat_infantry_1130_max]\n\n 1200: [?tom_inf_bat_popup_1200_count] - [?tom_inf_bat_infantry_1200_count] - [?tom_inf_bat_infantry_1200_max]\n 1210: [?tom_inf_bat_popup_1210_count] - [?tom_inf_bat_infantry_1210_count] - [?tom_inf_bat_infantry_1210_max]\n 1211: [?tom_inf_bat_popup_1211_count] - [?tom_inf_bat_infantry_1211_count] - [?tom_inf_bat_infantry_1211_max]\n 1212: [?tom_inf_bat_popup_1212_count] - [?tom_inf_bat_infantry_1212_count] - [?tom_inf_bat_infantry_1212_max]\n 1220: [?tom_inf_bat_popup_1220_count] - [?tom_inf_bat_infantry_1220_count] - [?tom_inf_bat_infantry_1220_max]\n 1221: [?tom_inf_bat_popup_1221_count] - [?tom_inf_bat_infantry_1221_count] - [?tom_inf_bat_infantry_1221_max]\n 1222: [?tom_inf_bat_popup_1222_count] - [?tom_inf_bat_infantry_1222_count] - [?tom_inf_bat_infantry_1222_max]\n 1223: [?tom_inf_bat_popup_1223_count] - [?tom_inf_bat_infantry_1223_count] - [?tom_inf_bat_infantry_1223_max]\n 1230: [?tom_inf_bat_popup_1230_count] - [?tom_inf_bat_infantry_1230_count] - [?tom_inf_bat_infantry_1230_max]\n 1240: [?tom_inf_bat_popup_1240_count] - [?tom_inf_bat_infantry_1240_count] - [?tom_inf_bat_infantry_1240_max]"

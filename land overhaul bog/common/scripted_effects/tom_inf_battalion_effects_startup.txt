@@ -36,6 +36,7 @@ tom_inf_bat_startup_effect_subunits = {
 	tom_inf_bat_startup_effect_medium_tank_destroyer = yes
 	tom_inf_bat_startup_effect_heavy_tank_destroyer = yes
 	tom_inf_bat_startup_effect_modern_tank_destroyer = yes
+	tom_inf_bat_startup_effect_anti_air = yes
 }
 
 tom_inf_bat_startup_effect_company_arrays = {	
@@ -286,6 +287,13 @@ tom_inf_bat_startup_effect_company_arrays = {
 	add_to_array = { tom_inf_bat_79_platoons_array = 1230 }
 	add_to_array = { tom_inf_bat_79_platoons_array = 1240 }
 	add_to_array = { tom_inf_bat_79_platoons_array = 3850 }
+	
+	add_to_array = { tom_inf_bat_80_platoons_array = 8000 }
+	
+	add_to_array = { tom_inf_bat_89_platoons_array = 8900 }
+	add_to_array = { tom_inf_bat_89_platoons_array = 1230 }
+	add_to_array = { tom_inf_bat_89_platoons_array = 1240 }
+	add_to_array = { tom_inf_bat_89_platoons_array = 3850 }
 }
 
 tom_inf_bat_startup_effect_stat_arrays = {

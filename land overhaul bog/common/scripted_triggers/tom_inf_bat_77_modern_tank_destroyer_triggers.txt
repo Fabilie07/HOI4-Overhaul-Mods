@@ -12,37 +12,3 @@ tom_inf_save_button_instant_click_modern_tank_destroyer_trigger = {
 	check_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_modern_tank_destroyer_1240_count }
 	check_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_modern_tank_destroyer_3850_count }
 }
-
-tom_inf_save_button_increase_modern_tank_destroyer_trigger = {
-	OR = {
-		check_variable = { tom_inf_bat_popup_77_count > tom_inf_bat_modern_tank_destroyer_77_count }
-		check_variable = { tom_inf_bat_popup_79_count > tom_inf_bat_modern_tank_destroyer_79_count }
-
-		check_variable = { tom_inf_bat_popup_7700_count > tom_inf_bat_modern_tank_destroyer_7700_count }
-		check_variable = { tom_inf_bat_popup_4010_count > tom_inf_bat_modern_tank_destroyer_4010_count }
-		
-		check_variable = { tom_inf_bat_popup_1220_count > tom_inf_bat_modern_tank_destroyer_1220_count }
-		check_variable = { tom_inf_bat_popup_1221_count > tom_inf_bat_modern_tank_destroyer_1221_count }
-		check_variable = { tom_inf_bat_popup_1222_count > tom_inf_bat_modern_tank_destroyer_1222_count }
-		check_variable = { tom_inf_bat_popup_1230_count > tom_inf_bat_modern_tank_destroyer_1230_count }
-		check_variable = { tom_inf_bat_popup_1240_count > tom_inf_bat_modern_tank_destroyer_1240_count }
-		check_variable = { tom_inf_bat_popup_3850_count > tom_inf_bat_modern_tank_destroyer_3850_count }
-	}
-}
-
-tom_inf_save_button_decrease_modern_tank_destroyer_trigger = {
-	OR = {
-		check_variable = { tom_inf_bat_popup_77_count < tom_inf_bat_modern_tank_destroyer_77_count }
-		check_variable = { tom_inf_bat_popup_79_count < tom_inf_bat_modern_tank_destroyer_79_count }
-
-		check_variable = { tom_inf_bat_popup_7700_count < tom_inf_bat_modern_tank_destroyer_7700_count }
-		check_variable = { tom_inf_bat_popup_4010_count < tom_inf_bat_modern_tank_destroyer_4010_count }
-		
-		check_variable = { tom_inf_bat_popup_1220_count < tom_inf_bat_modern_tank_destroyer_1220_count }
-		check_variable = { tom_inf_bat_popup_1221_count < tom_inf_bat_modern_tank_destroyer_1221_count }
-		check_variable = { tom_inf_bat_popup_1222_count < tom_inf_bat_modern_tank_destroyer_1222_count }
-		check_variable = { tom_inf_bat_popup_1230_count < tom_inf_bat_modern_tank_destroyer_1230_count }
-		check_variable = { tom_inf_bat_popup_1240_count < tom_inf_bat_modern_tank_destroyer_1240_count }
-		check_variable = { tom_inf_bat_popup_3850_count < tom_inf_bat_modern_tank_destroyer_3850_count }
-	}
-}

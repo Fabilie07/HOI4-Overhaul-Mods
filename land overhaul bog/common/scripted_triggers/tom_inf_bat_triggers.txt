@@ -223,6 +223,12 @@ tom_inf_save_button_instant_click_trigger = {
 		}
 		tom_inf_save_button_instant_click_modern_tank_destroyer_trigger = yes
 	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_anti_air
+		}
+		tom_inf_save_button_instant_click_anti_air_trigger = yes
+	}
 }
 
 tom_inf_battalion_minimum_size_trigger = {
@@ -448,451 +454,11 @@ tom_inf_battalion_minimum_size_trigger = {
 		}
 		check_variable = { tom_inf_bat_popup_7700_count > 3 }
 	}
-}
-
-tom_inf_save_button_increase_trigger = {
-	# Check upon saving if any new Platoons/Companies have been added
-	if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_infantry
-		}
-		tom_inf_save_button_increase_infantry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized
-		}
-		tom_inf_save_button_increase_motorized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mechanized
-		}
-		tom_inf_save_button_increase_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_cavalry
-		}
-		tom_inf_save_button_increase_cavalry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_militia
-		}
-		tom_inf_save_button_increase_militia_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_irregulars
-		}
-		tom_inf_save_button_increase_irregulars_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_penal
-		}
-		tom_inf_save_button_increase_penal_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mountaineer
-		}
-		tom_inf_save_button_increase_mountaineer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_paratrooper
-		}
-		tom_inf_save_button_increase_paratrooper_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_marine
-		}
-		tom_inf_save_button_increase_marine_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_marine_commando
-		}
-		tom_inf_save_button_increase_marine_commando_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_ranger
-		}
-		tom_inf_save_button_increase_ranger_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mountaineers_mechanized
-		}
-		tom_inf_save_button_increase_mountaineers_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_amphibious_mechanized
-		}
-		tom_inf_save_button_increase_amphibious_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_rangers_mechanized
-		}
-		tom_inf_save_button_increase_rangers_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_bicycle
-		}
-		tom_inf_save_button_increase_bicycle_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_camelry
-		}
-		tom_inf_save_button_increase_camelry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_tank
-		}
-		tom_inf_save_button_increase_light_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_tank
-		}
-		tom_inf_save_button_increase_medium_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_tank
-		}
-		tom_inf_save_button_increase_heavy_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_modern_tank
-		}
-		tom_inf_save_button_increase_modern_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_armored_car
-		}
-		tom_inf_save_button_increase_armored_car_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_artillery
-		}
-		tom_inf_save_button_increase_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_artillery
-		}
-		tom_inf_save_button_increase_motorized_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_rocket_artillery
-		}
-		tom_inf_save_button_increase_rocket_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_rocket_artillery
-		}
-		tom_inf_save_button_increase_motorized_rocket_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_spg
-		}
-		tom_inf_save_button_increase_light_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_spg
-		}
-		tom_inf_save_button_increase_medium_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_spg
-		}
-		tom_inf_save_button_increase_heavy_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_modern_spg
-		}
-		tom_inf_save_button_increase_modern_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_anti_tank
-		}
-		tom_inf_save_button_increase_anti_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_anti_tank
-		}
-		tom_inf_save_button_increase_motorized_anti_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_tank_destroyer
-		}
-		tom_inf_save_button_increase_light_tank_destroyer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_tank_destroyer
-		}
-		tom_inf_save_button_increase_medium_tank_destroyer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_tank_destroyer
-		}
-		tom_inf_save_button_increase_heavy_tank_destroyer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_modern_tank_destroyer
-		}
-		tom_inf_save_button_increase_modern_tank_destroyer_trigger = yes
-	}
-}
-
-tom_inf_save_button_decrease_trigger = {
-	# Check upon saving if any new Platoons/Companies have been added
-	if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_infantry
-		}
-		tom_inf_save_button_decrease_infantry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized
-		}
-		tom_inf_save_button_decrease_motorized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mechanized
-		}
-		tom_inf_save_button_decrease_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_cavalry
-		}
-		tom_inf_save_button_decrease_cavalry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_militia
-		}
-		tom_inf_save_button_decrease_militia_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_irregulars
-		}
-		tom_inf_save_button_decrease_irregulars_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_penal
-		}
-		tom_inf_save_button_decrease_penal_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mountaineer
-		}
-		tom_inf_save_button_decrease_mountaineer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_paratrooper
-		}
-		tom_inf_save_button_decrease_paratrooper_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_marine
-		}
-		tom_inf_save_button_decrease_marine_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_marine_commando
-		}
-		tom_inf_save_button_decrease_marine_commando_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_ranger
-		}
-		tom_inf_save_button_decrease_ranger_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_mountaineers_mechanized
-		}
-		tom_inf_save_button_decrease_mountaineers_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_amphibious_mechanized
-		}
-		tom_inf_save_button_decrease_amphibious_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_rangers_mechanized
-		}
-		tom_inf_save_button_decrease_rangers_mechanized_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_bicycle
-		}
-		tom_inf_save_button_decrease_bicycle_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_camelry
-		}
-		tom_inf_save_button_decrease_camelry_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_tank
-		}
-		tom_inf_save_button_decrease_light_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_tank
-		}
-		tom_inf_save_button_decrease_medium_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_tank
-		}
-		tom_inf_save_button_decrease_heavy_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_modern_tank
-		}
-		tom_inf_save_button_decrease_modern_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_armored_car
-		}
-		tom_inf_save_button_decrease_armored_car_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_artillery
-		}
-		tom_inf_save_button_decrease_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_artillery
-		}
-		tom_inf_save_button_decrease_motorized_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_rocket_artillery
-		}
-		tom_inf_save_button_decrease_rocket_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_rocket_artillery
-		}
-		tom_inf_save_button_decrease_motorized_rocket_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_truck_rocket_artillery
-		}
-		tom_inf_save_button_decrease_truck_rocket_artillery_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_spg
-		}
-		tom_inf_save_button_decrease_light_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_spg
-		}
-		tom_inf_save_button_decrease_medium_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_spg
-		}
-		tom_inf_save_button_decrease_heavy_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_modern_spg
-		}
-		tom_inf_save_button_decrease_modern_spg_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_anti_tank
-		}
-		tom_inf_save_button_decrease_anti_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_motorized_anti_tank
-		}
-		tom_inf_save_button_decrease_motorized_anti_tank_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_light_tank_destroyer
-		}
-		tom_inf_save_button_decrease_light_tank_destroyer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_medium_tank_destroyer
-		}
-		tom_inf_save_button_decrease_medium_tank_destroyer_trigger = yes
-	}
-	else_if = {
-		limit = {
-			has_country_flag = tom_inf_bat_current_heavy_tank_destroyer
-		}
-		tom_inf_save_button_decrease_heavy_tank_destroyer_trigger = yes
-	}
 	else_if = {
 		limit = {
-			has_country_flag = tom_inf_bat_current_modern_tank_destroyer
+			has_country_flag = tom_inf_bat_current_anti_air
 		}
-		tom_inf_save_button_decrease_modern_tank_destroyer_trigger = yes
+		check_variable = { tom_inf_bat_popup_8000_count > 3 }
 	}
 }
 
@@ -1334,6 +900,24 @@ tom_inf_company_icon_trigger = {
 			}
 		}
 		set_temp_variable = { company_icon_frame = 15 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 80 }
+				check_variable = { v = 80 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 12 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 89 }
+				check_variable = { v = 89 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 72 }
 	}
 	else_if = {
 		limit = {
@@ -2055,6 +1639,24 @@ tom_inf_platoon_icon_trigger = {
 			}
 		}
 		set_temp_variable = { platoon_icon_frame = 61 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8000 }
+				check_variable = { v = 8000 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 12 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8900 }
+				check_variable = { v = 8900 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 72 }
 	}
 	else_if = {
 		limit = {

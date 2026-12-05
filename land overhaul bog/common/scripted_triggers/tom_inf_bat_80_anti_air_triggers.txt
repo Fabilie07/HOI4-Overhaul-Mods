@@ -1,0 +1,11 @@
+tom_inf_save_button_instant_click_anti_air_trigger = {
+	check_variable = { tom_inf_bat_popup_80_count = tom_inf_bat_anti_tank_80_count }
+	check_variable = { tom_inf_bat_popup_89_count = tom_inf_bat_anti_tank_89_count }
+	
+	check_variable = { tom_inf_bat_popup_8000_count = tom_inf_bat_anti_tank_8000_count }
+	
+	check_variable = { tom_inf_bat_popup_8900_count = tom_inf_bat_anti_tank_8900_count }
+	check_variable = { tom_inf_bat_popup_1230_count = tom_inf_bat_anti_tank_1230_count }
+	check_variable = { tom_inf_bat_popup_1240_count = tom_inf_bat_anti_tank_1240_count }
+	check_variable = { tom_inf_bat_popup_3850_count = tom_inf_bat_anti_tank_3850_count }
+}

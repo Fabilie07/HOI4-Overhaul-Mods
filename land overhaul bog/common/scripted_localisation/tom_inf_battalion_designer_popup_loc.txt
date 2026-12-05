@@ -359,6 +359,15 @@ defined_text = {
 		}
 		localization_key = modern_tank_destroyer_brigade
 	}
+	text = {
+		trigger = {
+			has_country_flag = tom_inf_bat_current_anti_air
+		}
+		localization_key = anti_air_brigade
+	}
+	text = {
+		localization_key = "Error: Invalid Battalion Flag"
+	}
 }
 
 defined_text = {
@@ -586,237 +595,6 @@ defined_text = {
 			check_variable = { v = 15 }
 		}
 		localization_key = "GFX_adjuster_night_bg"
-	}
-}
-
-
-# Debug
-defined_text = {
-	name = tom_inf_bat_current_loc
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_infantry
-		}
-		localization_key = "Infantry"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_motorized
-		}
-		localization_key = "Motorized"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_mechanized
-		}
-		localization_key = "Mechanized"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_cavalry
-		}
-		localization_key = "Cavalry"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_militia
-		}
-		localization_key = "Militia"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_irregulars
-		}
-		localization_key = "Irregular Infantry"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_penal
-		}
-		localization_key = "Penal Battalion"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_mountaineer
-		}
-		localization_key = "Mountaineer"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_paratrooper
-		}
-		localization_key = "Paratrooper"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_marine
-		}
-		localization_key = "Marine"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_marine_commando
-		}
-		localization_key = "Marine Commando"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_ranger
-		}
-		localization_key = "Ranger"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_mountaineers_mechanized
-		}
-		localization_key = "Mechanized Mountaineers"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_amphibious_mechanized
-		}
-		localization_key = "Amphibious Mechanized"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_rangers_mechanized
-		}
-		localization_key = "Mechanized Rangers"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_bicycle
-		}
-		localization_key = "Bicycle Infantry"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_camelry
-		}
-		localization_key = "Camelry"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_light_tank
-		}
-		localization_key = "Light Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_medium_tank
-		}
-		localization_key = "Medium Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_heavy_tank
-		}
-		localization_key = "Heavy Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_modern_tank
-		}
-		localization_key = "Modern Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_armored_car
-		}
-		localization_key = "Armored Car"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_artillery
-		}
-		localization_key = "Artillery"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_motorized_artillery
-		}
-		localization_key = "Motorized Artillery"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_rocket_artillery
-		}
-		localization_key = "Rocket Artillery"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_motorized_rocket_artillery
-		}
-		localization_key = "Motorized Rocket Artillery"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_truck_rocket_artillery
-		}
-		localization_key = "Rocket Truck"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_light_spg
-		}
-		localization_key = "Light SPG"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_medium_spg
-		}
-		localization_key = "Medium SPG"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_heavy_spg
-		}
-		localization_key = "Heavy SPG"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_modern_spg
-		}
-		localization_key = "Modern SPG"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_anti_tank
-		}
-		localization_key = "Anti Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_motorized_anti_tank
-		}
-		localization_key = "Motorized Anti Tank"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_light_tank_destroyer
-		}
-		localization_key = "Light Tank Destroyer"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_medium_tank_destroyer
-		}
-		localization_key = "Medium Tank Destroyer"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_heavy_tank_destroyer
-		}
-		localization_key = "Heavy Tank Destroyer"
-	}
-	text = {
-		trigger = {
-			has_country_flag = tom_inf_bat_current_modern_tank_destroyer
-		}
-		localization_key = "Modern Tank Destroyer"
-	}
-	text = {
-		localization_key = "Error"
 	}
 }
 
@@ -1104,6 +882,18 @@ defined_text = {
 			check_variable = { v = 79 }
 		}
 		localization_key = tom_inf_company_79
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 80 }
+		}
+		localization_key = tom_inf_company_80
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 89 }
+		}
+		localization_key = tom_inf_company_89
 	}
 	text = {
 		trigger = {
@@ -1603,6 +1393,18 @@ defined_text = {
 		}
 		localization_key = tom_inf_platoon_7700
 	}
+	text = {
+		trigger = {
+			check_variable = { v = 8000 }
+		}
+		localization_key = tom_inf_platoon_8000
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8900 }
+		}
+		localization_key = tom_inf_platoon_8900
+	}
 }
 
 
@@ -1896,6 +1698,18 @@ defined_text = {
 			check_variable = { v = 79 }
 		}
 		localization_key = tom_inf_company_79_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 80 }
+		}
+		localization_key = tom_inf_company_80_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 89 }
+		}
+		localization_key = tom_inf_company_89_desc
 	}
 	text = {
 		trigger = {
@@ -2394,6 +2208,18 @@ defined_text = {
 			check_variable = { v = 7700 }
 		}
 		localization_key = tom_inf_platoon_7700_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8000 }
+		}
+		localization_key = tom_inf_platoon_8000_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8900 }
+		}
+		localization_key = tom_inf_platoon_8900_desc
 	}
 }
 
@@ -2982,5 +2808,17 @@ defined_text = {
 			check_variable = { v = 7700 }
 		}
 		localization_key = tom_inf_platoon_7700_stats
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8000 }
+		}
+		localization_key = tom_inf_platoon_8000_stats
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8900 }
+		}
+		localization_key = tom_inf_platoon_8900_stats
 	}
 }

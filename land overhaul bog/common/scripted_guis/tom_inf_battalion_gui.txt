@@ -44,11 +44,6 @@ scripted_gui = {
 		triggers = {
 			save_button_click_enabled = {
 				tom_inf_battalion_minimum_size_trigger = yes
-				OR = {
-					tom_inf_save_button_instant_click_trigger = yes
-					tom_inf_save_button_increase_trigger = yes
-					tom_inf_save_button_decrease_trigger = yes
-				}
 			}
 			
 			debug_button_visible = {
@@ -61,10 +56,7 @@ scripted_gui = {
 			save_button_click = {
 				if = {
 					limit = {
-						AND = {
-							tom_inf_save_button_increase_trigger = no
-							tom_inf_save_button_decrease_trigger = no
-						}
+						tom_inf_save_button_instant_click_trigger = yes
 					}
 					tom_inf_save_button_click_effect = yes
 					tom_inf_bat_close_designer_effect = yes

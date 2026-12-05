@@ -234,6 +234,16 @@ tom_inf_subunit_unavailable_trigger = {
 			check_variable = { v = 79 }
 			check_variable = { tom_inf_bat_popup_79_count = tom_inf_bat_popup_79_max }
 		}
+		
+		AND = {
+			check_variable = { v = 80 }
+			check_variable = { tom_inf_bat_popup_80_count = tom_inf_bat_popup_80_max }
+		}
+		
+		AND = {
+			check_variable = { v = 89 }
+			check_variable = { tom_inf_bat_popup_89_count = tom_inf_bat_popup_89_max }
+		}
 	
 		AND = {
 			check_variable = { v = 1000 }
@@ -788,6 +798,16 @@ tom_inf_subunit_unavailable_trigger = {
 			check_variable = { v = 7700 }
 			check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_max }
 		}
+		
+		AND = {
+			check_variable = { v = 8000 }
+			check_variable = { tom_inf_bat_popup_8000_count = tom_inf_bat_popup_8000_max }
+		}
+		
+		AND = {
+			check_variable = { v = 8900 }
+			check_variable = { tom_inf_bat_popup_8900_count > 0 }
+		}
 	}
 }
 
@@ -940,5 +960,9 @@ tom_inf_remove_unavailable_trigger = {
 	AND = {
 		check_variable = { tom_inf_bat_current_value = 7700 }
 		check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 8000 }
+		check_variable = { tom_inf_bat_popup_8000_count = tom_inf_bat_popup_8000_min }
 	}
 }

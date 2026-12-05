@@ -100,7 +100,6 @@ COMPANY IDs:
 52: Rocket Artillery
 53: Motorized Rocket Artillery
 54: Truck-Mounted Rocket Artillery
-58: Artillery Support
 59: Artillery Service
 
 60: Light SPG
