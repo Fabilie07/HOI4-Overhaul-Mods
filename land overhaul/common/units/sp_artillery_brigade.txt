@@ -25,7 +25,8 @@ sub_units = {
 			category_army
 		}		
 
-		combat_width = 3
+		combat_width = 1
+		transport = light_tank_artillery_chassis
 
 		need = {
 			light_tank_artillery_chassis = 12
@@ -37,11 +38,12 @@ sub_units = {
 		training_time = 180
 		weight = 1
 		supply_consumption = 0.34
-
-		soft_attack = 0.6
-		ap_attack = -0.2
+		
+		# Combat Width Nerfs
+		soft_attack = -0.5
+		hard_attack = -0.5
 		breakthrough = -0.5
-		armor_value = -0.5
+		defense = -0.5
 
 		suppression = 1.25
 
@@ -96,8 +98,10 @@ sub_units = {
 			category_self_propelled_artillery
 			category_mechanical
 			category_army
-		}		
-		combat_width = 3
+		}
+		
+		combat_width = 1
+		transport = medium_tank_artillery_chassis
 
 		need = {
 			medium_tank_artillery_chassis = 12
@@ -110,10 +114,11 @@ sub_units = {
 		weight = 1.25
 		supply_consumption = 0.4
 
-		soft_attack = 0.5
-		ap_attack = -0.2
-		breakthrough = -0.4
-		armor_value = -0.5
+		# Combat Width Nerfs
+		soft_attack = -0.5
+		hard_attack = -0.5
+		breakthrough = -0.5
+		defense = -0.5
 
 		suppression = 1.5
 
@@ -174,7 +179,8 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 3
+		combat_width = 1
+		transport = heavy_tank_artillery_chassis
 
 		need = {
 			heavy_tank_artillery_chassis = 12
@@ -185,11 +191,12 @@ sub_units = {
 		max_strength = 1
 		weight = 1.5
 		supply_consumption = 0.46
-
-		soft_attack = 0.4
-		ap_attack = -0.2
-		breakthrough = -0.3
-		armor_value = -0.5
+		
+		# Combat Width Nerfs
+		soft_attack = -0.5
+		hard_attack = -0.5
+		breakthrough = -0.5
+		defense = -0.5
 
 		suppression = 1.5
 
@@ -250,7 +257,8 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 3
+		combat_width = 1
+		transport = modern_tank_artillery_chassis
 
 		need = {
 			modern_tank_artillery_chassis = 12
@@ -263,10 +271,11 @@ sub_units = {
 		weight = 1.5
 		supply_consumption = 0.4
 		
-		soft_attack = 0.5
-		ap_attack = -0.2
-		breakthrough = -0.35
-		armor_value = -0.5
+		# Combat Width Nerfs
+		soft_attack = -0.5
+		hard_attack = -0.5
+		breakthrough = -0.5
+		defense = -0.5
 
 		suppression = 1.5
 
@@ -325,10 +334,11 @@ sub_units = {
 		}
 		
 
-		combat_width = 4
+		combat_width = 1.5
+		transport = super_heavy_tank_artillery_chassis
 
 		need = {
-			super_heavy_tank_artillery_chassis = 12
+			super_heavy_tank_artillery_chassis = 6
 		}
 		manpower = 500
 		max_organisation = 0
@@ -337,11 +347,6 @@ sub_units = {
 		training_time = 180
 		weight = 1.75
 		supply_consumption = 0.6
-
-		soft_attack = 0.8
-		hard_attack = 0.5
-		ap_attack = -0.2
-		defense = 0.5
 		
 		suppression = 1.75
 

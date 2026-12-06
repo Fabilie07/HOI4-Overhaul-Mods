@@ -11,7 +11,7 @@ sub_units = {
 			armor
 		}
 		
-		group = armor_combat_support
+		group = armor
 
 		categories = {
 			category_tanks
@@ -25,7 +25,7 @@ sub_units = {
 		combat_width = 3
 
 		need = {
-			super_heavy_tank_chassis = 16
+			super_heavy_tank_chassis = 18
 		}
 
 		manpower = 500
@@ -38,14 +38,6 @@ sub_units = {
 		supply_consumption = 0.4
 		
 		suppression = 2.5
-		
-		soft_attack = 0.5
-		hard_attack = 0.5
-		ap_attack = 0.8
-		breakthrough = 0.5
-		defense = 0.5
-		
-		armor_value = 0.8
 
 		forest = {
 		    attack = -0.4

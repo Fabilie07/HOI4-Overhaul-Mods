@@ -22,7 +22,7 @@ sub_units = {
 			category_artillery
 		}
 
-		combat_width = 3
+		combat_width = 1
 
 		manpower = 500
 		need = {
@@ -104,7 +104,7 @@ sub_units = {
 			category_mobile_and_mobile_combat_sup
 		}
 
-		combat_width = 3
+		combat_width = 1
 		transport = motorized_equipment
 		manpower = 500
 
@@ -184,7 +184,7 @@ sub_units = {
 			category_rocket_artillery
 		}		
 
-		combat_width = 3
+		combat_width = 1
 
 		need = {
 			rocket_artillery_equipment = 12
@@ -265,7 +265,7 @@ sub_units = {
 			category_mobile_and_mobile_combat_sup
 		}		
 
-		combat_width = 3
+		combat_width = 1
 		transport = motorized_equipment
 		need = {
 			rocket_artillery_equipment = 12
@@ -343,7 +343,7 @@ sub_units = {
 			category_mobile_and_mobile_combat_sup
 		}		
 
-		combat_width = 3
+		combat_width = 1
 
 		need = {
 			motorized_rocket_equipment = 12

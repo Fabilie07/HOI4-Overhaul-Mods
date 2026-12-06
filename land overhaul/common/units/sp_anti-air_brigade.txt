@@ -23,10 +23,10 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 1
+		combat_width = 2
 
 		need = {
-			light_tank_aa_chassis = 24
+			light_tank_aa_chassis = 36
 		}
 		manpower = 500
 		max_organisation = 0
@@ -36,12 +36,9 @@ sub_units = {
 		weight = 1
 		supply_consumption = 0.1
 
-		soft_attack = -0.5
-		hard_attack = -0.5
-		breakthrough = -0.5
-		defense = -0.5
-
 		suppression = 0.75
+		
+		transport = light_tank_aa_chassis
 
 		forest = {
 		    attack = -0.2
@@ -94,7 +91,7 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 1
+		combat_width = 2
 
 		need = {
 			medium_tank_aa_chassis = 24
@@ -107,12 +104,9 @@ sub_units = {
 		weight = 1.25
 		supply_consumption = 0.1
 
-		soft_attack = -0.5
-		hard_attack = -0.5
-		breakthrough = -0.5
-		defense = -0.5
-
 		suppression = 0.8
+		
+		transport = medium_tank_aa_chassis
 
 		forest = {
 		    attack = -0.3
@@ -169,7 +163,7 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 1
+		combat_width = 2
 
 		need = {
 			heavy_tank_aa_chassis = 24
@@ -181,12 +175,9 @@ sub_units = {
 		weight = 1.5
 		supply_consumption = 0.1
 
-		soft_attack = -0.5
-		hard_attack = -0.5
-		breakthrough = -0.5
-		defense = -0.5
-
 		suppression = 0.75
+		
+		transport = heavy_tank_aa_chassis
 
 		forest = {
 		    attack = -0.40
@@ -243,7 +234,7 @@ sub_units = {
 			category_army
 		}
 
-		combat_width = 1
+		combat_width = 2
 
 		need = {
 			modern_tank_aa_chassis = 24
@@ -256,12 +247,9 @@ sub_units = {
 		weight = 1.5
 		supply_consumption = 0.1
 
-		soft_attack = -0.5
-		hard_attack = -0.5
-		breakthrough = -0.5
-		defense = -0.5
-
 		suppression = 2
+		
+		transport = modern_tank_aa_chassis
 
 		forest = {
 		    attack = -0.3
@@ -317,10 +305,10 @@ sub_units = {
 			anti_air
 		}
 
-		combat_width = 2
+		combat_width = 3
 
 		need = {
-			super_heavy_tank_aa_chassis = 12
+			super_heavy_tank_aa_chassis = 18
 		}
 		manpower = 500
 		max_organisation = 0
@@ -330,9 +318,8 @@ sub_units = {
 		weight = 1.75
 		supply_consumption = 0.2
 
-		breakthrough = -0.1
-
 		suppression = 2
+		transport = super_heavy_tank_aa_chassis
 
 		forest = {
 		    attack = -0.40
