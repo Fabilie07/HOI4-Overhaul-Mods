@@ -175,8 +175,8 @@ equipments = {
 		}
 
 		maximum_speed 	= 7
-		defense 	= 2
-		breakthrough 	= 12
+		defense 	= 1
+		breakthrough 	= 9
 		hardness 	= 0.5
 		armor_value 	= 3
 		suppression = 3
@@ -216,6 +216,8 @@ equipments = {
 		maximum_speed = 9
 		build_cost_ic = 2.5
 		reliability = 0.9
+		breakthrough = 14
+		defense = 2
 		armor_value = 10
 		hardness = 0.6
 		
@@ -237,6 +239,8 @@ equipments = {
 		maximum_speed = 11
 		build_cost_ic = 4
 		reliability = 1.0
+		breakthrough = 18
+		defense = 3
 		armor_value = 18
 		hardness = 0.7
 		
@@ -258,6 +262,8 @@ equipments = {
 		maximum_speed = 13
 		build_cost_ic = 4.8
 		reliability = 1.1
+		breakthrough = 26
+		defense = 4
 		armor_value = 24
 		hardness = 0.8
 		
@@ -279,6 +285,8 @@ equipments = {
 		maximum_speed = 15
 		build_cost_ic = 5.6
 		reliability = 1.1
+		breakthrough = 32
+		defense = 5
 		armor_value = 30
 		hardness = 0.8
 		
