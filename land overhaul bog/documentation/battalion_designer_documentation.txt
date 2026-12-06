@@ -124,8 +124,8 @@ COMPANY IDs:
 89: AA Service
 
 90: Light Tank Amphibious
-91: Medium Tank Amphibious
-92: Heavy Tank Amphibious
+92: Medium Tank Amphibious
+94: Heavy Tank Amphibious
 
 
 PLATOON IDs: #Platoon ID: Company ID + Identifier
