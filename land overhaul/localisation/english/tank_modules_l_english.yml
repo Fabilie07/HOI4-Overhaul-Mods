@@ -123,6 +123,10 @@
  ac_close_support_gun_desc:0 "The short breach allows large payloads to be delivered in cramped conditions. Is ineffective against armor."
  ac_medium_cannon:0 "Medium Cannon"
  ac_medium_cannon_desc:0 "A large caliber and barrel, providing both power and penetration."
+ ac_medium_cannon_2:0 "Improved Medium Cannon"
+ ac_medium_cannon_2_desc:0 "An increase in caliber and velocity, along with more modern ammunition, improve all aspects of this gun."
+ ac_recoilless_rifle_1:0 "Recoilless Rifle"
+ ac_recoilless_rifle_1_desc:0 "A cannon with open ports that the recoil pressure can escape. This limits mechanical strain, but also projectile velocity."
 
  mech_machine_gun_mount:0 "Machine Gun Mount"
  mech_machine_gun_mount_desc:0 "A mount that can be used to affix infantry weapons to the chassis."
