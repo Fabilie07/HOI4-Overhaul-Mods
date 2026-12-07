@@ -1,4 +1,4 @@
-version="1.02"
+version="1.03"
 tags={
 	"Balance"
 	"Military"
@@ -14,5 +14,5 @@ dependencies={
 	"Kaiserreich"
 }
 name="*DEV* NSB Tank Overhaul"
-supported_version="1.19.*"
+supported_version="1.20.*"
 remote_file_id="3279528602"

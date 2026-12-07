@@ -11,5 +11,5 @@ dependencies={
 	"Kaiserreich"
 }
 name="*DEV* MTG Navy Overhaul"
-supported_version="1.19.*"
+supported_version="1.20.*"
 remote_file_id="3345879306"
