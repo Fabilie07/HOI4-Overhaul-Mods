@@ -54,6 +54,19 @@
  TOM_INF_TERRAIN_ATTACK_TT:0 "Attack: [?tom_inf_bat_popup_terrain_attack_array^i|%%+=0]"
  TOM_INF_TERRAIN_DEFENSE_TT:0 "Defense & Breakthrough: [?tom_inf_bat_popup_terrain_defense_array^i|%%+=0]"
  
+ TOM_INF_AI_DEBUG_QUEUE_BAT:0 "[?tom_inf_bat_ai_action_queue_bat^index]"
+ TOM_INF_AI_DEBUG_QUEUE_PLAT:0 "[?tom_inf_bat_ai_action_queue_plat^index]"
+ TOM_INF_AI_DEBUG_QUEUE_ADD:0 "[?tom_inf_bat_ai_action_queue_add^index]"
+ 
+ TOM_INF_AI_DEBUG_EQUIPMENT_TYPE:0 "[?equipment_type.GetTokenLocalizedKey]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_1:0 "[?tom_inf_bat_ai_watchlist_count_1^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_2:0 "[?tom_inf_bat_ai_watchlist_count_2^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_3:0 "[?tom_inf_bat_ai_watchlist_count_3^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_4:0 "[?tom_inf_bat_ai_watchlist_count_4^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_5:0 "[?tom_inf_bat_ai_watchlist_count_5^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_6:0 "[?tom_inf_bat_ai_watchlist_count_6^index]"
+ TOM_INF_AI_DEBUG_EQUIPMENT_COUNT_7:0 "[?tom_inf_bat_ai_watchlist_count_7^index]"
+ 
  tom_inf_company_10:0 "Rifle Company"
  tom_inf_company_11:0 "Support Company"
  tom_inf_company_12:0 "Service Company"

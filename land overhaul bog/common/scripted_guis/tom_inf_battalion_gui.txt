@@ -6,13 +6,36 @@ scripted_gui = {
 		window_name = "tom_inf_battalion_window"
 		
 		effects = {
-			battalion_button_click = { tom_inf_bat_open_designer_effect = yes }
+			battalion_button_click = {
+				if = {
+					limit = { # Same Trigger as below, but looks nicer if it's here
+						tom_inf_bat_ai_has_automatic_designer_on = no
+						NOT = { has_country_flag = tom_inf_battalion_designer_open }
+					}
+					tom_inf_bat_open_designer_effect = yes
+				}
+			}
 			switch_battalion_right_button_click = { tom_inf_bat_cycle_right_effect = yes }
 			switch_battalion_left_button_click = { tom_inf_bat_cycle_left_effect = yes }
 			switch_battalion_right_button_shift_click = { tom_inf_bat_cycle_right_shift_effect = yes }
 			switch_battalion_left_button_shift_click = { tom_inf_bat_cycle_left_shift_effect = yes }
 			
 			switch_battalion_type_button_click = { tom_inf_bat_next_category_effect = yes }
+		}
+		
+		triggers = {
+			switch_battalion_right_button_click_enabled = {
+				tom_inf_bat_ai_has_automatic_designer_on = no
+				NOT = { has_country_flag = tom_inf_battalion_designer_open }
+			}
+			switch_battalion_left_button_click_enabled = {
+				tom_inf_bat_ai_has_automatic_designer_on = no
+				NOT = { has_country_flag = tom_inf_battalion_designer_open }
+			}
+			switch_battalion_type_button_click_enabled = {
+				tom_inf_bat_ai_has_automatic_designer_on = no
+				NOT = { has_country_flag = tom_inf_battalion_designer_open }
+			}
 		}
 		
 		properties = {
@@ -363,6 +386,30 @@ scripted_gui = {
 		effects = {
 			cancel_button_click = {
 				clr_country_flag = tom_inf_bat_debug_open
+			}
+		}
+	}
+	
+	tom_inf_battalion_ai_debug_gui = {
+		parent_window_token = top_bar
+		window_name = "tom_inf_ai_debug_window"
+		
+		visible = {
+			always = no
+			is_debug = yes
+		}
+		
+		dynamic_lists = {
+			queue_grid = {
+				array = tom_inf_bat_ai_action_queue_bat
+				index = index
+				entry_container = "tom_inf_ai_debug_queue_entry"
+			}
+			equipment_grid = {
+				array = tom_inf_bat_ai_watchlist_equipment
+				value = equipment_type
+				index = index
+				entry_container = "tom_inf_ai_debug_equipment_entry"
 			}
 		}
 	}

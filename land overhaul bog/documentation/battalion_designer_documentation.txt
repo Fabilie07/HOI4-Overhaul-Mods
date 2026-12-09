@@ -305,6 +305,33 @@ All else: Empty Add
 # Modern Tank Destroyer
 7700: Modern Tank Destroyer
 
+# Anti Air
+8000: Anti-Air Gun
+
+# Mot Anti Air
+8100: Motorized Anti-Air Gun
+
+# Light SPAA
+8400: Light SPAA
+
+# Medium SPAA
+8500: Medium SPAA
+
+# Heavy SPAA
+8600: Heavy SPAA
+
+# Modern SPAA
+8700: Modern SPAA
+
+# Light Amphibious Tank
+9000: Light Amphibious Tank
+
+# Medium Amphibious Tank
+9200: Medium Amphibious Tank
+
+# Heavy Amphibious Tank
+9400: Heavy Amphibious Tank
+
 
 PLATOON GUI IDs: # The Frame of STRIP_subunit_slot_icon
 1: Empty Add

@@ -1,7 +1,9 @@
 tom_inf_bat_open_designer_effect = {
 	set_country_flag = tom_inf_battalion_designer_open
-	
+	tom_inf_bat_open_designer_setup_effect = yes
+}
 
+tom_inf_bat_open_designer_setup_effect = {
 	if = {
 		limit = {
 			has_country_flag = tom_inf_bat_current_infantry
@@ -354,6 +356,8 @@ tom_inf_bat_close_designer_effect = {
 	clear_array = tom_inf_bat_popup_terrain_movement_array
 	clear_array = tom_inf_bat_popup_terrain_attack_array
 	clear_array = tom_inf_bat_popup_terrain_defense_array
+	
+	tom_inf_bat_clear_battalion_popup_counts = yes
 }
 
 tom_inf_company_reference_effect = {
@@ -882,7 +886,12 @@ tom_inf_company_reference_effect = {
 tom_inf_company_platoon_reference_effect = {
 	set_temp_variable = { company_index = platoon_index }
 	modulo_temp_variable = { company_index = 6 }
-	
+		
+	set_temp_variable = { company = tom_inf_battalion_company_array^company_index }
+	tom_inf_bat_get_company_platoon_array = yes
+}
+
+tom_inf_bat_get_company_platoon_array = {
 	clear_array = tom_inf_bat_temp_slot_add_array
 	
 	if = {
@@ -895,10 +904,10 @@ tom_inf_company_platoon_reference_effect = {
 		}
 		add_to_array = { tom_inf_bat_temp_slot_add_array = -1 }
 	}
-		
+	
 	if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 10 }
+			check_variable = { company = 10 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_10_platoons_array
@@ -908,7 +917,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 11 }
+			check_variable = { company = 11 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_11_platoons_array
@@ -918,7 +927,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 12 }
+			check_variable = { company = 12 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_12_platoons_array
@@ -928,7 +937,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 13 }
+			check_variable = { company = 13 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_13_platoons_array
@@ -938,7 +947,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 14 }
+			check_variable = { company = 14 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_14_platoons_array
@@ -948,7 +957,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 15 }
+			check_variable = { company = 15 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_15_platoons_array
@@ -958,7 +967,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 16 }
+			check_variable = { company = 16 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_16_platoons_array
@@ -968,7 +977,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 17 }
+			check_variable = { company = 17 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_17_platoons_array
@@ -978,7 +987,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 18 }
+			check_variable = { company = 18 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_18_platoons_array
@@ -988,7 +997,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 20 }
+			check_variable = { company = 20 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_20_platoons_array
@@ -998,7 +1007,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 21 }
+			check_variable = { company = 21 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_21_platoons_array
@@ -1008,7 +1017,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 22 }
+			check_variable = { company = 22 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_22_platoons_array
@@ -1018,7 +1027,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 23 }
+			check_variable = { company = 23 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_23_platoons_array
@@ -1028,7 +1037,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 24 }
+			check_variable = { company = 24 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_24_platoons_array
@@ -1038,7 +1047,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 30 }
+			check_variable = { company = 30 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_30_platoons_array
@@ -1048,7 +1057,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 32 }
+			check_variable = { company = 32 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_32_platoons_array
@@ -1058,7 +1067,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 34 }
+			check_variable = { company = 34 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_34_platoons_array
@@ -1068,7 +1077,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 35 }
+			check_variable = { company = 35 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_35_platoons_array
@@ -1078,7 +1087,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 36 }
+			check_variable = { company = 36 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_36_platoons_array
@@ -1088,7 +1097,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 37 }
+			check_variable = { company = 37 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_37_platoons_array
@@ -1098,7 +1107,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 38 }
+			check_variable = { company = 38 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_38_platoons_array
@@ -1108,7 +1117,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 40 }
+			check_variable = { company = 40 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_40_platoons_array
@@ -1118,7 +1127,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 41 }
+			check_variable = { company = 41 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_41_platoons_array
@@ -1128,7 +1137,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 42 }
+			check_variable = { company = 42 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_42_platoons_array
@@ -1138,7 +1147,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 43 }
+			check_variable = { company = 43 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_43_platoons_array
@@ -1148,7 +1157,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 44 }
+			check_variable = { company = 44 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_44_platoons_array
@@ -1158,7 +1167,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 45 }
+			check_variable = { company = 45 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_45_platoons_array
@@ -1168,7 +1177,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 46 }
+			check_variable = { company = 46 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_46_platoons_array
@@ -1178,7 +1187,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 47 }
+			check_variable = { company = 47 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_47_platoons_array
@@ -1188,7 +1197,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 50 }
+			check_variable = { company = 50 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_50_platoons_array
@@ -1198,7 +1207,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 51 }
+			check_variable = { company = 51 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_51_platoons_array
@@ -1208,7 +1217,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 52 }
+			check_variable = { company = 52 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_52_platoons_array
@@ -1218,7 +1227,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 53 }
+			check_variable = { company = 53 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_53_platoons_array
@@ -1228,7 +1237,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 54 }
+			check_variable = { company = 54 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_54_platoons_array
@@ -1238,7 +1247,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 59 }
+			check_variable = { company = 59 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_59_platoons_array
@@ -1248,7 +1257,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 60 }
+			check_variable = { company = 60 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_60_platoons_array
@@ -1258,7 +1267,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 62 }
+			check_variable = { company = 62 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_62_platoons_array
@@ -1268,7 +1277,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 64 }
+			check_variable = { company = 64 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_64_platoons_array
@@ -1278,7 +1287,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 66 }
+			check_variable = { company = 66 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_66_platoons_array
@@ -1288,7 +1297,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 70 }
+			check_variable = { company = 70 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_70_platoons_array
@@ -1298,7 +1307,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 71 }
+			check_variable = { company = 71 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_71_platoons_array
@@ -1308,7 +1317,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 74 }
+			check_variable = { company = 74 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_74_platoons_array
@@ -1318,7 +1327,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 75 }
+			check_variable = { company = 75 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_75_platoons_array
@@ -1328,7 +1337,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 76 }
+			check_variable = { company = 76 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_76_platoons_array
@@ -1338,7 +1347,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 77 }
+			check_variable = { company = 77 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_77_platoons_array
@@ -1348,7 +1357,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 79 }
+			check_variable = { company = 79 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_79_platoons_array
@@ -1358,7 +1367,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 80 }
+			check_variable = { company = 80 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_80_platoons_array
@@ -1368,7 +1377,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 81 }
+			check_variable = { company = 81 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_81_platoons_array
@@ -1378,7 +1387,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 84 }
+			check_variable = { company = 84 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_84_platoons_array
@@ -1388,7 +1397,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 85 }
+			check_variable = { company = 85 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_85_platoons_array
@@ -1398,7 +1407,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 86 }
+			check_variable = { company = 86 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_86_platoons_array
@@ -1408,7 +1417,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 87 }
+			check_variable = { company = 87 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_87_platoons_array
@@ -1418,7 +1427,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 89 }
+			check_variable = { company = 89 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_89_platoons_array
@@ -1428,7 +1437,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 90 }
+			check_variable = { company = 90 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_90_platoons_array
@@ -1438,7 +1447,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 91 }
+			check_variable = { company = 91 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_91_platoons_array
@@ -1448,7 +1457,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 92 }
+			check_variable = { company = 92 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_92_platoons_array
@@ -1458,7 +1467,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 93 }
+			check_variable = { company = 93 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_93_platoons_array
@@ -1468,7 +1477,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 94 }
+			check_variable = { company = 94 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_94_platoons_array
@@ -1478,7 +1487,7 @@ tom_inf_company_platoon_reference_effect = {
 	}
 	else_if = {
 		limit = {
-			check_variable = { tom_inf_battalion_company_array^company_index = 95 }
+			check_variable = { company = 95 }
 		}
 		for_each_loop = {
 			array = tom_inf_bat_95_platoons_array
@@ -1538,14 +1547,34 @@ tom_inf_subunit_add_effect = {
 			}
 			
 			tom_inf_battalion_platoon_remove_effect = yes
-			remove_from_array = {
-				array = tom_inf_battalion_platoon_array
-				index = tom_inf_bat_current_slot
-			}
-			add_to_array = {
-				array = tom_inf_battalion_platoon_array
-				value = 0
-				index = tom_inf_bat_current_slot
+			
+			# Move other Platoons down
+			set_temp_variable = { next_slot = tom_inf_bat_current_slot }
+			while_loop_effect = {
+				limit = {
+					check_variable = { next_slot < 29 }
+				}
+				add_to_temp_variable = { next_slot = 6 }
+				
+				if = {
+					limit = {
+						check_variable = { next_slot < 29 }
+					}
+					set_temp_variable = { next_platoon_id = tom_inf_battalion_platoon_array^next_slot }
+				}
+				else = {
+					set_temp_variable = { next_platoon_id = 0 }
+				}
+				remove_from_array = {
+					array = tom_inf_battalion_platoon_array
+					index = tom_inf_bat_current_slot
+				}
+				add_to_array = {
+					array = tom_inf_battalion_platoon_array
+					value = next_platoon_id
+					index = tom_inf_bat_current_slot
+				}
+				add_to_variable = { tom_inf_bat_current_slot = 6 }
 			}
 		}
 		else = {
@@ -10736,4 +10765,157 @@ tom_inf_bat_clear_battalion_flag_effect = {
 	clr_country_flag = tom_inf_bat_current_amphibious_light_tank
 	clr_country_flag = tom_inf_bat_current_amphibious_medium_tank
 	clr_country_flag = tom_inf_bat_current_amphibious_heavy_tank
+}
+
+tom_inf_bat_clear_battalion_popup_counts = {
+	# With more units, this is now necessary to prevent leftover values
+	set_variable = { tom_inf_bat_popup_10_count = 0 }
+	set_variable = { tom_inf_bat_popup_11_count = 0 }
+	set_variable = { tom_inf_bat_popup_12_count = 0 }
+	set_variable = { tom_inf_bat_popup_13_count = 0 }
+	set_variable = { tom_inf_bat_popup_14_count = 0 }
+	set_variable = { tom_inf_bat_popup_15_count = 0 }
+	set_variable = { tom_inf_bat_popup_16_count = 0 }
+	set_variable = { tom_inf_bat_popup_17_count = 0 }
+	set_variable = { tom_inf_bat_popup_18_count = 0 }
+	set_variable = { tom_inf_bat_popup_20_count = 0 }
+	set_variable = { tom_inf_bat_popup_21_count = 0 }
+	set_variable = { tom_inf_bat_popup_22_count = 0 }
+	set_variable = { tom_inf_bat_popup_23_count = 0 }
+	set_variable = { tom_inf_bat_popup_24_count = 0 }
+	set_variable = { tom_inf_bat_popup_30_count = 0 }
+	set_variable = { tom_inf_bat_popup_32_count = 0 }
+	set_variable = { tom_inf_bat_popup_34_count = 0 }
+	set_variable = { tom_inf_bat_popup_35_count = 0 }
+	set_variable = { tom_inf_bat_popup_36_count = 0 }
+	set_variable = { tom_inf_bat_popup_37_count = 0 }
+	set_variable = { tom_inf_bat_popup_38_count = 0 }
+	set_variable = { tom_inf_bat_popup_40_count = 0 }
+	set_variable = { tom_inf_bat_popup_41_count = 0 }
+	set_variable = { tom_inf_bat_popup_42_count = 0 }
+	set_variable = { tom_inf_bat_popup_43_count = 0 }
+	set_variable = { tom_inf_bat_popup_44_count = 0 }
+	set_variable = { tom_inf_bat_popup_45_count = 0 }
+	set_variable = { tom_inf_bat_popup_46_count = 0 }
+	set_variable = { tom_inf_bat_popup_47_count = 0 }
+	set_variable = { tom_inf_bat_popup_50_count = 0 }
+	set_variable = { tom_inf_bat_popup_51_count = 0 }
+	set_variable = { tom_inf_bat_popup_52_count = 0 }
+	set_variable = { tom_inf_bat_popup_53_count = 0 }
+	set_variable = { tom_inf_bat_popup_54_count = 0 }
+	set_variable = { tom_inf_bat_popup_59_count = 0 }
+	set_variable = { tom_inf_bat_popup_60_count = 0 }
+	set_variable = { tom_inf_bat_popup_62_count = 0 }
+	set_variable = { tom_inf_bat_popup_64_count = 0 }
+	set_variable = { tom_inf_bat_popup_66_count = 0 }
+	set_variable = { tom_inf_bat_popup_70_count = 0 }
+	set_variable = { tom_inf_bat_popup_71_count = 0 }
+	set_variable = { tom_inf_bat_popup_74_count = 0 }
+	set_variable = { tom_inf_bat_popup_75_count = 0 }
+	set_variable = { tom_inf_bat_popup_76_count = 0 }
+	set_variable = { tom_inf_bat_popup_77_count = 0 }
+	set_variable = { tom_inf_bat_popup_79_count = 0 }
+	set_variable = { tom_inf_bat_popup_80_count = 0 }
+	set_variable = { tom_inf_bat_popup_81_count = 0 }
+	set_variable = { tom_inf_bat_popup_84_count = 0 }
+	set_variable = { tom_inf_bat_popup_85_count = 0 }
+	set_variable = { tom_inf_bat_popup_86_count = 0 }
+	set_variable = { tom_inf_bat_popup_87_count = 0 }
+	set_variable = { tom_inf_bat_popup_90_count = 0 }
+	set_variable = { tom_inf_bat_popup_92_count = 0 }
+	set_variable = { tom_inf_bat_popup_94_count = 0 }
+	
+	set_variable = { tom_inf_bat_popup_1000_count = 0 }
+	set_variable = { tom_inf_bat_popup_1001_count = 0 }
+	set_variable = { tom_inf_bat_popup_1002_count = 0 }
+	set_variable = { tom_inf_bat_popup_1003_count = 0 }
+	set_variable = { tom_inf_bat_popup_1010_count = 0 }
+	set_variable = { tom_inf_bat_popup_1020_count = 0 }
+	set_variable = { tom_inf_bat_popup_1021_count = 0 }
+	set_variable = { tom_inf_bat_popup_1100_count = 0 }
+	set_variable = { tom_inf_bat_popup_1101_count = 0 }
+	set_variable = { tom_inf_bat_popup_1102_count = 0 }
+	set_variable = { tom_inf_bat_popup_1110_count = 0 }
+	set_variable = { tom_inf_bat_popup_1111_count = 0 }
+	set_variable = { tom_inf_bat_popup_1112_count = 0 }
+	set_variable = { tom_inf_bat_popup_1113_count = 0 }
+	set_variable = { tom_inf_bat_popup_1120_count = 0 }
+	set_variable = { tom_inf_bat_popup_1121_count = 0 }
+	set_variable = { tom_inf_bat_popup_1122_count = 0 }
+	set_variable = { tom_inf_bat_popup_1130_count = 0 }
+	set_variable = { tom_inf_bat_popup_1200_count = 0 }
+	set_variable = { tom_inf_bat_popup_1201_count = 0 }
+	set_variable = { tom_inf_bat_popup_1210_count = 0 }
+	set_variable = { tom_inf_bat_popup_1211_count = 0 }
+	set_variable = { tom_inf_bat_popup_1212_count = 0 }
+	set_variable = { tom_inf_bat_popup_1220_count = 0 }
+	set_variable = { tom_inf_bat_popup_1221_count = 0 }
+	set_variable = { tom_inf_bat_popup_1222_count = 0 }
+	set_variable = { tom_inf_bat_popup_1223_count = 0 }
+	set_variable = { tom_inf_bat_popup_1230_count = 0 }
+	set_variable = { tom_inf_bat_popup_1240_count = 0 }
+	set_variable = { tom_inf_bat_popup_1300_count = 0 }
+	set_variable = { tom_inf_bat_popup_1400_count = 0 }
+	set_variable = { tom_inf_bat_popup_1500_count = 0 }
+	set_variable = { tom_inf_bat_popup_1600_count = 0 }
+	set_variable = { tom_inf_bat_popup_1700_count = 0 }
+	set_variable = { tom_inf_bat_popup_1800_count = 0 }
+	set_variable = { tom_inf_bat_popup_2000_count = 0 }
+	set_variable = { tom_inf_bat_popup_2100_count = 0 }
+	set_variable = { tom_inf_bat_popup_2200_count = 0 }
+	set_variable = { tom_inf_bat_popup_2300_count = 0 }
+	set_variable = { tom_inf_bat_popup_2400_count = 0 }
+	set_variable = { tom_inf_bat_popup_3000_count = 0 }
+	set_variable = { tom_inf_bat_popup_3200_count = 0 }
+	set_variable = { tom_inf_bat_popup_3400_count = 0 }
+	set_variable = { tom_inf_bat_popup_3500_count = 0 }
+	set_variable = { tom_inf_bat_popup_3600_count = 0 }
+	set_variable = { tom_inf_bat_popup_3700_count = 0 }
+	set_variable = { tom_inf_bat_popup_3810_count = 0 }
+	set_variable = { tom_inf_bat_popup_3812_count = 0 }
+	set_variable = { tom_inf_bat_popup_3822_count = 0 }
+	set_variable = { tom_inf_bat_popup_3830_count = 0 }
+	set_variable = { tom_inf_bat_popup_3840_count = 0 }
+	set_variable = { tom_inf_bat_popup_3850_count = 0 }
+	set_variable = { tom_inf_bat_popup_4000_count = 0 }
+	set_variable = { tom_inf_bat_popup_4001_count = 0 }
+	set_variable = { tom_inf_bat_popup_4010_count = 0 }
+	set_variable = { tom_inf_bat_popup_4200_count = 0 }
+	set_variable = { tom_inf_bat_popup_4201_count = 0 }
+	set_variable = { tom_inf_bat_popup_4400_count = 0 }
+	set_variable = { tom_inf_bat_popup_4401_count = 0 }
+	set_variable = { tom_inf_bat_popup_4600_count = 0 }
+	set_variable = { tom_inf_bat_popup_4700_count = 0 }
+	set_variable = { tom_inf_bat_popup_5000_count = 0 }
+	set_variable = { tom_inf_bat_popup_5100_count = 0 }
+	set_variable = { tom_inf_bat_popup_5200_count = 0 }
+	set_variable = { tom_inf_bat_popup_5300_count = 0 }
+	set_variable = { tom_inf_bat_popup_5400_count = 0 }
+	set_variable = { tom_inf_bat_popup_5900_count = 0 }
+	set_variable = { tom_inf_bat_popup_5910_count = 0 }
+	set_variable = { tom_inf_bat_popup_5911_count = 0 }
+	set_variable = { tom_inf_bat_popup_5920_count = 0 }
+	set_variable = { tom_inf_bat_popup_5921_count = 0 }
+	set_variable = { tom_inf_bat_popup_5922_count = 0 }
+	set_variable = { tom_inf_bat_popup_5923_count = 0 }
+	set_variable = { tom_inf_bat_popup_5924_count = 0 }
+	set_variable = { tom_inf_bat_popup_6000_count = 0 }
+	set_variable = { tom_inf_bat_popup_6200_count = 0 }
+	set_variable = { tom_inf_bat_popup_6400_count = 0 }
+	set_variable = { tom_inf_bat_popup_6600_count = 0 }
+	set_variable = { tom_inf_bat_popup_7000_count = 0 }
+	set_variable = { tom_inf_bat_popup_7100_count = 0 }
+	set_variable = { tom_inf_bat_popup_7400_count = 0 }
+	set_variable = { tom_inf_bat_popup_7500_count = 0 }
+	set_variable = { tom_inf_bat_popup_7600_count = 0 }
+	set_variable = { tom_inf_bat_popup_7700_count = 0 }
+	set_variable = { tom_inf_bat_popup_8000_count = 0 }
+	set_variable = { tom_inf_bat_popup_8100_count = 0 }
+	set_variable = { tom_inf_bat_popup_8400_count = 0 }
+	set_variable = { tom_inf_bat_popup_8500_count = 0 }
+	set_variable = { tom_inf_bat_popup_8600_count = 0 }
+	set_variable = { tom_inf_bat_popup_8700_count = 0 }
+	set_variable = { tom_inf_bat_popup_9000_count = 0 }
+	set_variable = { tom_inf_bat_popup_9200_count = 0 }
+	set_variable = { tom_inf_bat_popup_9400_count = 0 }
 }

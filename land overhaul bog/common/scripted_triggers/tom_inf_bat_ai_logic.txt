@@ -1,0 +1,16 @@
+tom_inf_bat_ai_has_automatic_designer_on = {
+	OR = {
+		is_ai = yes
+		has_country_flag = tom_inf_bat_automatic_designer_enabled
+	}
+}
+
+tom_inf_bat_ai_is_valid_addition = {
+	set_temp_variable = { v = tom_inf_bat_ai_current_plat }
+	tom_inf_subunit_unavailable_trigger = no
+}
+
+tom_inf_bat_ai_is_valid_removal = {
+	set_temp_variable = { tom_inf_bat_current_value = tom_inf_bat_ai_current_plat }
+	tom_inf_remove_unavailable_trigger = no
+}

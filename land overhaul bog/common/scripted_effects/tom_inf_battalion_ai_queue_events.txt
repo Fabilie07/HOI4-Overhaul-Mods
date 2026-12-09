@@ -1,0 +1,177 @@
+tom_inf_bat_ai_add_queue_infantry_effect = {
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1001 > tom_inf_bat_infantry_1001_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1001 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1002 > tom_inf_bat_infantry_1002_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1002 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1003 > tom_inf_bat_infantry_1003_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1003 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1010 > tom_inf_bat_infantry_1010_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1010 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1001 < tom_inf_bat_infantry_1001_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1001 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1002 < tom_inf_bat_infantry_1002_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1002 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1003 < tom_inf_bat_infantry_1003_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1003 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_ai_10_platoon_desire_1010 < tom_inf_bat_infantry_1010_count }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1010 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	
+	
+	# Condense into Support Company
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_infantry_1001_count = 3 }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1001 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1001 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1001 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1100 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_infantry_1002_count = 3 }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1002 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1002 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1002 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1101 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_infantry_1003_count = 3 }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1003 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1003 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1003 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1102 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { tom_inf_bat_infantry_1010_count = 3 }
+		}
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1010 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1010 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1010 }
+		set_temp_variable = { temp_ai_action_add = 0 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+		
+		set_temp_variable = { temp_ai_action_bat = 1 }
+		set_temp_variable = { temp_ai_action_plat = 1110 }
+		set_temp_variable = { temp_ai_action_add = 1 }
+		tom_inf_bat_ai_add_to_queue_effect = yes
+	}
+}

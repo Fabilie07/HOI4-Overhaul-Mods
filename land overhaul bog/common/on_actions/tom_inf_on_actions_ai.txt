@@ -1,0 +1,150 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					tom_inf_bat_ai_has_automatic_designer_on = yes
+					check_variable = { tom_inf_bat_ai_watchlist_equipment^num > 0 }
+				}
+				
+				for_each_loop = {
+					array = tom_inf_bat_ai_watchlist_equipment
+					value = equipment_type
+					index = i
+					
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_7^num }
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_7
+							index = i
+						}
+					}
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_6^num }
+						}
+						add_to_array = {
+							array = tom_inf_bat_ai_watchlist_count_7
+							value = tom_inf_bat_ai_watchlist_count_6^i
+							index = i
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_6
+							index = i
+						}
+					}
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_5^num }
+						}
+						add_to_array = {
+							array = tom_inf_bat_ai_watchlist_count_6
+							value = tom_inf_bat_ai_watchlist_count_5^i
+							index = i
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_5
+							index = i
+						}
+					}
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_4^num }
+						}
+						add_to_array = {
+							array = tom_inf_bat_ai_watchlist_count_5
+							value = tom_inf_bat_ai_watchlist_count_4^i
+							index = i
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_4
+							index = i
+						}
+					}
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_3^num }
+						}
+						add_to_array = {
+							array = tom_inf_bat_ai_watchlist_count_4
+							value = tom_inf_bat_ai_watchlist_count_3^i
+							index = i
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_3
+							index = i
+						}
+					}
+					if = {
+						limit = {
+							check_variable = { i < tom_inf_bat_ai_watchlist_count_2^num }
+						}
+						add_to_array = {
+							array = tom_inf_bat_ai_watchlist_count_3
+							value = tom_inf_bat_ai_watchlist_count_2^i
+							index = i
+						}
+						remove_from_array = {
+							array = tom_inf_bat_ai_watchlist_count_2
+							index = i
+						}
+					}
+					
+					add_to_array = {
+						array = tom_inf_bat_ai_watchlist_count_2
+						value = tom_inf_bat_ai_watchlist_count_1^i
+						index = i
+					}
+					remove_from_array = {
+						array = tom_inf_bat_ai_watchlist_count_1
+						index = i
+					}
+					
+					set_temp_variable = { temp_equipment_archetype = equipment_type }
+					tom_inf_compute_temp_equipment_has = yes
+					add_to_array = {
+						array = tom_inf_bat_ai_watchlist_count_1
+						value = temp_equipment_has
+						index = i
+					}
+				}
+			}
+		}
+		
+		effect = {
+			if = {
+				limit = {
+					tom_inf_bat_ai_has_automatic_designer_on = yes
+					check_variable = { tom_inf_bat_ai_action_queue_bat^num > 0 }
+				}
+				tom_inf_bat_ai_start_handling_effect = yes
+			}
+		}
+	}
+	
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					tom_inf_bat_ai_has_automatic_designer_on = yes
+				}
+				tom_inf_bat_ai_add_queue_infantry_effect = yes
+				
+				tom_inf_bat_ai_flush_production_data = yes
+			}
+		}
+	}
+	
+	on_startup = {
+		effect = {
+			every_country = {
+				set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = 3 }
+				set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = 3 }
+				set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = 3 }
+				set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = 3 }
+			}
+		}
+	}
+}

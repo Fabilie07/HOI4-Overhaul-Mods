@@ -1,34 +1,4 @@
 debug_decisions = {
-	tom_inf_start_unit_effect_benchmark_test_1000 = {
-		complete_effect = {
-			resize_temp_array = { benchmark_array = 1000 }
-			
-			for_each_loop = {
-				array = benchmark_array
-				add_unit_bonus = {
-					infantry = {
-						max_organisation = -10
-					}
-				}
-				add_unit_bonus = {
-					infantry = {
-						max_organisation = 10
-					}
-				}
-			}
-		}
-	}
-	
-	tom_inf_test_negative_org = {
-		complete_effect = {
-			add_unit_bonus = {
-				artillery_brigade = {
-					max_organisation = -10
-				}
-			}
-		}
-	}
-	
 	tom_inf_test_fuel_consumption = {
 		complete_effect = {
 			add_unit_bonus = {
@@ -48,6 +18,34 @@ debug_decisions = {
 					}
 				}
 			}
+		}
+	}
+	
+	tom_inf_add_infantry_platoon_test = {
+		complete_effect = {
+			set_temp_variable = { temp_ai_action_bat = 1 }
+			set_temp_variable = { temp_ai_action_plat = 1000 }
+			set_temp_variable = { temp_ai_action_add = 1 }
+			tom_inf_bat_ai_add_to_queue_effect = yes
+		}
+	}
+	
+	tom_inf_set_automatic_battalion_designer = {
+		visible = {
+			NOT = { has_country_flag = tom_inf_bat_automatic_designer_enabled }
+		}
+		complete_effect = {
+			tom_inf_bat_close_designer_effect = yes
+			set_country_flag = tom_inf_bat_automatic_designer_enabled
+		}
+	}
+	
+	tom_inf_cancel_automatic_battalion_designer = {
+		visible = {
+			has_country_flag = tom_inf_bat_automatic_designer_enabled
+		}
+		complete_effect = {
+			clr_country_flag = tom_inf_bat_automatic_designer_enabled
 		}
 	}
 }
