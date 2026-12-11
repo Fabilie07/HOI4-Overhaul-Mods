@@ -58,8 +58,6 @@ tom_inf_supply_penalty_effect = {
 			}
 		}
 		
-		log = "No Deficit"
-		
 		add_ideas = { tom_inf_supply_deficit }
 	}
 	else = {

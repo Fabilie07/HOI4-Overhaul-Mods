@@ -61,7 +61,10 @@ scripted_gui = {
 		window_name = "tom_inf_battalion_designer_window"
 		
 		visible = {
-			has_country_flag = tom_inf_battalion_designer_open
+			OR = {
+				has_country_flag = tom_inf_battalion_designer_open
+				has_country_flag = tom_inf_battalion_designer_fake_open # Used for Debug only
+			}
 		}
 		
 		triggers = {
@@ -395,7 +398,7 @@ scripted_gui = {
 		window_name = "tom_inf_ai_debug_window"
 		
 		visible = {
-			always = no
+			# always = no
 			is_debug = yes
 		}
 		

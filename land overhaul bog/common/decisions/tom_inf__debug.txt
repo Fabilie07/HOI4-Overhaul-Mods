@@ -29,7 +29,7 @@ debug_decisions = {
 			tom_inf_bat_ai_add_to_queue_effect = yes
 		}
 	}
-	
+
 	tom_inf_set_automatic_battalion_designer = {
 		visible = {
 			NOT = { has_country_flag = tom_inf_bat_automatic_designer_enabled }
@@ -46,6 +46,24 @@ debug_decisions = {
 		}
 		complete_effect = {
 			clr_country_flag = tom_inf_bat_automatic_designer_enabled
+		}
+	}
+	
+	tom_inf_force_open_battalion_designer = {
+		visible = {
+			NOT = { has_country_flag = tom_inf_battalion_designer_fake_open }
+		}
+		complete_effect = {
+			set_country_flag = tom_inf_battalion_designer_fake_open
+		}
+	}
+	
+	tom_inf_force_close_battalion_designer = {
+		visible = {
+			has_country_flag = tom_inf_battalion_designer_fake_open
+		}
+		complete_effect = {
+			clr_country_flag = tom_inf_battalion_designer_fake_open
 		}
 	}
 }

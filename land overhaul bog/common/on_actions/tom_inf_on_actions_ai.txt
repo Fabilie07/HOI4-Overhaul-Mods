@@ -130,20 +130,9 @@ on_actions = {
 				limit = {
 					tom_inf_bat_ai_has_automatic_designer_on = yes
 				}
-				tom_inf_bat_ai_add_queue_infantry_effect = yes
+				tom_inf_bat_ai_monthly_queue_effect = yes
 				
 				tom_inf_bat_ai_flush_production_data = yes
-			}
-		}
-	}
-	
-	on_startup = {
-		effect = {
-			every_country = {
-				set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = 3 }
-				set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = 3 }
-				set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = 3 }
-				set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = 3 }
 			}
 		}
 	}

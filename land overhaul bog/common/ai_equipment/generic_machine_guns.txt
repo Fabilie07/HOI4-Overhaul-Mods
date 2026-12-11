@@ -5,7 +5,11 @@ generic_lmg = {
 	available_for = {}
 
 	priority = {
-		factor = 20
+		factor = 10000
+		modifier = {
+			NOT = { has_design_based_on = lmg_chassis }
+			factor = 100
+		}
 	}
 	
 	generic_lmg_0 = {
@@ -172,7 +176,11 @@ generic_mmg = {
 	available_for = {}
 
 	priority = {
-		factor = 20
+		factor = 10000
+		modifier = {
+			NOT = { has_design_based_on = mmg_chassis }
+			factor = 100
+		}
 	}
 	
 	generic_mmg_0 = {
@@ -376,7 +384,11 @@ generic_hmg = {
 	available_for = {}
 
 	priority = {
-		factor = 20
+		factor = 10000
+		modifier = {
+			NOT = { has_design_based_on = hmg_chassis }
+			factor = 100
+		}
 	}
 	
 	generic_hmg_0 = {

@@ -1,0 +1,17 @@
+bog_extra_factories_rule = {
+	name = "RULE_ADDITIONAL_MIL_FACTORIES"
+	group = "RULE_GROUP_TOM"
+
+	default = {
+		name = DISABLED
+		text = "RULE_MIL_FACTORIES_DISABLED"
+		desc = "RULE_MIL_FACTORIES_DISABLED_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ENABLED
+		text = "RULE_MIL_FACTORIES_ENABLED"
+		desc = "RULE_MIL_FACTORIES_ENABLED_DESC"
+		allow_achievements = yes
+	}
+}

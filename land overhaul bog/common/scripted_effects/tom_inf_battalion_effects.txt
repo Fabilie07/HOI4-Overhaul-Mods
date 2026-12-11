@@ -6,6 +6,27 @@ tom_inf_bat_open_designer_effect = {
 tom_inf_bat_open_designer_setup_effect = {
 	if = {
 		limit = {
+			has_country_flag = tom_inf_battalion_designer_fake_open
+		}
+		# Will be done on open when Designer is forced open. Dangerous
+		clear_array = tom_inf_battalion_company_array
+		clear_array = tom_inf_battalion_platoon_array
+		
+		clear_array = tom_inf_bat_popup_base_stats_array
+		clear_array = tom_inf_bat_popup_combat_stats_array
+		clear_array = tom_inf_bat_popup_equipment_stats_array_1
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_type
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_count
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_needed
+		
+		clear_array = tom_inf_bat_popup_terrain_bonus_array
+		clear_array = tom_inf_bat_popup_terrain_movement_array
+		clear_array = tom_inf_bat_popup_terrain_attack_array
+		clear_array = tom_inf_bat_popup_terrain_defense_array
+	}
+	
+	if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_infantry
 		}
 		
@@ -342,20 +363,28 @@ tom_inf_bat_close_designer_effect = {
 	clr_country_flag = tom_inf_bat_support_1021
 	clr_country_flag = tom_inf_bat_support_1021
 	
-	clear_array = tom_inf_battalion_company_array
-	clear_array = tom_inf_battalion_platoon_array
-	
-	clear_array = tom_inf_bat_popup_base_stats_array
-	clear_array = tom_inf_bat_popup_combat_stats_array
-	clear_array = tom_inf_bat_popup_equipment_stats_array_1
-	clear_array = tom_inf_bat_popup_equipment_stats_array_2_type
-	clear_array = tom_inf_bat_popup_equipment_stats_array_2_count
-	clear_array = tom_inf_bat_popup_equipment_stats_array_2_needed
-	
-	clear_array = tom_inf_bat_popup_terrain_bonus_array
-	clear_array = tom_inf_bat_popup_terrain_movement_array
-	clear_array = tom_inf_bat_popup_terrain_attack_array
-	clear_array = tom_inf_bat_popup_terrain_defense_array
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = tom_inf_battalion_designer_fake_open
+			}
+		}
+		# Will be done on open when Designer is forced open. Dangerous
+		clear_array = tom_inf_battalion_company_array
+		clear_array = tom_inf_battalion_platoon_array
+		
+		clear_array = tom_inf_bat_popup_base_stats_array
+		clear_array = tom_inf_bat_popup_combat_stats_array
+		clear_array = tom_inf_bat_popup_equipment_stats_array_1
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_type
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_count
+		clear_array = tom_inf_bat_popup_equipment_stats_array_2_needed
+		
+		clear_array = tom_inf_bat_popup_terrain_bonus_array
+		clear_array = tom_inf_bat_popup_terrain_movement_array
+		clear_array = tom_inf_bat_popup_terrain_attack_array
+		clear_array = tom_inf_bat_popup_terrain_defense_array
+	}
 	
 	tom_inf_bat_clear_battalion_popup_counts = yes
 }
@@ -1549,16 +1578,16 @@ tom_inf_subunit_add_effect = {
 			tom_inf_battalion_platoon_remove_effect = yes
 			
 			# Move other Platoons down
-			set_temp_variable = { next_slot = tom_inf_bat_current_slot }
+			set_temp_variable = { this_slot = tom_inf_bat_current_slot }
+			set_temp_variable = { next_slot = { value = this_slot add = 6 } }
 			while_loop_effect = {
 				limit = {
-					check_variable = { next_slot < 29 }
+					check_variable = { this_slot < 29 }
 				}
-				add_to_temp_variable = { next_slot = 6 }
 				
 				if = {
 					limit = {
-						check_variable = { next_slot < 29 }
+						check_variable = { this_slot < 29 }
 					}
 					set_temp_variable = { next_platoon_id = tom_inf_battalion_platoon_array^next_slot }
 				}
@@ -1567,14 +1596,15 @@ tom_inf_subunit_add_effect = {
 				}
 				remove_from_array = {
 					array = tom_inf_battalion_platoon_array
-					index = tom_inf_bat_current_slot
+					index = this_slot
 				}
 				add_to_array = {
 					array = tom_inf_battalion_platoon_array
 					value = next_platoon_id
-					index = tom_inf_bat_current_slot
+					index = this_slot
 				}
-				add_to_variable = { tom_inf_bat_current_slot = 6 }
+				add_to_temp_variable = { this_slot = 6 }
+				add_to_temp_variable = { next_slot = 6 }
 			}
 		}
 		else = {
@@ -8800,7 +8830,6 @@ tom_inf_bat_clear_equipment_effect = {
 				array = tom_inf_bat_popup_equipment_stats_array_2_count
 				index = array_index
 			}
-			log = "index removed: [?array_index]"
 		}
 		else = {
 			add_to_temp_variable = { array_index = 1 }

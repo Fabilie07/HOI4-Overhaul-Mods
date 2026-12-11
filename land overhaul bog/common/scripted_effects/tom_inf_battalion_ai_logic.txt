@@ -156,7 +156,7 @@ tom_inf_bat_ai_start_handling_effect = {
 		tom_inf_bat_ai_handle_add_effect = yes
 	}
 	else = {
-		log = "[ROOT.GetTag]: Failed to add [?tom_inf_bat_ai_current_plat] to [?tom_inf_bat_ai_current_bat]: Battalion not unlocked"
+		log = "[ROOT.GetTag]: Failed to add [?ROOT.tom_inf_bat_ai_current_plat] to [?ROOT.tom_inf_bat_ai_current_bat]: Battalion not unlocked"
 	}
 }
 
@@ -195,7 +195,7 @@ tom_inf_bat_ai_add_platoon_effect = {
 			limit = {
 				check_variable = { tom_inf_ai_valid_companies^num = 0 }
 			}
-			log = "[ROOT.GetTag]: Failed to add [?tom_inf_bat_ai_current_plat] to [?tom_inf_bat_ai_current_bat]: No valid Company found"
+			log = "[ROOT.GetTag]: Failed to add [?ROOT.tom_inf_bat_ai_current_plat] to [?ROOT.tom_inf_bat_ai_current_bat]: No valid Company found"
 			tom_inf_bat_ai_stop_handling_effect = yes
 		}
 		
@@ -214,7 +214,7 @@ tom_inf_bat_ai_add_platoon_effect = {
 				limit = {
 					check_variable = { tom_inf_ai_valid_positions^num = 0 }
 				}
-				log = "[ROOT.GetTag]: Failed to add [?tom_inf_bat_ai_current_plat] to [?tom_inf_bat_ai_current_bat]: Failed to find or create a valid Company with free Slots" # May have to implement handling for this at some point
+				log = "[ROOT.GetTag]: Failed to add [?ROOT.tom_inf_bat_ai_current_plat] to [?ROOT.tom_inf_bat_ai_current_bat]: Failed to find or create a valid Company with free Slots" # May have to implement handling for this at some point
 				tom_inf_bat_ai_stop_handling_effect = yes
 			}
 			
@@ -225,15 +225,38 @@ tom_inf_bat_ai_add_platoon_effect = {
 					value = valid_position
 				}
 				
+				tom_inf_bat_ai_count_platoon_in_designer_effect = yes
+				
 				if = {
+					# Add Company for Mainline Platoons above 3rd row
 					limit = {
-						check_variable = { valid_position > 23 }
+						check_variable = { platoon_count > 6 }
+						check_variable = { valid_position > 17 }
 					}
 					tom_inf_bat_ai_try_add_valid_company = yes
 					
 					find_lowest_in_array = {
 						array = tom_inf_ai_valid_positions
 						value = valid_position
+					}
+				}
+				else_if = {
+					# Try to prevent Support in lower rows
+					limit = {
+						check_variable = { platoon_count < 4 }
+						check_variable = { valid_position < 18 }
+					}
+					for_each_loop = {
+						array = tom_inf_ai_valid_positions
+						value = position
+						break = break
+						if = {
+							limit = {
+								check_variable = { position > 17 }
+							}
+							set_temp_variable = { valid_position = position }
+							set_temp_variable = { break = 1 }
+						}
 					}
 				}
 				
@@ -248,6 +271,15 @@ tom_inf_bat_ai_add_platoon_effect = {
 					value = equipment_needed
 					index = i
 					set_temp_variable = { equipment_has = tom_inf_bat_needed_equipment_has_array^i }
+					if = {
+						limit = {
+							OR = {
+								check_variable = { tom_inf_bat_ai_current_bat = 1 }
+								check_variable = { tom_inf_bat_ai_current_bat = 4 }
+							}
+						}
+						multiply_temp_variable = { equipment_needed = 1.5 } # For Garrison Duties
+					}
 					if = {
 						limit = {
 							check_variable = { equipment_has < equipment_needed }
@@ -326,7 +358,17 @@ tom_inf_bat_ai_add_platoon_effect = {
 		
 		if = {
 			limit = {
-				check_variable = { tom_inf_bat_ai_current_add < 6 } # 5 Tries only
+				OR = {
+					AND = {
+						check_variable = { tom_inf_bat_ai_action_queue_bat^num = 0 }
+						check_variable = { tom_inf_bat_ai_current_add < 8 } # Up to 7 Tries if Queue empty
+					}
+					AND = {
+						check_variable = { tom_inf_bat_ai_action_queue_bat^num = 1 }
+						check_variable = { tom_inf_bat_ai_current_add < 5 } # Up to 4 Tries if 2 in Queue
+					}
+					check_variable = { tom_inf_bat_ai_current_add < 4 } # Up to 3 Tries more in Queue
+				}
 			}
 			set_temp_variable = { temp_ai_action_bat = tom_inf_bat_ai_current_bat }
 			set_temp_variable = { temp_ai_action_plat = tom_inf_bat_ai_current_plat }
@@ -397,6 +439,7 @@ tom_inf_bat_ai_try_add_valid_company = {
 	for_each_loop = {
 		array = tom_inf_ai_valid_companies
 		value = valid_company
+		break = break
 		
 		set_temp_variable = { v = valid_company }
 		if = {
@@ -423,52 +466,78 @@ tom_inf_bat_ai_try_add_valid_company = {
 				limit = {
 					check_variable = { company = 0 }
 				}
-				set_temp_variable = { v = valid_company }
-				set_temp_variable = { tom_inf_bat_current_slot = company_index }
-				tom_inf_battalion_company_add_effect = yes
-				remove_from_array = {
-					array = tom_inf_battalion_company_array
-					index = tom_inf_bat_current_slot
-				}
-				add_to_array = {
-					array = tom_inf_battalion_company_array
-					value = v
-					index = tom_inf_bat_current_slot
-				}
-				# Add first Slot in the newly added Company to valid positions 
-				add_to_array = {
-					array = tom_inf_ai_valid_positions
-					value = company_index
-				}
-				set_temp_variable = { break = 1 }
+				add_to_temp_array = { valid_company_position = company_index }
 			}
+		}
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_battalion_company_array = valid_company } # Pick leftmost for Main Company
+			}
+			set_temp_variable = { v = valid_company }
+			set_temp_variable = { tom_inf_bat_current_slot = valid_company_position^0 }
+		}
+		else = { # Pick rightmost for Support Company
+			set_temp_variable = { v = valid_company }
+			set_temp_variable = { i = { value = valid_company_position^num subtract = 1 } }
+			set_temp_variable = { tom_inf_bat_current_slot = valid_company_position^i }
+		}
+		
+		tom_inf_battalion_company_add_effect = yes
+		remove_from_array = {
+			array = tom_inf_battalion_company_array
+			index = tom_inf_bat_current_slot
+		}
+		add_to_array = {
+			array = tom_inf_battalion_company_array
+			value = v
+			index = tom_inf_bat_current_slot
+		}
+		# Add first Slot in the newly added Company to valid positions 
+		add_to_array = {
+			array = tom_inf_ai_valid_positions
+			value = tom_inf_bat_current_slot
+		}
+	}
+}
+
+tom_inf_bat_ai_count_platoon_in_designer_effect = {
+	set_temp_variable = { platoon_count = 0 }
+	for_each_loop = {
+		array = tom_inf_battalion_platoon_array
+		value = platoon_id
+		if = {
+			limit = {
+				check_variable = { calue_id = tom_inf_bat_ai_current_plat }
+			}
+			add_to_variable = { platoon_count = 1 }
 		}
 	}
 }
 
 tom_inf_bat_ai_compute_average_production = {
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_1^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_2^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_1^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_2^index }
 	set_temp_variable = { equipment_produced_average = equipment_produced }
 	
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_2^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_3^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_2^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_3^index }
 	add_to_temp_variable = { equipment_produced_average = equipment_produced }
 	
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_3^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_4^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_3^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_4^index }
 	add_to_temp_variable = { equipment_produced_average = equipment_produced }
 	
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_4^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_5^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_4^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_5^index }
 	add_to_temp_variable = { equipment_produced_average = equipment_produced }
 	
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_5^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_6^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_5^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_6^index }
 	add_to_temp_variable = { equipment_produced_average = equipment_produced }
 	
-	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_6^equipment_index }
-	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_7^equipment_index }
+	set_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_6^index }
+	subtract_from_temp_variable = { equipment_produced = tom_inf_bat_ai_watchlist_count_7^index }
 	add_to_temp_variable = { equipment_produced_average = equipment_produced }
 	
 	divide_temp_variable = { equipment_produced_average = 6 }
@@ -486,51 +555,117 @@ tom_inf_bat_ai_remove_platoon_effect = {
 		}
 		tom_inf_bat_ai_stop_handling_effect = yes
 		tom_inf_bat_close_designer_effect = yes
-		log = "[ROOT.GetTag]: Failed to remove [?tom_inf_bat_ai_current_plat] from [?tom_inf_bat_ai_current_bat]: Battalion does not have Platoon"
+		log = "[ROOT.GetTag]: Failed to remove [?ROOT.tom_inf_bat_ai_current_plat] from [?ROOT.tom_inf_bat_ai_current_bat]: Battalion does not have Platoon"
 	}
 	else = {
-		clear_array = tom_inf_ai_valid_positions
-		
-		for_each_loop = {
-			array = tom_inf_battalion_platoon_array
-			value = platoon_value
-			index = platoon_index
-			
-			if = {
-				limit = { check_variable = { platoon_value = tom_inf_bat_ai_current_plat } }
-				add_to_array = { tom_inf_ai_valid_positions = platoon_index }
-			}
-		}
-		
-		find_highest_in_array = {
-			array = tom_inf_ai_valid_positions
-			value = valid_position
-		}
-		
-		set_temp_variable = { v = -1 }
-		set_temp_variable = { tom_inf_bat_current_slot = valid_position }
-		tom_inf_subunit_add_effect = yes
-		
 		if = {
 			limit = {
-				check_variable = { valid_position < 6 }
+				set_temp_variable = { tom_inf_bat_current_value = tom_inf_bat_ai_current_plat }
+				tom_inf_remove_unavailable_trigger = no
 			}
-			# Remove Company as well
-			set_temp_variable = { tom_inf_bat_current_value = tom_inf_battalion_company_array^valid_position }
-			set_temp_variable = { tom_inf_bat_current_slot = valid_position }
-			tom_inf_battalion_company_remove_effect = yes
-			remove_from_array = {
-				array = tom_inf_battalion_company_array
-				index = tom_inf_bat_current_slot
-			}
-			add_to_array = {
-				array = tom_inf_battalion_company_array
-				value = 0
-				index = tom_inf_bat_current_slot
-			}
-		}
+			clear_array = tom_inf_ai_valid_positions
 		
-		tom_inf_save_button_click_effect = yes
+			for_each_loop = {
+				array = tom_inf_battalion_platoon_array
+				value = platoon_value
+				index = platoon_index
+				
+				if = {
+					limit = { check_variable = { platoon_value = tom_inf_bat_ai_current_plat } }
+					add_to_array = { tom_inf_ai_valid_positions = platoon_index }
+				}
+			}
+			
+			tom_inf_bat_ai_count_platoon_in_designer_effect = yes
+			
+			if = {
+				limit = {
+					check_variable = { platoon_count > 9 }
+				}
+				# Find highest valid position outside of the first 3 companies
+				for_each_loop = {
+					array = tom_inf_ai_valid_positions
+					value = position
+					set_temp_variable = { company_position = { value = position mod = 6 } }
+					if = {
+						limit = {
+							check_variable = { company_position > 3 }
+						}
+						set_temp_variable = { valid_position = position }
+					}
+				}
+				
+				if = {
+					limit = { NOT = { has_variable = valid_position } }
+					find_highest_in_array = {
+						array = tom_inf_ai_valid_positions
+						value = valid_position
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { platoon_count > 6 }
+				}
+				# Find highest valid position outside of the first 2 companies
+				for_each_loop = {
+					array = tom_inf_ai_valid_positions
+					value = position
+					set_temp_variable = { company_position = { value = position mod = 6 } }
+					if = {
+						limit = {
+							check_variable = { company_position > 2 }
+						}
+						set_temp_variable = { valid_position = position }
+					}
+				}
+				
+				if = {
+					limit = { NOT = { has_variable = valid_position } }
+					find_highest_in_array = {
+						array = tom_inf_ai_valid_positions
+						value = valid_position
+					}
+				}
+			}
+			else = {
+				find_highest_in_array = {
+					array = tom_inf_ai_valid_positions
+					value = valid_position
+				}
+			}
+			
+			set_temp_variable = { v = -1 }
+			set_temp_variable = { tom_inf_bat_current_slot = valid_position }
+			tom_inf_subunit_add_effect = yes
+			
+			if = {
+				limit = {
+					check_variable = { valid_position < 6 }
+					check_variable = { tom_inf_battalion_platoon_array^valid_position = 0 }
+				}
+				# Remove Company as well
+				set_temp_variable = { tom_inf_bat_current_value = tom_inf_battalion_company_array^valid_position }
+				set_temp_variable = { tom_inf_bat_current_slot = valid_position }
+				tom_inf_battalion_company_remove_effect = yes
+				remove_from_array = {
+					array = tom_inf_battalion_company_array
+					index = valid_position
+				}
+				add_to_array = {
+					array = tom_inf_battalion_company_array
+					value = 0
+					index = valid_position
+				}
+			}
+			
+			tom_inf_save_button_click_effect = yes
+		}
+		else = {
+			tom_inf_bat_ai_stop_handling_effect = yes
+			tom_inf_bat_close_designer_effect = yes
+			log = "[ROOT.GetTag]: Failed to remove [?ROOT.tom_inf_bat_ai_current_plat] from [?ROOT.tom_inf_bat_ai_current_bat]: Battalion has minimum amount of Platoon"
+		}
 	}
 }
 

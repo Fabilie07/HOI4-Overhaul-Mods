@@ -5,7 +5,11 @@ generic_infantry_equipment = {
 	available_for = {}
 
 	priority = {
-		factor = 2500
+		factor = 25000
+		modifier = {
+			NOT = { has_design_based_on = infantry_equipment }
+			factor = 100
+		}
 	}
 	
 	generic_infantry_equipment_0 = {

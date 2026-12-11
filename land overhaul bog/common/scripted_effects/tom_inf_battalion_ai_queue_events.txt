@@ -1,177 +1,41 @@
-tom_inf_bat_ai_add_queue_infantry_effect = {
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1001 > tom_inf_bat_infantry_1001_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1001 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1002 > tom_inf_bat_infantry_1002_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1002 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1003 > tom_inf_bat_infantry_1003_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1003 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1010 > tom_inf_bat_infantry_1010_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1010 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1001 < tom_inf_bat_infantry_1001_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1001 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1002 < tom_inf_bat_infantry_1002_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1002 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1003 < tom_inf_bat_infantry_1003_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1003 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_ai_10_platoon_desire_1010 < tom_inf_bat_infantry_1010_count }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1010 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	
-	
-	# Condense into Support Company
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_infantry_1001_count = 3 }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1001 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
+tom_inf_bat_ai_add_setup_platoons_to_queue_effect = {
+	for_each_loop = {
+		array = tom_inf_ai_queue_current_desire_array
+		value = desire
+		index = i
 		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1001 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1001 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1100 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_infantry_1002_count = 3 }
+		if = {
+			limit = {
+				NOT = { check_variable = { desire = -1 } } # -1: Skip this iteration
+			}
+			if = {
+				limit = {
+					check_variable = { desire > tom_inf_ai_queue_current_count_array^i }
+				}
+				set_temp_variable = { temp_ai_action_bat = tom_inf_ai_queue_current_bat_array^i }
+				set_temp_variable = { temp_ai_action_plat = tom_inf_ai_queue_current_plat_array^i }
+				set_temp_variable = { temp_ai_action_add = 1 }
+				tom_inf_bat_ai_add_to_queue_effect = yes
+			}
+			else_if = {
+				limit = {
+					check_variable = { desire < tom_inf_ai_queue_current_count_array^i }
+				}
+				set_temp_variable = { removals = { value = tom_inf_ai_queue_current_count_array^i subtract = desire } }
+				for_loop_effect = {
+					end = removals
+					set_temp_variable = { temp_ai_action_bat = tom_inf_ai_queue_current_bat_array^i }
+					set_temp_variable = { temp_ai_action_plat = tom_inf_ai_queue_current_plat_array^i }
+					set_temp_variable = { temp_ai_action_add = 0 }
+					tom_inf_bat_ai_add_to_queue_effect = yes
+				}
+			}
 		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1002 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1002 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1002 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1101 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
 	}
-	
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_infantry_1003_count = 3 }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1003 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1003 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1003 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1102 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
-	
-	if = {
-		limit = {
-			check_variable = { tom_inf_bat_infantry_1010_count = 3 }
-		}
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1010 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1010 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1010 }
-		set_temp_variable = { temp_ai_action_add = 0 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-		
-		set_temp_variable = { temp_ai_action_bat = 1 }
-		set_temp_variable = { temp_ai_action_plat = 1110 }
-		set_temp_variable = { temp_ai_action_add = 1 }
-		tom_inf_bat_ai_add_to_queue_effect = yes
-	}
+}
+
+tom_inf_bat_ai_monthly_queue_effect = {
+	tom_inf_bat_ai_calculate_desires_infantry_effect = yes
+	tom_inf_bat_ai_setup_infantry_queue = yes
+	tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
 }

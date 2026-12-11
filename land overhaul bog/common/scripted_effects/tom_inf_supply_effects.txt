@@ -32,3 +32,48 @@ tom_inf_supply_depot_build_effect = {
 		}
 	}
 }
+
+tom_inf_additional_mil_factories_effect = {
+	if = {
+		limit = {
+			arms_factory > 20
+		}
+		set_temp_variable = { extra_mils = 6 }
+	}
+	else_if = {
+		limit = {
+			arms_factory > 12
+		}
+		set_temp_variable = { extra_mils = 5 }
+	}
+	else_if = {
+		limit = {
+			arms_factory > 8
+		}
+		set_temp_variable = { extra_mils = 4 }
+	}
+	else_if = {
+		limit = {
+			arms_factory > 2
+		}
+		set_temp_variable = { extra_mils = 3 }
+	}
+	else = {
+		set_temp_variable = { extra_mils = 2 }
+	}
+	
+	for_loop_effect = {
+		end = extra_mils
+		random_core_state = {
+			limit = {
+				is_fully_controlled_by = PREV
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
