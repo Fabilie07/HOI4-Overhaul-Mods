@@ -14,26 +14,33 @@ if __name__ == '__main__':
         print('')
         print(f'Editing {file.fileName}')
         startLines = bog.get_technology_lines(file, platoonId)
-        print(f'Matching Techs found at: {startLines}')
+        print(f'Matching Effects found at: {startLines}')
         newUnit = bog.techUnitName[file.name]
-        print(newUnit)
         newCode = bog.convert_generic_tech(genericCode, newUnit, genericUnit)
-        if file.fileName.find('reset') != -1:
-            newCode = bog.convert_to_reset(newUnit, newCode)
+        newCodeReset = bog.convert_to_reset(newUnit, newCode)
         newCodeRev = newCode.copy()
         newCodeRev.reverse()
+        newCodeResetRev = newCodeReset.copy()
+        newCodeResetRev.reverse()
 
         while len(startLines) != 0:
-            line = startLines.pop()
+            isReset = False
+            line = startLines.pop() + 1
             file.currentLine = line
             code = file.get_partition(False)
+            if code.find_lines('platoon_difference = -1') != []:
+                isReset = True
             file.currentLine = line + 1
 
             for oldLine in code.text:
                 file.remove_line()
 
-            for newLine in newCodeRev:
-                file.add_line(newLine)
+            if isReset:
+                for newLine in newCodeResetRev:
+                    file.add_line(newLine)
+            else:
+                for newLine in newCodeRev:
+                    file.add_line(newLine)
 
         bog.change_file(file.fileName, bog.techPath, file)
         print(f'Successfully changed {file.fileName}')

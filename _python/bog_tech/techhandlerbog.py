@@ -3,15 +3,22 @@ import json
 import re
 from pathlib import Path
 
+'''
+Files were moved. Any reference to 'techs' or 'Technology' is now actually a Scripted Effect.
+'''
+
 dirPath = Path(__file__).parents[2]
 jsonPath = dirPath / '_python' / 'bog_tech'
-techPath = dirPath / 'land overhaul bog' / 'common' / 'technologies'
+techPath = dirPath / 'land overhaul bog' / 'common' / 'scripted_effects'
 
 techNames = [
     'infantry',
     'motorized',
     'mechanized',
     'cavalry',
+    'militia',
+    'irregulars',
+    'penal',
     'mountaineer',
     'paratrooper',
     'marine',
@@ -19,7 +26,38 @@ techNames = [
     'ranger',
     'mountaineers_mechanized',
     'amphibious_mechanized',
-    'rangers_mechanized'
+    'rangers_mechanized',
+    'bicycle',
+    'camelry',
+    'light_tank',
+    'medium_tank',
+    'heavy_tank',
+    'modern_tank',
+    'armored_car',
+    'artillery',
+    'motorized_artillery',
+    'rocket_artillery',
+    'motorized_rocket_artillery',
+    'truck_rocket_artillery',
+    'light_spg',
+    'medium_spg',
+    'heavy_spg',
+    'modern_spg',
+    'anti_tank',
+    'motorized_anti_tank',
+    'light_tank_destroyer',
+    'medium_tank_destroyer',
+    'heavy_tank_destroyer',
+    'modern_tank_destroyer',
+    'anti_air',
+    'motorized_anti_air',
+    'light_spaa',
+    'medium_spaa',
+    'heavy_spaa',
+    'modern_spaa',
+    'amphibious_light_tank',
+    'amphibious_medium_tank',
+    'amphibious_heavy_tank'
 ]
 
 techId = {
@@ -27,6 +65,9 @@ techId = {
     'motorized': '02',
     'mechanized': '03',
     'cavalry': '04',
+    'militia': '05',
+    'irregulars': '06',
+    'penal': '07',
     'mountaineer': '10',
     'paratrooper': '11',
     'marine': '12',
@@ -34,7 +75,38 @@ techId = {
     'ranger': '14',
     'mountaineers_mechanized': '20',
     'amphibious_mechanized': '22',
-    'rangers_mechanized': '24'
+    'rangers_mechanized': '24',
+    'bicycle': '25',
+    'camelry': '26',
+    'light_tank': '40',
+    'medium_tank': '42',
+    'heavy_tank': '44',
+    'modern_tank': '46',
+    'armored_car': '47',
+    'artillery': '50',
+    'motorized_artillery': '51',
+    'rocket_artillery': '52',
+    'motorized_rocket_artillery': '53',
+    'truck_rocket_artillery': '54',
+    'light_spg': '60',
+    'medium_spg': '62',
+    'heavy_spg': '64',
+    'modern_spg': '66',
+    'anti_tank': '70',
+    'motorized_anti_tank': '71',
+    'light_tank_destroyer': '74',
+    'medium_tank_destroyer': '75',
+    'heavy_tank_destroyer': '76',
+    'modern_tank_destroyer': '77',
+    'anti_air': '80',
+    'motorized_anti_air': '81',
+    'light_spaa': '84',
+    'medium_spaa': '85',
+    'heavy_spaa': '86',
+    'modern_spaa': '87',
+    'amphibious_light_tank': '90',
+    'amphibious_medium_tank': '92',
+    'amphibious_heavy_tank': '94'
 }
 
 techUnitName = {
@@ -42,6 +114,9 @@ techUnitName = {
     'motorized': 'motorized',
     'mechanized': 'mechanized',
     'cavalry': 'cavalry',
+    'militia': 'militia',
+    'irregulars': 'irregular_infantry',
+    'penal': 'penal_battalion',
     'mountaineer': 'mountaineers',
     'paratrooper': 'paratrooper',
     'marine': 'marine',
@@ -49,7 +124,37 @@ techUnitName = {
     'ranger': 'ranger_battalion',
     'mountaineers_mechanized': 'mountaineers_mechanized',
     'amphibious_mechanized': 'amphibious_mechanized',
-    'rangers_mechanized': 'rangers_mechanized'
+    'rangers_mechanized': 'rangers_mechanized',
+    'bicycle': 'bicycle_battalion',
+    'camelry': 'camelry',
+    'light_tank': 'light_armor',
+    'medium_tank': 'medium_armor',
+    'heavy_tank': 'heavy_armor',
+    'modern_tank': 'modern_armor',
+    'artillery': 'artillery_brigade',
+    'motorized_artillery': 'mot_artillery_brigade',
+    'rocket_artillery': 'rocket_artillery_brigade',
+    'motorized_rocket_artillery': 'mot_rocket_artillery_brigade',
+    'truck_rocket_artillery': 'motorized_rocket_brigade',
+    'light_spg': 'light_sp_artillery_brigade',
+    'medium_spg': 'medium_sp_artillery_brigade',
+    'heavy_spg': 'heavy_sp_artillery_brigade',
+    'modern_spg': 'modern_sp_artillery_brigade',
+    'anti_tank': 'anti_tank_brigade',
+    'motorized_anti_tank': 'mot_anti_tank_brigade',
+    'light_tank_destroyer': 'light_tank_destroyer_brigade',
+    'medium_tank_destroyer': 'medium_tank_destroyer_brigade',
+    'heavy_tank_destroyer': 'heavy_tank_destroyer_brigade',
+    'modern_tank_destroyer': 'modern_tank_destroyer_brigade',
+    'anti_air': 'anti_air_brigade',
+    'motorized_anti_air': 'mot_anti_air_brigade',
+    'light_spaa': 'light_sp_anti_air_brigade',
+    'medium_spaa': 'medium_sp_anti_air_brigade',
+    'heavy_spaa': 'heavy_sp_anti_air_brigade',
+    'modern_spaa': 'modern_sp_anti_air_brigade',
+    'amphibious_light_tank': 'amphibious_light_armor',
+    'amphibious_medium_tank': 'amphibious_medium_armor',
+    'amphibious_heavy_tank': 'amphibious_heavy_armor'
 }
 
 fileRepo = []
@@ -132,24 +237,24 @@ def change_file(fileName: str, path, fileText: FileText):
 
 def get_platoon_tech(platoonFile, platoonId):
     name = platoonFile.name
-    techToken = f'tom_inf_bat_{name}_{platoonId}_tech'
-    line = platoonFile.find_lines(techToken)[0]
+    techToken = f'tom_inf_bat_{name}_{platoonId}_count'
+    line = platoonFile.find_lines(techToken)[0] + 1
     platoonFile.currentLine = line
     technology = platoonFile.get_partition(False)
     length = len(technology.text)
-    print(f'Extracted tom_inf_bat_{name}_{platoonId}_tech')
+    print(f'From {name} extracted {platoonId}')
     print(f'Lines: {line+2}-{line+length+1}')
     return technology
 
 def get_technology_lines(platoonFile, platoonId):
     name = platoonFile.name
-    techToken = f'tom_inf_bat_{name}_{platoonId}_tech'
+    techToken = f'tom_inf_bat_{name}_{platoonId}_count'
     return platoonFile.find_lines(techToken)
 
 def list_files_with_platoon(platoonId):
     files = []
     for file in fileRepo:
-        if file.find_lines(f'{platoonId}_tech') != []:
+        if file.find_lines(f'{platoonId}_count') != []:
             files.append(file)
     return files
 
@@ -165,33 +270,42 @@ def convert_generic_tech(lines, newUnit, unit):
 
 def convert_to_reset(unit, code):
     textObject = FileText(code)
-    line = textObject.find_lines(unit + ' = {')[0]
+    newCode = code.copy()
+    newCodeReset = []
+    lines = textObject.find_lines(unit + ' = {')
 
-    textObject.currentLine = line
-    textPartition = textObject.get_partition()
-    i = 0
+    for line in lines:
+        textObject.currentLine = line
+        textPartition = textObject.get_partition()
 
-    for partLine in textPartition.text:
-        modifier = re.search(' = [0-9]', partLine)
-        modifierNeg = re.search(' = -[0-9]', partLine)
-        if modifier:
-            newLine = partLine.replace(' = ', ' = -')
-        elif modifierNeg:
-            newLine = partLine.replace(' = -', ' = ')
-        else:
-            newLine = partLine
-        code[line+i] = newLine
-        i += 1
+        i = 0
+        for partLine in textPartition.text:
+            modifier = re.search(' = [0-9]', partLine)
+            modifierNeg = re.search(' = -[0-9]', partLine)
+            if modifier:
+                newLine = partLine.replace(' = ', ' = -')
+            elif modifierNeg:
+                newLine = partLine.replace(' = -', ' = ')
+            else:
+                newLine = partLine
+            newCode[line+i] = newLine
+            i += 1
+    
+    for wholeLine in newCode:
+        wholeLine = wholeLine.replace('platoon_difference < tom_inf_bat_', 'platoon_difference > tom_inf_bat_')
+        wholeLine = wholeLine.replace('platoon_difference > 0', 'platoon_difference > 1')
+        wholeLine = wholeLine.replace('platoon_difference = 1', 'platoon_difference = -1')
 
-    return code
+        newCodeReset.append(wholeLine)
+
+    return newCodeReset
 
 def create_tech_names():
     techFileNames = dict()
     for name in techNames:
         fileId = techId[name]
-        filename = f'tom_inf_hidden_techs_{fileId}_{name}.txt'
-        filenameReset = f'tom_inf_hidden_techs_{fileId}_{name}_reset.txt'
-        techFileNames.update({name: [filename, filenameReset]})
+        filename = f'tom_inf_battalion_{fileId}_{name}_stat_effects.txt'
+        techFileNames.update({name: filename})
 
     return techFileNames
 
@@ -214,9 +328,7 @@ def get_all_techs():
     i = 0
     
     for name in names:
-        files.append(load_file(name[0], techPath))
-        files[-1].name = techNames[i]
-        files.append(load_file(name[1], techPath))
+        files.append(load_file(name, techPath))
         files[-1].name = techNames[i]
         i += 1
 
