@@ -131,6 +131,7 @@ techUnitName = {
     'medium_tank': 'medium_armor',
     'heavy_tank': 'heavy_armor',
     'modern_tank': 'modern_armor',
+    'armored_car': 'armored_car',
     'artillery': 'artillery_brigade',
     'motorized_artillery': 'mot_artillery_brigade',
     'rocket_artillery': 'rocket_artillery_brigade',

@@ -139,7 +139,7 @@ tom_inf_bat_add_effect_medium_tank_destroyer = {
 				casualty_trickleback = 0.02
 				experience_loss_factor = -0.02
 				need = {
-					support_equipment = 8
+					support_equipment = 4
 				}
 			}
 		}
@@ -157,7 +157,7 @@ tom_inf_bat_add_effect_medium_tank_destroyer = {
 				max_organisation = 5
 				need = {
 					radio_equipment = 6
-					support_equipment = 6
+					support_equipment = 2
 				}
 			}
 		}
@@ -323,7 +323,7 @@ tom_inf_bat_remove_effect_medium_tank_destroyer = {
 				casualty_trickleback = -0.02
 				experience_loss_factor = 0.02
 				need = {
-					support_equipment = -8
+					support_equipment = -4
 				}
 			}
 		}
@@ -341,7 +341,7 @@ tom_inf_bat_remove_effect_medium_tank_destroyer = {
 				max_organisation = -5
 				need = {
 					radio_equipment = -6
-					support_equipment = -6
+					support_equipment = -2
 				}
 			}
 		}

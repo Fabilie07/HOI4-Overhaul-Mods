@@ -260,7 +260,7 @@ tom_inf_bat_add_effect_marine = {
 			marine = {
 				entrenchment = 0.1
 				need = {
-					support_equipment = 8
+					support_equipment = 4
 				}
 				
 				forest = {
@@ -302,7 +302,7 @@ tom_inf_bat_add_effect_marine = {
 			marine = {
 				breakthrough = 0.05
 				need = {
-					support_equipment = 10
+					support_equipment = 5
 				}
 
 				hills = {
@@ -496,7 +496,7 @@ tom_inf_bat_add_effect_marine = {
 				casualty_trickleback = 0.02
 				experience_loss_factor = -0.02
 				need = {
-					support_equipment = 8
+					support_equipment = 4
 				}
 			}
 		}
@@ -514,7 +514,7 @@ tom_inf_bat_add_effect_marine = {
 				max_organisation = 5
 				need = {
 					radio_equipment = 6
-					support_equipment = 6
+					support_equipment = 2
 				}
 			}
 		}
@@ -784,7 +784,7 @@ tom_inf_bat_remove_effect_marine = {
 			marine = {
 				entrenchment = -0.1
 				need = {
-					support_equipment = -8
+					support_equipment = -4
 				}
 				
 				forest = {
@@ -826,7 +826,7 @@ tom_inf_bat_remove_effect_marine = {
 			marine = {
 				breakthrough = -0.05
 				need = {
-					support_equipment = -10
+					support_equipment = -5
 				}
 
 				hills = {
@@ -1020,7 +1020,7 @@ tom_inf_bat_remove_effect_marine = {
 				casualty_trickleback = -0.02
 				experience_loss_factor = 0.02
 				need = {
-					support_equipment = -8
+					support_equipment = -4
 				}
 			}
 		}
@@ -1038,7 +1038,7 @@ tom_inf_bat_remove_effect_marine = {
 				max_organisation = -5
 				need = {
 					radio_equipment = -6
-					support_equipment = -6
+					support_equipment = -2
 				}
 			}
 		}
