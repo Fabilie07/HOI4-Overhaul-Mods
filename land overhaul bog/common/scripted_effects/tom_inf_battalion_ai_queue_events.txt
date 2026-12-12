@@ -111,4 +111,78 @@ tom_inf_bat_ai_monthly_queue_effect = {
 		tom_inf_bat_ai_setup_ranger_queue = yes
 		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
 	}
+	
+	# Armor
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@light_armor > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_light_tank_effect = yes
+		tom_inf_bat_ai_setup_light_tank_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@medium_armor > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_medium_tank_effect = yes
+		tom_inf_bat_ai_setup_medium_tank_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@heavy_armor > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_heavy_tank_effect = yes
+		tom_inf_bat_ai_setup_heavy_tank_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@modern_armor > 0 }
+		}
+		tom_inf_bat_ai_calculate_desires_modern_tank_effect = yes
+		tom_inf_bat_ai_setup_modern_tank_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	# Artillery
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@artillery_brigade > 4 }
+		}
+		tom_inf_bat_ai_calculate_desires_artillery_effect = yes
+		tom_inf_bat_ai_setup_artillery_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@mot_artillery_brigade > 4 }
+		}
+		tom_inf_bat_ai_calculate_desires_motorized_artillery_effect = yes
+		tom_inf_bat_ai_setup_motorized_artillery_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@light_sp_artillery_brigade > 4 }
+		}
+		tom_inf_bat_ai_calculate_desires_light_spg_effect = yes
+		tom_inf_bat_ai_setup_light_spg_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@medium_sp_artillery_brigade > 4 }
+		}
+		tom_inf_bat_ai_calculate_desires_medium_spg_effect = yes
+		tom_inf_bat_ai_setup_medium_spg_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
 }

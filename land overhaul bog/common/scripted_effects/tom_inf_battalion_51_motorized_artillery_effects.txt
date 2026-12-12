@@ -277,3 +277,36 @@ tom_inf_bat_save_designer_motorized_artillery_effect = {
 	set_variable = { tom_inf_bat_motorized_artillery_5923_count = tom_inf_bat_popup_5923_count }
 	set_variable = { tom_inf_bat_motorized_artillery_5924_count = tom_inf_bat_popup_5924_count }
 }
+
+
+
+
+### AI
+
+tom_inf_bat_ai_calculate_desires_mot_artillery_effect = {
+	set_variable = { tom_inf_bat_ai_51_platoon_desire_5100 = 12 }
+	set_variable = { tom_inf_bat_ai_51_platoon_desire_5900 = 1 }
+	set_variable = { tom_inf_bat_ai_51_platoon_desire_5920 = 1 }
+}
+
+tom_inf_bat_ai_setup_mot_artillery_queue = {
+	clear_array = tom_inf_ai_queue_current_desire_array
+	clear_array = tom_inf_ai_queue_current_count_array
+	clear_array = tom_inf_ai_queue_current_bat_array
+	clear_array = tom_inf_ai_queue_current_plat_array
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_51_platoon_desire_5100 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_mot_artillery_5100_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 51 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 5100 }
+
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_51_platoon_desire_5900 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_mot_artillery_5900_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 51 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 5900 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_51_platoon_desire_5920 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_mot_artillery_5920_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 51 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 5920 }
+}

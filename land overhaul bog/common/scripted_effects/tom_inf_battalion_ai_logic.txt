@@ -376,7 +376,7 @@ tom_inf_bat_ai_add_platoon_effect = {
 								check_variable = { tom_inf_bat_ai_current_bat = 4 }
 							}
 						}
-						multiply_temp_variable = { equipment_needed = 1.5 } # For Garrison Duties
+						multiply_temp_variable = { equipment_needed = 1.5 } # For Garrison Duties, no better way to do this at the moment
 					}
 					if = {
 						limit = {

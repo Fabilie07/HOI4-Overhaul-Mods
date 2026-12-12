@@ -275,3 +275,36 @@ tom_inf_bat_save_designer_light_spg_effect = {
 	set_variable = { tom_inf_bat_light_spg_5923_count = tom_inf_bat_popup_5923_count }
 	set_variable = { tom_inf_bat_light_spg_5924_count = tom_inf_bat_popup_5924_count }
 }
+
+
+
+
+### AI
+
+tom_inf_bat_ai_calculate_desires_light_spg_effect = {
+	set_variable = { tom_inf_bat_ai_60_platoon_desire_6000 = 12 }
+	set_variable = { tom_inf_bat_ai_60_platoon_desire_5900 = 1 }
+	set_variable = { tom_inf_bat_ai_60_platoon_desire_5920 = 1 }
+}
+
+tom_inf_bat_ai_setup_light_spg_queue = {
+	clear_array = tom_inf_ai_queue_current_desire_array
+	clear_array = tom_inf_ai_queue_current_count_array
+	clear_array = tom_inf_ai_queue_current_bat_array
+	clear_array = tom_inf_ai_queue_current_plat_array
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_60_platoon_desire_6000 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_light_spg_6000_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 60 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 6000 }
+
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_60_platoon_desire_5900 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_light_spg_5900_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 60 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 5900 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_60_platoon_desire_5920 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_light_spg_5920_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 60 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 5920 }
+}
