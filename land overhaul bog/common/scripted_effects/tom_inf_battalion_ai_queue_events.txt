@@ -38,4 +38,77 @@ tom_inf_bat_ai_monthly_queue_effect = {
 	tom_inf_bat_ai_calculate_desires_infantry_effect = yes
 	tom_inf_bat_ai_setup_infantry_queue = yes
 	tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@motorized > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_motorized_effect = yes
+		tom_inf_bat_ai_setup_motorized_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@mechanized > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_mechanized_effect = yes
+		tom_inf_bat_ai_setup_mechanized_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@cavalry > 50 } # Let's keep this confined to nations that actually USE cavalry
+		}
+		tom_inf_bat_ai_calculate_desires_cavalry_effect = yes
+		tom_inf_bat_ai_setup_cavalry_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@irregular_infantry > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_irregulars_effect = yes
+		tom_inf_bat_ai_setup_irregulars_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	# Special Forces
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@mountaineers > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_mountaineer_effect = yes
+		tom_inf_bat_ai_setup_mountaineer_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@marine > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_marine_effect = yes
+		tom_inf_bat_ai_setup_marine_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@paratrooper > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_paratrooper_effect = yes
+		tom_inf_bat_ai_setup_paratrooper_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@ranger_battalion > 10 }
+		}
+		tom_inf_bat_ai_calculate_desires_ranger_effect = yes
+		tom_inf_bat_ai_setup_ranger_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
 }

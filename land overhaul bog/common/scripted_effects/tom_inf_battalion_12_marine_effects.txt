@@ -564,3 +564,104 @@ tom_inf_bat_update_support_marine_effect = {
 		set_country_flag = tom_inf_bat_support_marine_1021
 	}
 }
+
+
+
+
+### AI
+
+tom_inf_bat_ai_calculate_desires_marine_effect = {
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_2200 = 9 }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1100 = tom_inf_bat_marine_22_count }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1101 = tom_inf_bat_marine_22_count }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1102 = tom_inf_bat_marine_22_count }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1110 = tom_inf_bat_marine_22_count }
+	
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1020 = -1 }
+	
+	if = {
+		limit = {
+			has_tech = support_weapons2
+		}
+		set_variable = { tom_inf_bat_ai_22_platoon_desire_1020 = tom_inf_bat_marine_22_count }
+	}
+	
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1212 = -1 }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1230 = -1 }
+	set_variable = { tom_inf_bat_ai_22_platoon_desire_1240 = -1 }
+	
+	if = {
+		limit = {
+			has_tech = tech_engineers
+			check_variable = { num_equipment@flamethrower_chassis > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_22_platoon_desire_1212 = 1 }
+	}
+	if = {
+		limit = {
+			has_tech = tech_field_hospital
+			check_variable = { num_equipment@support_equipment > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_22_platoon_desire_1230 = 1 }
+	}
+	if = {
+		limit = {
+			has_tech = tech_signal_company
+			check_variable = { num_equipment@support_equipment > 0 }
+			check_variable = { num_equipment@radio_equipment > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_22_platoon_desire_1240 = 1 }
+	}
+}
+
+tom_inf_bat_ai_setup_marine_queue = {
+	clear_array = tom_inf_ai_queue_current_desire_array
+	clear_array = tom_inf_ai_queue_current_count_array
+	clear_array = tom_inf_ai_queue_current_bat_array
+	clear_array = tom_inf_ai_queue_current_plat_array
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_2200 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_2200_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 2200 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1020 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1020_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1020 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1100 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1001_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1100 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1101 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1002_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1101 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1102 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1003_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1102 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1110 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1010_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1110 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1212 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1212_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1212 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1230 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1230_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1230 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_22_platoon_desire_1240 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_marine_1240_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 12 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1240 }
+}

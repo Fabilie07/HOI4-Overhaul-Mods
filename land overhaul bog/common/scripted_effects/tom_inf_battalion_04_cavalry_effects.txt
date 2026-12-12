@@ -573,3 +573,90 @@ tom_inf_bat_update_support_cavalry_effect = {
 		set_country_flag = tom_inf_bat_support_cavalry_1021
 	}
 }
+
+
+
+
+### AI
+
+tom_inf_bat_ai_calculate_desires_cavalry_effect = {
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1500 = { value = tom_inf_bat_cavalry_15_count multiply = 3 } }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1100 = tom_inf_bat_cavalry_15_count }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1101 = tom_inf_bat_cavalry_15_count }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1102 = tom_inf_bat_cavalry_15_count }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1110 = tom_inf_bat_cavalry_15_count }
+	
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1210 = -1 }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1230 = -1 }
+	set_variable = { tom_inf_bat_ai_15_platoon_desire_1240 = -1 }
+	
+	if = {
+		limit = {
+			has_tech = tech_engineers
+			check_variable = { num_equipment@support_equipment > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_15_platoon_desire_1210 = 1 }
+	}
+	if = {
+		limit = {
+			has_tech = tech_field_hospital
+			check_variable = { num_equipment@support_equipment > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_15_platoon_desire_1230 = 1 }
+	}
+	if = {
+		limit = {
+			has_tech = tech_signal_company
+			check_variable = { num_equipment@support_equipment > 0 }
+			check_variable = { num_equipment@radio_equipment > 0 }
+		}
+		set_variable = { tom_inf_bat_ai_15_platoon_desire_1240 = 1 }
+	}
+}
+
+tom_inf_bat_ai_setup_cavalry_queue = {
+	clear_array = tom_inf_ai_queue_current_desire_array
+	clear_array = tom_inf_ai_queue_current_count_array
+	clear_array = tom_inf_ai_queue_current_bat_array
+	clear_array = tom_inf_ai_queue_current_plat_array
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1500 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1500_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1500 }
+
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1100 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1001_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1100 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1101 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1002_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1101 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1102 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1003_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1102 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1110 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1010_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1110 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1210 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1210_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1210 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1230 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1230_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1230 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_15_platoon_desire_1240 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_cavalry_1240_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 4 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1240 }
+}

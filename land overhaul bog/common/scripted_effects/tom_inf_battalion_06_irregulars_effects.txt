@@ -569,3 +569,68 @@ tom_inf_bat_update_support_irregulars_effect = {
 		set_country_flag = tom_inf_bat_support_irregulars_1021
 	}
 }
+
+
+
+
+### AI
+
+tom_inf_bat_ai_calculate_desires_irregulars_effect = {
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1700 = { value = tom_inf_bat_irregulars_17_count multiply = 3 } }
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1100 = tom_inf_bat_irregulars_17_count }
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1101 = tom_inf_bat_irregulars_17_count }
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1102 = tom_inf_bat_irregulars_17_count }
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1110 = tom_inf_bat_irregulars_17_count }
+	
+	set_variable = { tom_inf_bat_ai_17_platoon_desire_1020 = -1 }
+	
+	if = {
+		limit = {
+			has_tech = support_weapons2
+			any_enemy_country = {
+				OR = {
+					tag = SOV
+					tag = GER
+				}
+			}
+		}
+		set_variable = { tom_inf_bat_ai_17_platoon_desire_1020 = tom_inf_bat_irregulars_17_count }
+	}
+}
+
+tom_inf_bat_ai_setup_irregulars_queue = {
+	clear_array = tom_inf_ai_queue_current_desire_array
+	clear_array = tom_inf_ai_queue_current_count_array
+	clear_array = tom_inf_ai_queue_current_bat_array
+	clear_array = tom_inf_ai_queue_current_plat_array
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1700 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1700_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1700 }
+
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1020 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1020_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1020 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1100 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1001_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1100 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1101 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1002_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1101 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1102 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1003_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1102 }
+	
+	add_to_array = { tom_inf_ai_queue_current_desire_array = tom_inf_bat_ai_17_platoon_desire_1110 }
+	add_to_array = { tom_inf_ai_queue_current_count_array = tom_inf_bat_irregulars_1010_count }
+	add_to_array = { tom_inf_ai_queue_current_bat_array = 6 }
+	add_to_array = { tom_inf_ai_queue_current_plat_array = 1110 }
+}

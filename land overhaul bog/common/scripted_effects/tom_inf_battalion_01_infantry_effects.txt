@@ -575,17 +575,18 @@ tom_inf_bat_ai_calculate_desires_infantry_effect = {
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1100 = tom_inf_bat_ai_10_platoon_desire_1001 }
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = 0 }
 	}
-	if = {
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_support_infantry_1001
+		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1100 = tom_inf_bat_ai_10_platoon_desire_1001 }
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = -1 }
+	}
+	else_if = {
 		limit = {
 			check_variable = { tom_inf_bat_infantry_1001_count > 2 }
 		}
-		if = {
-			limit = { NOT = { has_country_flag = tom_inf_bat_support_infantry_1001 } }
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = 0 }
-		}
-		else = {
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = -1 }
-		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1001 = 0 }
 		
 		set_country_flag = {
 			flag = tom_inf_ai_try_moving_to_support_10_1001
@@ -600,17 +601,18 @@ tom_inf_bat_ai_calculate_desires_infantry_effect = {
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1101 = tom_inf_bat_ai_10_platoon_desire_1002 }
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = 0 }
 	}
-	if = {
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_support_infantry_1002
+		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1101 = tom_inf_bat_ai_10_platoon_desire_1002 }
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = -1 }
+	}
+	else_if = {
 		limit = {
 			check_variable = { tom_inf_bat_infantry_1002_count > 2 }
 		}
-		if = {
-			limit = { NOT = { has_country_flag = tom_inf_bat_support_infantry_1002 } }
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = 0 }
-		}
-		else = {
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = -1 }
-		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1002 = 0 }
 		
 		set_country_flag = {
 			flag = tom_inf_ai_try_moving_to_support_10_1002
@@ -625,17 +627,18 @@ tom_inf_bat_ai_calculate_desires_infantry_effect = {
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1102 = tom_inf_bat_ai_10_platoon_desire_1003 }
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = 0 }
 	}
-	if = {
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_support_infantry_1003
+		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1102 = tom_inf_bat_ai_10_platoon_desire_1003 }
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = -1 }
+	}
+	else_if = {
 		limit = {
 			check_variable = { tom_inf_bat_infantry_1003_count > 2 }
 		}
-		if = {
-			limit = { NOT = { has_country_flag = tom_inf_bat_support_infantry_1003 } }
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = 0 }
-		}
-		else = {
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = -1 }
-		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1003 = 0 }
 		
 		set_country_flag = {
 			flag = tom_inf_ai_try_moving_to_support_10_1003
@@ -650,17 +653,18 @@ tom_inf_bat_ai_calculate_desires_infantry_effect = {
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1110 = tom_inf_bat_ai_10_platoon_desire_1010 }
 		set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = 0 }
 	}
-	if = {
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_support_infantry_1010
+		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1110 = tom_inf_bat_ai_10_platoon_desire_1010 }
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = -1 }
+	}
+	else_if = {
 		limit = {
 			check_variable = { tom_inf_bat_infantry_1010_count > 2 }
 		}
-		if = {
-			limit = { NOT = { has_country_flag = tom_inf_bat_support_infantry_1010 } }
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = 0 }
-		}
-		else = {
-			set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = -1 }
-		}
+		set_variable = { tom_inf_bat_ai_10_platoon_desire_1010 = 0 }
 		
 		set_country_flag = {
 			flag = tom_inf_ai_try_moving_to_support_10_1010

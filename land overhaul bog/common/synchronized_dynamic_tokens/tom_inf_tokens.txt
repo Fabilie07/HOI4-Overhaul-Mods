@@ -54,6 +54,10 @@ mot_artillery_brigade
 rocket_artillery_brigade
 mot_rocket_artillery_brigade
 motorized_rocket_brigade
+light_sp_artillery_brigade
+medium_sp_artillery_brigade
+heavy_sp_artillery_brigade
+modern_sp_artillery_brigade
 anti_tank_brigade
 mot_anti_tank_brigade
 light_tank_destroyer_brigade

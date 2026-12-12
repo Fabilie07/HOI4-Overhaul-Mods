@@ -73,6 +73,21 @@ tom_inf_support_equipment_production_advanced = {
 	}
 }
 
+tom_inf_flamethrower_production = {
+	allowed = { always = yes }
+	enable = {
+		check_variable = { num_battalions_with_type@marine > 0 }
+		has_tech = tech_engineers
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = flamethrower_chassis
+		value = 1
+	}
+}
+
 tom_inf_radio_equipment_production = {
 	allowed = { always = yes }
 	enable = {
