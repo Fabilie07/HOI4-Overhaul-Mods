@@ -174,6 +174,13 @@ tom_inf_bat_open_designer_setup_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		
+		tom_inf_bat_open_designer_super_heavy_tank_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_armored_car
 		}
 		
@@ -244,6 +251,13 @@ tom_inf_bat_open_designer_setup_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		
+		tom_inf_bat_open_designer_super_heavy_spg_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		
@@ -286,6 +300,13 @@ tom_inf_bat_open_designer_setup_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		
+		tom_inf_bat_open_designer_super_heavy_tank_destroyer_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		
@@ -325,6 +346,13 @@ tom_inf_bat_open_designer_setup_effect = {
 		}
 		
 		tom_inf_bat_open_designer_modern_spaa_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		
+		tom_inf_bat_open_designer_super_heavy_spaa_effect = yes
 	}
 	else_if = {
 		limit = {
@@ -636,6 +664,17 @@ tom_inf_company_reference_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_super_heavy_tank_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_armored_car
 		}
 		
@@ -746,6 +785,17 @@ tom_inf_company_reference_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_super_heavy_spg_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		
@@ -812,6 +862,17 @@ tom_inf_company_reference_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_super_heavy_tank_destroyer_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		
@@ -872,6 +933,17 @@ tom_inf_company_reference_effect = {
 		
 		for_each_loop = {
 			array = tom_inf_bat_modern_spaa_companies_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		
+		for_each_loop = {
+			array = tom_inf_bat_super_heavy_spaa_companies_array
 			value = temp_v
 			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
 		}
@@ -1226,6 +1298,16 @@ tom_inf_bat_get_company_platoon_array = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { company = 48 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_48_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { company = 50 }
 		}
 		for_each_loop = {
@@ -1326,6 +1408,16 @@ tom_inf_bat_get_company_platoon_array = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { company = 68 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_68_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { company = 70 }
 		}
 		for_each_loop = {
@@ -1380,6 +1472,16 @@ tom_inf_bat_get_company_platoon_array = {
 		}
 		for_each_loop = {
 			array = tom_inf_bat_77_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { company = 78 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_78_platoons_array
 			value = temp_v
 			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
 		}
@@ -1450,6 +1552,16 @@ tom_inf_bat_get_company_platoon_array = {
 		}
 		for_each_loop = {
 			array = tom_inf_bat_87_platoons_array
+			value = temp_v
+			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { company = 88 }
+		}
+		for_each_loop = {
+			array = tom_inf_bat_88_platoons_array
 			value = temp_v
 			add_to_array = { tom_inf_bat_temp_slot_add_array = temp_v }
 		}
@@ -4002,6 +4114,33 @@ tom_inf_battalion_platoon_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 4800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_4800_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^2 = 2 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 2 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 2 }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 5000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_5000_count = 1 }
@@ -4652,6 +4791,33 @@ tom_inf_battalion_platoon_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 6800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_6800_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^0 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_artillery_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_artillery_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 1 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_artillery_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 1 }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 7000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_7000_count = 1 }
@@ -4858,6 +5024,34 @@ tom_inf_battalion_platoon_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 7800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_7800_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^2 = 1.5 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^1 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_destroyer_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_destroyer_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 2 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_destroyer_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 2 }
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 8000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_8000_count = 1 }
@@ -5039,21 +5233,48 @@ tom_inf_battalion_platoon_add_effect = {
 		
 		if = {
 			limit = {
-				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:modern_tank_aa_chassis }
 			}
 			for_each_loop = {
 				array = tom_inf_bat_popup_equipment_stats_array_2_type
 				value = unimportant # Name conflicts again...
 				index = equipment_index
 				if = {
-					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:heavy_tank_aa_chassis } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:modern_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 5 }
 				}
 			}
 		}
 		else = {
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:heavy_tank_aa_chassis }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:modern_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 5 }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 8800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8800_count = 1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = 0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = 5 }
+		
+		if = {
+			limit = {
+				is_in_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_aa_chassis }
+			}
+			for_each_loop = {
+				array = tom_inf_bat_popup_equipment_stats_array_2_type
+				value = unimportant # Name conflicts again...
+				index = equipment_index
+				if = {
+					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_aa_chassis } }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 2 }
+				}
+			}
+		}
+		else = {
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:super_heavy_tank_aa_chassis }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 2 }
 		}
 	}
 	else_if = {
@@ -6890,6 +7111,24 @@ tom_inf_battalion_platoon_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 4800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_4800_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^2 = -2 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -2 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 5000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_5000_count = -1 }
@@ -7333,6 +7572,24 @@ tom_inf_battalion_platoon_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 6800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_6800_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^0 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_artillery_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -1 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 7000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_7000_count = -1 }
@@ -7467,6 +7724,25 @@ tom_inf_battalion_platoon_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 7800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_7800_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^2 = -1.5 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^1 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_destroyer_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -2 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 8000 }
 		}
 		add_to_variable = { tom_inf_bat_popup_8000_count = -1 }
@@ -7590,6 +7866,24 @@ tom_inf_battalion_platoon_remove_effect = {
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:modern_tank_aa_chassis } }
 				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 8800 }
+		}
+		add_to_variable = { tom_inf_bat_popup_8800_count = -1 }
+		add_to_variable = { tom_inf_bat_popup_base_stats_array^1 = -0.2 }
+		add_to_variable = { tom_inf_bat_popup_combat_stats_array^2 = -5 }
+		
+		for_each_loop = {
+			array = tom_inf_bat_popup_equipment_stats_array_2_type
+			value = unimportant
+			index = equipment_index
+			if = {
+				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:super_heavy_tank_aa_chassis } }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -2 }
 			}
 		}
 	}
@@ -7979,6 +8273,12 @@ tom_inf_battalion_company_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 48 }
+		}
+		add_to_variable = { tom_inf_bat_popup_48_count = 1 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 50 }
 		}
 		add_to_variable = { tom_inf_bat_popup_50_count = 1 }
@@ -8039,6 +8339,12 @@ tom_inf_battalion_company_add_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { v = 68 }
+		}
+		add_to_variable = { tom_inf_bat_popup_68_count = 1 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { v = 70 }
 		}
 		add_to_variable = { tom_inf_bat_popup_70_count = 1 }
@@ -8072,6 +8378,12 @@ tom_inf_battalion_company_add_effect = {
 			check_variable = { v = 77 }
 		}
 		add_to_variable = { tom_inf_bat_popup_77_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 78 }
+		}
+		add_to_variable = { tom_inf_bat_popup_78_count = 1 }
 	}
 	else_if = {
 		limit = {
@@ -8114,6 +8426,12 @@ tom_inf_battalion_company_add_effect = {
 			check_variable = { v = 87 }
 		}
 		add_to_variable = { tom_inf_bat_popup_87_count = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { v = 88 }
+		}
+		add_to_variable = { tom_inf_bat_popup_88_count = 1 }
 	}
 	else_if = {
 		limit = {
@@ -8351,6 +8669,12 @@ tom_inf_battalion_company_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 48 }
+		}
+		add_to_variable = { tom_inf_bat_popup_48_count = -1 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 50 }
 		}
 		add_to_variable = { tom_inf_bat_popup_50_count = -1 }
@@ -8411,6 +8735,12 @@ tom_inf_battalion_company_remove_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { tom_inf_bat_current_value = 68 }
+		}
+		add_to_variable = { tom_inf_bat_popup_68_count = -1 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { tom_inf_bat_current_value = 70 }
 		}
 		add_to_variable = { tom_inf_bat_popup_70_count = -1 }
@@ -8444,6 +8774,12 @@ tom_inf_battalion_company_remove_effect = {
 			check_variable = { tom_inf_bat_current_value = 77 }
 		}
 		add_to_variable = { tom_inf_bat_popup_77_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 78 }
+		}
+		add_to_variable = { tom_inf_bat_popup_78_count = -1 }
 	}
 	else_if = {
 		limit = {
@@ -8486,6 +8822,12 @@ tom_inf_battalion_company_remove_effect = {
 			check_variable = { tom_inf_bat_current_value = 87 }
 		}
 		add_to_variable = { tom_inf_bat_popup_87_count = -1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { tom_inf_bat_current_value = 88 }
+		}
+		add_to_variable = { tom_inf_bat_popup_88_count = -1 }
 	}
 	else_if = {
 		limit = {
@@ -9552,6 +9894,13 @@ tom_inf_bat_add_battalion_flag_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 48 }
+		}
+		set_country_flag = tom_inf_bat_current_super_heavy_tank
+		set_variable = { tom_inf_battalion_frame = 80 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 50 }
 		}
 		set_country_flag = tom_inf_bat_current_artillery
@@ -9615,6 +9964,13 @@ tom_inf_bat_add_battalion_flag_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 68 }
+		}
+		set_country_flag = tom_inf_bat_current_super_heavy_spg
+		set_variable = { tom_inf_battalion_frame = 81 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 70 }
 		}
 		set_country_flag = tom_inf_bat_current_anti_tank
@@ -9657,6 +10013,13 @@ tom_inf_bat_add_battalion_flag_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 78 }
+		}
+		set_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		set_variable = { tom_inf_battalion_frame = 82 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 80 }
 		}
 		set_country_flag = tom_inf_bat_current_anti_air
@@ -9696,6 +10059,13 @@ tom_inf_bat_add_battalion_flag_effect = {
 		}
 		set_country_flag = tom_inf_bat_current_modern_spaa
 		set_variable = { tom_inf_battalion_frame = 59 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 88 }
+		}
+		set_country_flag = tom_inf_bat_current_super_heavy_spaa
+		set_variable = { tom_inf_battalion_frame = 83 }
 	}
 	else_if = {
 		limit = {
@@ -9920,6 +10290,12 @@ tom_inf_bat_left_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 48 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 80 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 50 }
 		}
 		set_variable = { tom_inf_battalion_frame_left = 7 }
@@ -9974,6 +10350,12 @@ tom_inf_bat_left_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 68 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 81 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 70 }
 		}
 		set_variable = { tom_inf_battalion_frame_left = 11 }
@@ -10010,6 +10392,12 @@ tom_inf_bat_left_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 78 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 82 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 80 }
 		}
 		set_variable = { tom_inf_battalion_frame_left = 12 }
@@ -10043,6 +10431,12 @@ tom_inf_bat_left_icon_effect = {
 			check_variable = { current_bat_id = 87 }
 		}
 		set_variable = { tom_inf_battalion_frame_left = 59 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 88 }
+		}
+		set_variable = { tom_inf_battalion_frame_left = 83 }
 	}
 	else_if = {
 		limit = {
@@ -10280,6 +10674,12 @@ tom_inf_bat_right_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 48 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 80 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 50 }
 		}
 		set_variable = { tom_inf_battalion_frame_right = 7 }
@@ -10334,6 +10734,12 @@ tom_inf_bat_right_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 68 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 81 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 70 }
 		}
 		set_variable = { tom_inf_battalion_frame_right = 11 }
@@ -10370,6 +10776,12 @@ tom_inf_bat_right_icon_effect = {
 	}
 	else_if = {
 		limit = {
+			check_variable = { current_bat_id = 78 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 82 }
+	}
+	else_if = {
+		limit = {
 			check_variable = { current_bat_id = 80 }
 		}
 		set_variable = { tom_inf_battalion_frame_right = 12 }
@@ -10403,6 +10815,12 @@ tom_inf_bat_right_icon_effect = {
 			check_variable = { current_bat_id = 87 }
 		}
 		set_variable = { tom_inf_battalion_frame_right = 59 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { current_bat_id = 88 }
+		}
+		set_variable = { tom_inf_battalion_frame_right = 83 }
 	}
 	else_if = {
 		limit = {
@@ -10575,6 +10993,13 @@ tom_inf_bat_add_subunit_effect = {
 	}
 	if = {
 		limit = {
+			has_tech = super_heavy_tank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_array = 48 } }
+		}
+		add_to_array = { tom_inf_bat_armor_array = 48 }
+	}
+	if = {
+		limit = {
 			has_tech = gw_artillery
 			NOT = { is_in_array = { tom_inf_bat_combat_support_array = 50 } }
 		}
@@ -10640,6 +11065,13 @@ tom_inf_bat_add_subunit_effect = {
 	}
 	if = {
 		limit = {
+			has_tech = super_heavy_tank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 68 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 68 }
+	}
+	if = {
+		limit = {
 			has_tech = interwar_antitank
 			NOT = { is_in_array = { tom_inf_bat_combat_support_array = 70 } }
 		}
@@ -10680,6 +11112,13 @@ tom_inf_bat_add_subunit_effect = {
 			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 77 } }
 		}
 		add_to_array = { tom_inf_bat_armor_combat_support_array = 77 }
+	}
+	if = {
+		limit = {
+			has_tech = super_heavy_tank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 78 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 78 }
 	}
 	if = {
 		limit = {
@@ -10726,6 +11165,13 @@ tom_inf_bat_add_subunit_effect = {
 	}
 	if = {
 		limit = {
+			has_tech = super_heavy_tank_chassis
+			NOT = { is_in_array = { tom_inf_bat_armor_combat_support_array = 88 } }
+		}
+		add_to_array = { tom_inf_bat_armor_combat_support_array = 88 }
+	}
+	if = {
+		limit = {
 			has_tech = amphibious_drive
 			NOT = { is_in_array = { tom_inf_bat_armor_array = 90 } }
 		}
@@ -10769,6 +11215,7 @@ tom_inf_bat_clear_battalion_flag_effect = {
 	clr_country_flag = tom_inf_bat_current_medium_tank
 	clr_country_flag = tom_inf_bat_current_heavy_tank
 	clr_country_flag = tom_inf_bat_current_modern_tank
+	clr_country_flag = tom_inf_bat_current_super_heavy_tank
 	clr_country_flag = tom_inf_bat_current_armored_car
 	clr_country_flag = tom_inf_bat_current_artillery
 	clr_country_flag = tom_inf_bat_current_motorized_artillery
@@ -10779,18 +11226,21 @@ tom_inf_bat_clear_battalion_flag_effect = {
 	clr_country_flag = tom_inf_bat_current_medium_spg
 	clr_country_flag = tom_inf_bat_current_heavy_spg
 	clr_country_flag = tom_inf_bat_current_modern_spg
+	clr_country_flag = tom_inf_bat_current_super_heavy_spg
 	clr_country_flag = tom_inf_bat_current_anti_tank
 	clr_country_flag = tom_inf_bat_current_motorized_anti_tank
 	clr_country_flag = tom_inf_bat_current_light_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_medium_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_heavy_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_modern_tank_destroyer
+	clr_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
 	clr_country_flag = tom_inf_bat_current_anti_air
 	clr_country_flag = tom_inf_bat_current_motorized_anti_air
 	clr_country_flag = tom_inf_bat_current_light_spaa
 	clr_country_flag = tom_inf_bat_current_medium_spaa
 	clr_country_flag = tom_inf_bat_current_heavy_spaa
 	clr_country_flag = tom_inf_bat_current_modern_spaa
+	clr_country_flag = tom_inf_bat_current_super_heavy_spaa
 	clr_country_flag = tom_inf_bat_current_amphibious_light_tank
 	clr_country_flag = tom_inf_bat_current_amphibious_medium_tank
 	clr_country_flag = tom_inf_bat_current_amphibious_heavy_tank
@@ -10827,6 +11277,7 @@ tom_inf_bat_clear_battalion_popup_counts = {
 	set_variable = { tom_inf_bat_popup_45_count = 0 }
 	set_variable = { tom_inf_bat_popup_46_count = 0 }
 	set_variable = { tom_inf_bat_popup_47_count = 0 }
+	set_variable = { tom_inf_bat_popup_48_count = 0 }
 	set_variable = { tom_inf_bat_popup_50_count = 0 }
 	set_variable = { tom_inf_bat_popup_51_count = 0 }
 	set_variable = { tom_inf_bat_popup_52_count = 0 }
@@ -10837,12 +11288,14 @@ tom_inf_bat_clear_battalion_popup_counts = {
 	set_variable = { tom_inf_bat_popup_62_count = 0 }
 	set_variable = { tom_inf_bat_popup_64_count = 0 }
 	set_variable = { tom_inf_bat_popup_66_count = 0 }
+	set_variable = { tom_inf_bat_popup_68_count = 0 }
 	set_variable = { tom_inf_bat_popup_70_count = 0 }
 	set_variable = { tom_inf_bat_popup_71_count = 0 }
 	set_variable = { tom_inf_bat_popup_74_count = 0 }
 	set_variable = { tom_inf_bat_popup_75_count = 0 }
 	set_variable = { tom_inf_bat_popup_76_count = 0 }
 	set_variable = { tom_inf_bat_popup_77_count = 0 }
+	set_variable = { tom_inf_bat_popup_78_count = 0 }
 	set_variable = { tom_inf_bat_popup_79_count = 0 }
 	set_variable = { tom_inf_bat_popup_80_count = 0 }
 	set_variable = { tom_inf_bat_popup_81_count = 0 }
@@ -10850,6 +11303,7 @@ tom_inf_bat_clear_battalion_popup_counts = {
 	set_variable = { tom_inf_bat_popup_85_count = 0 }
 	set_variable = { tom_inf_bat_popup_86_count = 0 }
 	set_variable = { tom_inf_bat_popup_87_count = 0 }
+	set_variable = { tom_inf_bat_popup_88_count = 0 }
 	set_variable = { tom_inf_bat_popup_90_count = 0 }
 	set_variable = { tom_inf_bat_popup_92_count = 0 }
 	set_variable = { tom_inf_bat_popup_94_count = 0 }
@@ -10915,6 +11369,7 @@ tom_inf_bat_clear_battalion_popup_counts = {
 	set_variable = { tom_inf_bat_popup_4401_count = 0 }
 	set_variable = { tom_inf_bat_popup_4600_count = 0 }
 	set_variable = { tom_inf_bat_popup_4700_count = 0 }
+	set_variable = { tom_inf_bat_popup_4800_count = 0 }
 	set_variable = { tom_inf_bat_popup_5000_count = 0 }
 	set_variable = { tom_inf_bat_popup_5100_count = 0 }
 	set_variable = { tom_inf_bat_popup_5200_count = 0 }
@@ -10932,18 +11387,21 @@ tom_inf_bat_clear_battalion_popup_counts = {
 	set_variable = { tom_inf_bat_popup_6200_count = 0 }
 	set_variable = { tom_inf_bat_popup_6400_count = 0 }
 	set_variable = { tom_inf_bat_popup_6600_count = 0 }
+	set_variable = { tom_inf_bat_popup_6800_count = 0 }
 	set_variable = { tom_inf_bat_popup_7000_count = 0 }
 	set_variable = { tom_inf_bat_popup_7100_count = 0 }
 	set_variable = { tom_inf_bat_popup_7400_count = 0 }
 	set_variable = { tom_inf_bat_popup_7500_count = 0 }
 	set_variable = { tom_inf_bat_popup_7600_count = 0 }
 	set_variable = { tom_inf_bat_popup_7700_count = 0 }
+	set_variable = { tom_inf_bat_popup_7800_count = 0 }
 	set_variable = { tom_inf_bat_popup_8000_count = 0 }
 	set_variable = { tom_inf_bat_popup_8100_count = 0 }
 	set_variable = { tom_inf_bat_popup_8400_count = 0 }
 	set_variable = { tom_inf_bat_popup_8500_count = 0 }
 	set_variable = { tom_inf_bat_popup_8600_count = 0 }
 	set_variable = { tom_inf_bat_popup_8700_count = 0 }
+	set_variable = { tom_inf_bat_popup_8800_count = 0 }
 	set_variable = { tom_inf_bat_popup_9000_count = 0 }
 	set_variable = { tom_inf_bat_popup_9200_count = 0 }
 	set_variable = { tom_inf_bat_popup_9400_count = 0 }

@@ -151,6 +151,13 @@ tom_inf_save_button_click_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		
+		tom_inf_bat_save_designer_super_heavy_tank_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_armored_car
 		}
 		
@@ -221,6 +228,13 @@ tom_inf_save_button_click_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		
+		tom_inf_bat_save_designer_super_heavy_spg_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		
@@ -263,6 +277,13 @@ tom_inf_save_button_click_effect = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		
+		tom_inf_bat_save_designer_super_heavy_tank_destroyer_effect = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		
@@ -302,6 +323,13 @@ tom_inf_save_button_click_effect = {
 		}
 		
 		tom_inf_bat_save_designer_modern_spaa_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		
+		tom_inf_bat_save_designer_super_heavy_spaa_effect = yes
 	}
 	else_if = {
 		limit = {
@@ -500,6 +528,10 @@ tom_inf_get_equipment_multiplier = {
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@armored_car }
 	}
 	else_if = {
+		limit = { has_country_flag = tom_inf_bat_current_super_heavy_tank }
+		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@super_heavy_armor }
+	}
+	else_if = {
 		limit = { has_country_flag = tom_inf_bat_current_artillery }
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@artillery_brigade }
 	}
@@ -536,6 +568,10 @@ tom_inf_get_equipment_multiplier = {
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@modern_sp_artillery_brigade }
 	}
 	else_if = {
+		limit = { has_country_flag = tom_inf_bat_current_super_heavy_spg }
+		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@super_heavy_sp_artillery_brigade }
+	}
+	else_if = {
 		limit = { has_country_flag = tom_inf_bat_current_anti_tank }
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@anti_tank_brigade }
 	}
@@ -560,6 +596,10 @@ tom_inf_get_equipment_multiplier = {
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@modern_tank_destroyer_brigade }
 	}
 	else_if = {
+		limit = { has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer }
+		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@super_heavy_tank_destroyer_brigade }
+	}
+	else_if = {
 		limit = { has_country_flag = tom_inf_bat_current_anti_air }
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@anti_air_brigade }
 	}
@@ -582,6 +622,10 @@ tom_inf_get_equipment_multiplier = {
 	else_if = {
 		limit = { has_country_flag = tom_inf_bat_current_modern_spaa }
 		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@modern_sp_anti_air_brigade }
+	}
+	else_if = {
+		limit = { has_country_flag = tom_inf_bat_current_super_heavy_spaa }
+		set_temp_variable = { temp_equipment_mult = num_battalions_with_type@super_heavy_sp_anti_air_brigade }
 	}
 	else_if = {
 		limit = { has_country_flag = tom_inf_bat_current_amphibious_light_tank }
@@ -645,6 +689,10 @@ tom_inf_compute_temp_equipment_has = {
 	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:modern_tank_chassis } }
 		set_temp_variable = { temp_equipment_has = num_equipment@modern_tank_chassis }
+	}
+	else_if = {
+		limit = { check_variable = { temp_equipment_archetype = token:super_heavy_tank_chassis } }
+		set_temp_variable = { temp_equipment_has = num_equipment@super_heavy_tank_chassis }
 	}
 	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:lmg_chassis } }
@@ -711,6 +759,10 @@ tom_inf_compute_temp_equipment_has = {
 		set_temp_variable = { temp_equipment_has = num_equipment@modern_tank_artillery_chassis }
 	}
 	else_if = {
+		limit = { check_variable = { temp_equipment_archetype = token:super_heavy_tank_artillery_chassis } }
+		set_temp_variable = { temp_equipment_has = num_equipment@super_heavy_tank_artillery_chassis }
+	}
+	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:light_tank_destroyer_chassis } }
 		set_temp_variable = { temp_equipment_has = num_equipment@light_tank_destroyer_chassis }
 	}
@@ -727,6 +779,10 @@ tom_inf_compute_temp_equipment_has = {
 		set_temp_variable = { temp_equipment_has = num_equipment@modern_tank_destroyer_chassis }
 	}
 	else_if = {
+		limit = { check_variable = { temp_equipment_archetype = token:super_heavy_tank_destroyer_chassis } }
+		set_temp_variable = { temp_equipment_has = num_equipment@super_heavy_tank_destroyer_chassis }
+	}
+	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:light_tank_aa_chassis } }
 		set_temp_variable = { temp_equipment_has = num_equipment@light_tank_aa_chassis }
 	}
@@ -741,6 +797,10 @@ tom_inf_compute_temp_equipment_has = {
 	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:modern_tank_aa_chassis } }
 		set_temp_variable = { temp_equipment_has = num_equipment@modern_tank_aa_chassis }
+	}
+	else_if = {
+		limit = { check_variable = { temp_equipment_archetype = token:super_heavy_tank_aa_chassis } }
+		set_temp_variable = { temp_equipment_has = num_equipment@super_heavy_tank_aa_chassis }
 	}
 	else_if = {
 		limit = { check_variable = { temp_equipment_archetype = token:light_tank_amphibious_chassis } }

@@ -135,6 +135,12 @@ tom_inf_save_button_instant_click_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		tom_inf_save_button_instant_click_super_heavy_tank_trigger = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_artillery
 		}
 		tom_inf_save_button_instant_click_artillery_trigger = yes
@@ -189,6 +195,12 @@ tom_inf_save_button_instant_click_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		tom_inf_save_button_instant_click_super_heavy_spg_trigger = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		tom_inf_save_button_instant_click_anti_tank_trigger = yes
@@ -225,6 +237,12 @@ tom_inf_save_button_instant_click_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		tom_inf_save_button_instant_click_super_heavy_tank_destroyer_trigger = yes
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		tom_inf_save_button_instant_click_anti_air_trigger = yes
@@ -258,6 +276,12 @@ tom_inf_save_button_instant_click_trigger = {
 			has_country_flag = tom_inf_bat_current_modern_spaa
 		}
 		tom_inf_save_button_instant_click_modern_spaa_trigger = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		tom_inf_save_button_instant_click_super_heavy_spaa_trigger = yes
 	}
 	else_if = {
 		limit = {
@@ -414,6 +438,12 @@ tom_inf_battalion_minimum_size_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		check_variable = { tom_inf_bat_popup_4800_count > 3 }
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_artillery
 		}
 		check_variable = { tom_inf_bat_popup_5000_count > 5 }
@@ -468,6 +498,12 @@ tom_inf_battalion_minimum_size_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		check_variable = { tom_inf_bat_popup_6800_count > 5 }
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		check_variable = { tom_inf_bat_popup_7000_count > 3 }
@@ -504,6 +540,12 @@ tom_inf_battalion_minimum_size_trigger = {
 	}
 	else_if = {
 		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		check_variable = { tom_inf_bat_popup_7800_count > 3 }
+	}
+	else_if = {
+		limit = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		check_variable = { tom_inf_bat_popup_8000_count > 3 }
@@ -537,6 +579,12 @@ tom_inf_battalion_minimum_size_trigger = {
 			has_country_flag = tom_inf_bat_current_modern_spaa
 		}
 		check_variable = { tom_inf_bat_popup_8700_count > 3 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		check_variable = { tom_inf_bat_popup_8800_count > 3 }
 	}
 	else_if = {
 		limit = {
@@ -847,6 +895,15 @@ tom_inf_company_icon_trigger = {
 	else_if = {
 		limit = {
 			OR = {
+				check_variable = { company_value = 48 }
+				check_variable = { v = 48 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 80 }
+	}
+	else_if = {
+		limit = {
+			OR = {
 				check_variable = { company_value = 50 }
 				check_variable = { v = 50 }
 			}
@@ -937,6 +994,15 @@ tom_inf_company_icon_trigger = {
 	else_if = {
 		limit = {
 			OR = {
+				check_variable = { company_value = 68 }
+				check_variable = { v = 68 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 81 }
+	}
+	else_if = {
+		limit = {
+			OR = {
 				check_variable = { company_value = 70 }
 				check_variable = { v = 70 }
 			}
@@ -987,6 +1053,15 @@ tom_inf_company_icon_trigger = {
 			}
 		}
 		set_temp_variable = { company_icon_frame = 61 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 78 }
+				check_variable = { v = 78 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 82 }
 	}
 	else_if = {
 		limit = {
@@ -1050,6 +1125,15 @@ tom_inf_company_icon_trigger = {
 			}
 		}
 		set_temp_variable = { company_icon_frame = 59 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { company_value = 88 }
+				check_variable = { v = 88 }
+			}
+		}
+		set_temp_variable = { company_icon_frame = 83 }
 	}
 	else_if = {
 		limit = {
@@ -1631,6 +1715,15 @@ tom_inf_platoon_icon_trigger = {
 	else_if = {
 		limit = {
 			OR = {
+				check_variable = { platoon_value = 4800 }
+				check_variable = { v = 4800 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 80 }
+	}
+	else_if = {
+		limit = {
+			OR = {
 				check_variable = { platoon_value = 5000 }
 				check_variable = { v = 5000 }
 			}
@@ -1784,6 +1877,15 @@ tom_inf_platoon_icon_trigger = {
 	else_if = {
 		limit = {
 			OR = {
+				check_variable = { platoon_value = 6800 }
+				check_variable = { v = 6800 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 81 }
+	}
+	else_if = {
+		limit = {
+			OR = {
 				check_variable = { platoon_value = 7000 }
 				check_variable = { v = 7000 }
 			}
@@ -1838,6 +1940,15 @@ tom_inf_platoon_icon_trigger = {
 	else_if = {
 		limit = {
 			OR = {
+				check_variable = { platoon_value = 7800 }
+				check_variable = { v = 7800 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 82 }
+	}
+	else_if = {
+		limit = {
+			OR = {
 				check_variable = { platoon_value = 8000 }
 				check_variable = { v = 8000 }
 			}
@@ -1888,6 +1999,15 @@ tom_inf_platoon_icon_trigger = {
 			}
 		}
 		set_temp_variable = { platoon_icon_frame = 59 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = { platoon_value = 8800 }
+				check_variable = { v = 8800 }
+			}
+		}
+		set_temp_variable = { platoon_icon_frame = 83 }
 	}
 	else_if = {
 		limit = {

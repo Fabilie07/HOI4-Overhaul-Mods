@@ -151,6 +151,11 @@ tom_inf_subunit_unavailable_trigger = {
 		}
 		
 		AND = {
+			check_variable = { v = 48 }
+			check_variable = { tom_inf_bat_popup_48_count = tom_inf_bat_popup_48_max }
+		}
+		
+		AND = {
 			check_variable = { v = 50 }
 			check_variable = { tom_inf_bat_popup_50_count = tom_inf_bat_popup_50_max }
 		}
@@ -201,6 +206,11 @@ tom_inf_subunit_unavailable_trigger = {
 		}
 		
 		AND = {
+			check_variable = { v = 68 }
+			check_variable = { tom_inf_bat_popup_68_count = tom_inf_bat_popup_68_max }
+		}
+		
+		AND = {
 			check_variable = { v = 70 }
 			check_variable = { tom_inf_bat_popup_70_count = tom_inf_bat_popup_70_max }
 		}
@@ -228,6 +238,11 @@ tom_inf_subunit_unavailable_trigger = {
 		AND = {
 			check_variable = { v = 77 }
 			check_variable = { tom_inf_bat_popup_77_count = tom_inf_bat_popup_77_max }
+		}
+		
+		AND = {
+			check_variable = { v = 78 }
+			check_variable = { tom_inf_bat_popup_78_count = tom_inf_bat_popup_78_max }
 		}
 		
 		AND = {
@@ -263,6 +278,11 @@ tom_inf_subunit_unavailable_trigger = {
 		AND = {
 			check_variable = { v = 87 }
 			check_variable = { tom_inf_bat_popup_87_count = tom_inf_bat_popup_87_max }
+		}
+		
+		AND = {
+			check_variable = { v = 88 }
+			check_variable = { tom_inf_bat_popup_88_count = tom_inf_bat_popup_88_max }
 		}
 		
 		AND = {
@@ -719,6 +739,11 @@ tom_inf_subunit_unavailable_trigger = {
 		}
 		
 		AND = {
+			check_variable = { v = 4800 }
+			check_variable = { tom_inf_bat_popup_4800_count = tom_inf_bat_popup_4800_max }
+		}
+		
+		AND = {
 			check_variable = { v = 5000 }
 			check_variable = { tom_inf_bat_popup_5000_count = tom_inf_bat_popup_5000_max }
 		}
@@ -826,6 +851,11 @@ tom_inf_subunit_unavailable_trigger = {
 		}
 		
 		AND = {
+			check_variable = { v = 6800 }
+			check_variable = { tom_inf_bat_popup_6800_count = tom_inf_bat_popup_6800_max }
+		}
+		
+		AND = {
 			check_variable = { v = 7000 }
 			check_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_popup_7000_max }
 		}
@@ -853,6 +883,11 @@ tom_inf_subunit_unavailable_trigger = {
 		AND = {
 			check_variable = { v = 7700 }
 			check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_max }
+		}
+		
+		AND = {
+			check_variable = { v = 7800 }
+			check_variable = { tom_inf_bat_popup_7800_count = tom_inf_bat_popup_7800_max }
 		}
 		
 		AND = {
@@ -1013,6 +1048,10 @@ tom_inf_remove_unavailable_trigger = {
 		check_variable = { tom_inf_bat_popup_4700_count = tom_inf_bat_popup_4700_min }
 	}
 	AND = {
+		check_variable = { tom_inf_bat_current_value = 4800 }
+		check_variable = { tom_inf_bat_popup_4800_count = tom_inf_bat_popup_4800_min }
+	}
+	AND = {
 		check_variable = { tom_inf_bat_current_value = 5000 }
 		check_variable = { tom_inf_bat_popup_5000_count = tom_inf_bat_popup_5000_min }
 	}
@@ -1049,6 +1088,10 @@ tom_inf_remove_unavailable_trigger = {
 		check_variable = { tom_inf_bat_popup_6600_count = tom_inf_bat_popup_6600_min }
 	}
 	AND = {
+		check_variable = { tom_inf_bat_current_value = 6800 }
+		check_variable = { tom_inf_bat_popup_6800_count = tom_inf_bat_popup_6800_min }
+	}
+	AND = {
 		check_variable = { tom_inf_bat_current_value = 7000 }
 		check_variable = { tom_inf_bat_popup_7000_count = tom_inf_bat_popup_7000_min }
 	}
@@ -1073,6 +1116,10 @@ tom_inf_remove_unavailable_trigger = {
 		check_variable = { tom_inf_bat_popup_7700_count = tom_inf_bat_popup_7700_min }
 	}
 	AND = {
+		check_variable = { tom_inf_bat_current_value = 7800 }
+		check_variable = { tom_inf_bat_popup_7800_count = tom_inf_bat_popup_7800_min }
+	}
+	AND = {
 		check_variable = { tom_inf_bat_current_value = 8000 }
 		check_variable = { tom_inf_bat_popup_8000_count = tom_inf_bat_popup_8000_min }
 	}
@@ -1095,6 +1142,10 @@ tom_inf_remove_unavailable_trigger = {
 	AND = {
 		check_variable = { tom_inf_bat_current_value = 8700 }
 		check_variable = { tom_inf_bat_popup_8700_count = tom_inf_bat_popup_8700_min }
+	}
+	AND = {
+		check_variable = { tom_inf_bat_current_value = 8800 }
+		check_variable = { tom_inf_bat_popup_8800_count = tom_inf_bat_popup_8800_min }
 	}
 	AND = {
 		check_variable = { tom_inf_bat_current_value = 9000 }

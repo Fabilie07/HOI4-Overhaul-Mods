@@ -149,6 +149,15 @@ tom_inf_bat_ai_monthly_queue_effect = {
 		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
 	}
 	
+	if = {
+		limit = {
+			check_variable = { num_battalions_with_type@super_heavy_armor > 0 }
+		}
+		tom_inf_bat_ai_calculate_desires_super_heavy_tank_effect = yes
+		tom_inf_bat_ai_setup_super_heavy_tank_queue = yes
+		tom_inf_bat_ai_add_setup_platoons_to_queue_effect = yes
+	}
+	
 	# Artillery
 	if = {
 		limit = {

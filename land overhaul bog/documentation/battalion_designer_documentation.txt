@@ -29,6 +29,7 @@ BATTALION IDs:
 44: Heavy Tank
 46: Modern Tank
 47: Armored Car
+48: Super-Heavy Tank
 
 50: Artillery
 51: Motorized Artillery
@@ -40,6 +41,7 @@ BATTALION IDs:
 62: Medium SPG
 64: Heavy SPG
 66: Modern SPG
+68: Super-Heavy SPG
 
 70: Anti Tank
 71: Motorized Anti Tank
@@ -47,6 +49,7 @@ BATTALION IDs:
 75: Medium Tank Destroyer
 76: Heavy Tank Destroyer
 77: Modern Tank Destroyer
+78: Super-Heavy Tank Destroyer
 
 80: Anti Air
 81: Motorized Anti Air
@@ -54,6 +57,7 @@ BATTALION IDs:
 85: Medium SPAA
 86: Heavy SPAA
 87: Modern SPAA
+88: Super-Heavy SPAA
 
 90: Light Tank Amphibious
 91: Medium Tank Amphibious
@@ -94,6 +98,7 @@ COMPANY IDs:
 45: Medium Tank (Heavy)
 46: Modern Tank
 47: Armored Car
+48: Super-Heavy Tank
 
 50: Artillery
 51: Motorized Artillery
@@ -106,6 +111,7 @@ COMPANY IDs:
 62: Medium SPG
 64: Heavy SPG
 66: Modern SPG
+68: Super-Heavy SPG
 
 70: Anti Tank
 71: Motorized Anti Tank
@@ -113,6 +119,7 @@ COMPANY IDs:
 75: Medium Tank Destroyer
 76: Heavy Tank Destroyer
 77: Modern Tank Destroyer
+78: Super-Heavy Tank Destroyer
 79: Anti Tank Service
 
 80: Anti Air
@@ -121,6 +128,7 @@ COMPANY IDs:
 85: Medium SPAA
 86: Heavy SPAA
 87: Modern SPAA
+88: Super-Heavy SPAA 
 89: AA Service
 
 90: Light Tank Amphibious
@@ -250,6 +258,9 @@ All else: Empty Add
 # Armored Car
 4700: Armored Car
 
+# Super-Heavy Tank
+4800: Super-Heavy Tank
+
 # Artillery
 5000: Artillery
 
@@ -287,6 +298,9 @@ All else: Empty Add
 # Modern SPG
 6600: Modern Self-Propelled Artillery
 
+# Super-Heavy SPG
+6800: Super-Heavy SPG
+
 # Anti Tank
 7000: Anti-Tank Gun
 
@@ -305,6 +319,9 @@ All else: Empty Add
 # Modern Tank Destroyer
 7700: Modern Tank Destroyer
 
+# Super-Heavy Tank Destroyer
+8800: Super-Heavy Tank Destroyer
+
 # Anti Air
 8000: Anti-Air Gun
 
@@ -322,6 +339,9 @@ All else: Empty Add
 
 # Modern SPAA
 8700: Modern SPAA
+
+# Super-Heavy SPAA
+8800: Super-Heavy SPAA
 
 # Light Amphibious Tank
 9000: Light Amphibious Tank
@@ -438,6 +458,11 @@ PLATOON GUI IDs: # The Frame of STRIP_subunit_slot_icon
 77: Truck-Mounted Rocket Artillery
 78: Motorized Anti Tank
 79: Motorized Anti Air
+
+80: Super-Heavy Tank
+81: Super-Heavy SPG
+82: Super-Heavy Tank Destroyer
+83: Super-Heavy SPAA
 
 
 Terrain IDs: # Necessary for visual depicition of Terrain Boni

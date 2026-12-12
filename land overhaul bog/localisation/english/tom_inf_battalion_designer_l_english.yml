@@ -96,6 +96,7 @@
  tom_inf_company_45:0 "Medium Tank Company"
  tom_inf_company_46:0 "Modern Tank Company"
  tom_inf_company_47:0 "Armored Car Company"
+ tom_inf_company_48:0 "Super-Heavy Tank Company"
  tom_inf_company_50:0 "Field Artillery Battery"
  tom_inf_company_51:0 "Motorized Field Artillery Battery"
  tom_inf_company_52:0 "Rocket Artillery Battery"
@@ -106,12 +107,14 @@
  tom_inf_company_62:0 "Medium SPG Battery"
  tom_inf_company_64:0 "Heavy SPG Battery"
  tom_inf_company_66:0 "Modern SPG Battery"
+ tom_inf_company_68:0 "Super-Heavy SPG Battery"
  tom_inf_company_70:0 "Anti-Tank Battery"
  tom_inf_company_71:0 "Motorized Anti-Tank Battery"
  tom_inf_company_74:0 "Light Tank Destroyer Company"
  tom_inf_company_75:0 "Medium Tank Destroyer Company"
  tom_inf_company_76:0 "Heavy Tank Destroyer Company"
  tom_inf_company_77:0 "Modern Tank Destroyer Company"
+ tom_inf_company_78:0 "Super-Heavy Tank Destroyer Company"
  tom_inf_company_79:0 "HQ Battery"
  tom_inf_company_80:0 "Anti-Air Battery"
  tom_inf_company_81:0 "Motorized Anti-Air Battery"
@@ -119,6 +122,7 @@
  tom_inf_company_85:0 "Medium SPAA Battery"
  tom_inf_company_86:0 "Heavy SPAA Battery"
  tom_inf_company_87:0 "Modern SPAA Battery"
+ tom_inf_company_88:0 "Super-Heavy SPAA Battery"
  tom_inf_company_89:0 "HQ Battery"
  tom_inf_company_90:0 "Amphibious Light Tank Company"
  tom_inf_company_91:0 "Light Tank Company"
@@ -199,6 +203,8 @@
  
  tom_inf_platoon_4700:0 "Armored Car Platoon"
  
+ tom_inf_platoon_4800:0 "Super-Heavy Tank Platoon"
+ 
  tom_inf_platoon_5000:0 "Artillery Section"
  tom_inf_platoon_5100:0 "Motorized Artillery Section"
  tom_inf_platoon_5200:0 "Rocket Artillery Section"
@@ -218,6 +224,7 @@
  tom_inf_platoon_6200:0 "Medium SPG Section"
  tom_inf_platoon_6400:0 "Heavy SPG Section"
  tom_inf_platoon_6600:0 "Modern SPG Section"
+ tom_inf_platoon_6800:0 "Super-Heavy SPG Section"
  
  tom_inf_platoon_7000:0 "Anti-Tank Platoon"
  tom_inf_platoon_7100:0 "Motorized Anti-Tank Platoon"
@@ -225,6 +232,7 @@
  tom_inf_platoon_7500:0 "Medium Tank Destroyer Platoon"
  tom_inf_platoon_7600:0 "Heavy Tank Destroyer Platoon"
  tom_inf_platoon_7700:0 "Modern Tank Destroyer Platoon"
+ tom_inf_platoon_7800:0 "Super-Heavy Tank Destroyer Platoon"
  
  tom_inf_platoon_8000:0 "Anti-Air Platoon"
  tom_inf_platoon_8100:0 "Motorized Anti-Air Platoon"
@@ -232,6 +240,7 @@
  tom_inf_platoon_8500:0 "Medium SPAA Platoon"
  tom_inf_platoon_8600:0 "Heavy SPAA Platoon"
  tom_inf_platoon_8700:0 "Modern SPAA Platoon"
+ tom_inf_platoon_8800:0 "Super-Heavy SPAA Platoon"
  
  tom_inf_platoon_8900:0 "Ranging Platoon"
  
@@ -274,6 +283,7 @@
  tom_inf_company_45_desc:0 "-- Medium Tank Company --\n\nMax Amount: §Y1§!"
  tom_inf_company_46_desc:0 "-- Modern Tank Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_47_desc:0 "-- Armored Car Company --\n\nMax Amount: §Y4§!"
+ tom_inf_company_48_desc:0 "-- Super-Heavy Tank Company --\n\nMax Amount: §Y4§!\nMin Amount: §Y1§!"
  tom_inf_company_50_desc:0 "-- Artillery Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_51_desc:0 "-- Mobile Artillery Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_52_desc:0 "-- Rocket Artillery Battery --\n\nMax Amount: §Y4§!"
@@ -284,12 +294,14 @@
  tom_inf_company_62_desc:0 "-- Medium Self-Propelled Artillery Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_64_desc:0 "-- Heavy Self-Propelled Artillery Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_66_desc:0 "-- Modern Self-Propelled Artillery Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_68_desc:0 "-- Super-Heavy Self-Propelled Artillery Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_70_desc:0 "-- Horse-Drawn Anti Tank Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_71_desc:0 "-- Truck-Drawn Anti Tank Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_74_desc:0 "-- Light Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_75_desc:0 "-- Medium Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_76_desc:0 "-- Heavy Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_77_desc:0 "-- Modern Tank Destroyer Company --\n\nMax Amount: §Y4§!"
+ tom_inf_company_78_desc:0 "-- Super-Heavy Tank Destroyer Company --\n\nMax Amount: §Y4§!"
  tom_inf_company_79_desc:0 "-- Support Company offering services to AT guns --\n\nMax Amount: §Y1§!"
  tom_inf_company_80_desc:0 "-- Horse-Drawn Anti Air Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_81_desc:0 "-- Truck-Drawn Anti Air Battery --\n\nMax Amount: §Y4§!"
@@ -297,6 +309,7 @@
  tom_inf_company_85_desc:0 "-- Medium Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_86_desc:0 "-- Heavy Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_87_desc:0 "-- Modern Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
+ tom_inf_company_88_desc:0 "-- Super-Heavy Self-Propelled Anti Air Battery --\n\nMax Amount: §Y4§!"
  tom_inf_company_89_desc:0 "-- Support Company offering services to AA guns --\n\nMax Amount: §Y1§!"
  tom_inf_company_90_desc:0 "-- Amphibious Light Tank Company --\n\nMax Amount: §Y4§!\nMin Amount: §Y1§!"
  tom_inf_company_91_desc:0 "-- Light Tank Company --\n\nMax Amount: §Y1§!"
@@ -377,6 +390,8 @@
  
  tom_inf_platoon_4700_desc:0 "-- Armored Car Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_4700_min]§!\n\n[tom_inf_platoon_stats_loc]Armored Car: §Y4§!"
  
+ tom_inf_platoon_4800_desc:0 "-- Super-Heavy Tank Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_4800_min]§!\n\n[tom_inf_platoon_stats_loc]Super-Heavy Tank: §Y2§!"
+ 
  tom_inf_platoon_5000_desc:0 "-- Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_5000_min]§!\n\n[tom_inf_platoon_stats_loc]Artillery: §Y1§!\nHorse: §Y2§!"
  tom_inf_platoon_5100_desc:0 "-- Truck-Towed Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_5100_min]§!\n\n[tom_inf_platoon_stats_loc]Artillery: §Y1§!\nMotorized Equipment: §Y1§!"
  tom_inf_platoon_5200_desc:0 "-- Rocket Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_5200_min]§!\n\n[tom_inf_platoon_stats_loc]Rocket Artillery: §Y1§!\nHorse: §Y2§!"
@@ -393,9 +408,10 @@
  tom_inf_platoon_5924_desc:0 "-- Spots targets and corrects fire from a Spotting Aircraft --\n\nMax Amount: §Y1§!\nMutually Exclusive: §Y$tom_inf_platoon_3923$§!\n\n[tom_inf_platoon_stats_loc]Support Equipment: §Y6§!\nRadio Equipment: §Y2§!"
  
  tom_inf_platoon_6000_desc:0 "-- Light Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6000_min]§!\n\n[tom_inf_platoon_stats_loc]Light SP Artillery: §Y1§!"
- tom_inf_platoon_6200_desc:0 "-- Medium Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6000_min]§!\n\n[tom_inf_platoon_stats_loc]Medium SP Artillery: §Y1§!"
- tom_inf_platoon_6400_desc:0 "-- Heavy Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6000_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy SP Artillery: §Y1§!"
- tom_inf_platoon_6600_desc:0 "-- Modern Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6000_min]§!\n\n[tom_inf_platoon_stats_loc]Modern SP Artillery: §Y1§!"
+ tom_inf_platoon_6200_desc:0 "-- Medium Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6200_min]§!\n\n[tom_inf_platoon_stats_loc]Medium SP Artillery: §Y1§!"
+ tom_inf_platoon_6400_desc:0 "-- Heavy Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6400_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy SP Artillery: §Y1§!"
+ tom_inf_platoon_6600_desc:0 "-- Modern Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6600_min]§!\n\n[tom_inf_platoon_stats_loc]Modern SP Artillery: §Y1§!"
+ tom_inf_platoon_6800_desc:0 "-- Super-Heavy Self-Propelled Artillery Section --\n\nMax Amount: §Y24§!\nMin Amount: §Y[?tom_inf_bat_popup_6800_min]§!\n\n[tom_inf_platoon_stats_loc]Super-Heavy SP Artillery: §Y1§!"
  
  tom_inf_platoon_7000_desc:0 "-- An Anti-Tank Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7000_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Tank Equipment: §Y4§!\nHorse: §Y4§!"
  tom_inf_platoon_7100_desc:0 "-- A Truck-Drawn Anti-Tank Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7100_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Tank Equipment: §Y4§!\nMotorized Equipment: §Y4§!"
@@ -403,6 +419,7 @@
  tom_inf_platoon_7500_desc:0 "-- A Medium Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7500_min]§!\n\n[tom_inf_platoon_stats_loc]Medium Tank Destroyer: §Y5§!"
  tom_inf_platoon_7600_desc:0 "-- A Heavy Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7600_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy Tank Destroyer: §Y4§!"
  tom_inf_platoon_7700_desc:0 "-- A Modern Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7700_min]§!\n\n[tom_inf_platoon_stats_loc]Modern Tank Destroyer: §Y5§!"
+ tom_inf_platoon_7800_desc:0 "-- A Super-Heavy Tank Destroyer Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_7800_min]§!\n\n[tom_inf_platoon_stats_loc]Super-Heavy Tank Destroyer: §Y2§!"
  
  tom_inf_platoon_8000_desc:0 "-- An Anti-Air Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8000_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Air Equipment: §Y4§!\nHorse: §Y4§!"
  tom_inf_platoon_8100_desc:0 "-- A Truck-Drawn Anti-Air Platoon consisting of four guns --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8100_min]§!\n\n[tom_inf_platoon_stats_loc]Anti-Air Equipment: §Y4§!\nMotorized Equipment: §Y4§!"
@@ -410,6 +427,7 @@
  tom_inf_platoon_8500_desc:0 "-- A Medium Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8500_min]§!\n\n[tom_inf_platoon_stats_loc]Medium SPAA: §Y4§!"
  tom_inf_platoon_8600_desc:0 "-- A Heavy Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8600_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy SPAA: §Y4§!"
  tom_inf_platoon_8700_desc:0 "-- A Modern Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8700_min]§!\n\n[tom_inf_platoon_stats_loc]Modern SPAA: §Y4§!"
+ tom_inf_platoon_8800_desc:0 "-- A Super-Heavy Self-Propelled Anti-Air Platoon --\n\nMax Amount: §Y16§!\nMin Amount: §Y[?tom_inf_bat_popup_8800_min]§!\n\n[tom_inf_platoon_stats_loc]Heavy SPAA: §Y2§!"
  
  tom_inf_platoon_8900_desc:0 "-- A Rangefinding Platoon communicating the desired altitude --\n\nMax Amount: §Y1§!\n\n[tom_inf_platoon_stats_loc]Support Equipment: §Y4§!"
  
@@ -505,6 +523,8 @@
  
  tom_inf_platoon_4700_stats:0 "Organization: §G+2.0§!\nHP: §G+0.2§!\n\n"
  
+ tom_inf_platoon_4800_stats:0 "Organization: §G+2.0§!\nHP: §G+0.2§!\n\n"
+ 
  tom_inf_platoon_5000_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_5100_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_5200_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
@@ -524,6 +544,7 @@
  tom_inf_platoon_6200_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_6400_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_6600_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_6800_stats:0 "Soft Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  
  tom_inf_platoon_7000_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_7100_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
@@ -531,6 +552,7 @@
  tom_inf_platoon_7500_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_7600_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_7700_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_7800_stats:0 "Hard Attack: §G+5%§!\nOrganization: §G+1.5§!\nHP: §G+0.2§!\n\n"
  
  tom_inf_platoon_8000_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_8100_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
@@ -538,6 +560,7 @@
  tom_inf_platoon_8500_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_8600_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  tom_inf_platoon_8700_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
+ tom_inf_platoon_8800_stats:0 "Air Attack: §G+5%§!\nHP: §G+0.2§!\n\n"
  
  tom_inf_platoon_8900_stats:0 "Air Attack: §G+10%§!\n\n"
  

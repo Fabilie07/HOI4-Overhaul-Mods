@@ -398,7 +398,7 @@ scripted_gui = {
 		window_name = "tom_inf_ai_debug_window"
 		
 		visible = {
-			# always = no
+			always = no
 			is_debug = yes
 		}
 		

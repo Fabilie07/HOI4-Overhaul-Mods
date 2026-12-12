@@ -271,6 +271,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank
+		}
+		localization_key = super_heavy_armor
+	}
+	text = {
+		trigger = {
 			has_country_flag = tom_inf_bat_current_artillery
 		}
 		localization_key = artillery_brigade
@@ -325,6 +331,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spg
+		}
+		localization_key = super_heavy_sp_artillery_brigade
+	}
+	text = {
+		trigger = {
 			has_country_flag = tom_inf_bat_current_anti_tank
 		}
 		localization_key = anti_tank_brigade
@@ -361,6 +373,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_flag = tom_inf_bat_current_super_heavy_tank_destroyer
+		}
+		localization_key = super_heavy_tank_destroyer_brigade
+	}
+	text = {
+		trigger = {
 			has_country_flag = tom_inf_bat_current_anti_air
 		}
 		localization_key = anti_air_brigade
@@ -394,6 +412,12 @@ defined_text = {
 			has_country_flag = tom_inf_bat_current_modern_spaa
 		}
 		localization_key = modern_sp_anti_air_brigade
+	}
+	text = {
+		trigger = {
+			has_country_flag = tom_inf_bat_current_super_heavy_spaa
+		}
+		localization_key = super_heavy_sp_anti_air_brigade
 	}
 	text = {
 		trigger = {
@@ -831,6 +855,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 48 }
+		}
+		localization_key = tom_inf_company_48
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 50 }
 		}
 		localization_key = tom_inf_company_50
@@ -891,6 +921,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 68 }
+		}
+		localization_key = tom_inf_company_68
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 70 }
 		}
 		localization_key = tom_inf_company_70
@@ -924,6 +960,12 @@ defined_text = {
 			check_variable = { v = 77 }
 		}
 		localization_key = tom_inf_company_77
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 78 }
+		}
+		localization_key = tom_inf_company_78
 	}
 	text = {
 		trigger = {
@@ -966,6 +1008,12 @@ defined_text = {
 			check_variable = { v = 87 }
 		}
 		localization_key = tom_inf_company_87
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 88 }
+		}
+		localization_key = tom_inf_company_88
 	}
 	text = {
 		trigger = {
@@ -1371,6 +1419,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 4800 }
+		}
+		localization_key = tom_inf_platoon_4800
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 5000 }
 		}
 		localization_key = tom_inf_platoon_5000
@@ -1473,6 +1527,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 6800 }
+		}
+		localization_key = tom_inf_platoon_6800
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 7000 }
 		}
 		localization_key = tom_inf_platoon_7000
@@ -1509,6 +1569,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 7800 }
+		}
+		localization_key = tom_inf_platoon_7800
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 8000 }
 		}
 		localization_key = tom_inf_platoon_8000
@@ -1542,6 +1608,12 @@ defined_text = {
 			check_variable = { v = 8700 }
 		}
 		localization_key = tom_inf_platoon_8700
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8800 }
+		}
+		localization_key = tom_inf_platoon_8800
 	}
 	text = {
 		trigger = {
@@ -1779,6 +1851,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 48 }
+		}
+		localization_key = tom_inf_company_48_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 50 }
 		}
 		localization_key = tom_inf_company_50_desc
@@ -1839,6 +1917,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 68 }
+		}
+		localization_key = tom_inf_company_68_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 70 }
 		}
 		localization_key = tom_inf_company_70_desc
@@ -1872,6 +1956,12 @@ defined_text = {
 			check_variable = { v = 77 }
 		}
 		localization_key = tom_inf_company_77_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 78 }
+		}
+		localization_key = tom_inf_company_78_desc
 	}
 	text = {
 		trigger = {
@@ -1914,6 +2004,12 @@ defined_text = {
 			check_variable = { v = 87 }
 		}
 		localization_key = tom_inf_company_87_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 88 }
+		}
+		localization_key = tom_inf_company_88_desc
 	}
 	text = {
 		trigger = {
@@ -2319,6 +2415,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 4800 }
+		}
+		localization_key = tom_inf_platoon_4800_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 5000 }
 		}
 		localization_key = tom_inf_platoon_5000_desc
@@ -2421,6 +2523,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 6800 }
+		}
+		localization_key = tom_inf_platoon_6800_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 7000 }
 		}
 		localization_key = tom_inf_platoon_7000_desc
@@ -2457,6 +2565,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 7800 }
+		}
+		localization_key = tom_inf_platoon_7800_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 8000 }
 		}
 		localization_key = tom_inf_platoon_8000_desc
@@ -2490,6 +2604,12 @@ defined_text = {
 			check_variable = { v = 8700 }
 		}
 		localization_key = tom_inf_platoon_8700_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8800 }
+		}
+		localization_key = tom_inf_platoon_8800_desc
 	}
 	text = {
 		trigger = {
@@ -2985,6 +3105,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 4800 }
+		}
+		localization_key = tom_inf_platoon_4800_stats
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 5000 }
 		}
 		localization_key = tom_inf_platoon_5000_stats
@@ -3087,6 +3213,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 6800 }
+		}
+		localization_key = tom_inf_platoon_6800_stats
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 7000 }
 		}
 		localization_key = tom_inf_platoon_7000_stats
@@ -3123,6 +3255,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { v = 7800 }
+		}
+		localization_key = tom_inf_platoon_7800_stats
+	}
+	text = {
+		trigger = {
 			check_variable = { v = 8000 }
 		}
 		localization_key = tom_inf_platoon_8000_stats
@@ -3156,6 +3294,12 @@ defined_text = {
 			check_variable = { v = 8700 }
 		}
 		localization_key = tom_inf_platoon_8700_stats
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 8800 }
+		}
+		localization_key = tom_inf_platoon_8800_stats
 	}
 	text = {
 		trigger = {
