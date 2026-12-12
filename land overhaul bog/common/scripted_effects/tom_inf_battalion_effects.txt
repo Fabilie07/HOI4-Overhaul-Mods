@@ -2397,13 +2397,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 8 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 8 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
 		}
 		
 		set_temp_variable = { temp_terrain_id = 1 }
@@ -2448,13 +2448,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 10 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 5 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 10 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 5 }
 		}
 		
 		set_temp_variable = { temp_terrain_id = 2 }
@@ -2751,13 +2751,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 8 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 8 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
 		}
 	}
 	else_if = {
@@ -2796,13 +2796,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 6 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 2 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 6 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 2 }
 		}
 	}
 	else_if = {
@@ -3574,13 +3574,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 8 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:motorized_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 8 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
 		}
 		
 		if = {
@@ -3593,13 +3593,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 8 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 8 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
 		}
 	}
 	else_if = {
@@ -3619,13 +3619,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 8 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 4 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:motorized_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 8 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 4 }
 		}
 		
 		if = {
@@ -3657,13 +3657,13 @@ tom_inf_battalion_platoon_add_effect = {
 				index = equipment_index
 				if = {
 					limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 6 }
+					add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = 2 }
 				}
 			}
 		}
 		else = {
 			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_type = token:support_equipment }
-			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 6 }
+			add_to_array = { tom_inf_bat_popup_equipment_stats_array_2_count = 2 }
 		}
 	}
 	else_if = {
@@ -5834,7 +5834,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -8 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
 			}
 		}
 		
@@ -5876,7 +5876,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -10 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -5 }
 			}
 		}
 		
@@ -6092,7 +6092,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -8 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
 			}
 		}
 	}
@@ -6118,7 +6118,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -6 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -2 }
 			}
 		}
 	}
@@ -6611,7 +6611,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -8 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
 			}
 		}
 		
@@ -6621,7 +6621,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -8 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
 			}
 		}
 	}
@@ -6638,7 +6638,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:motorized_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -8 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -4 }
 			}
 		}
 		
@@ -6658,7 +6658,7 @@ tom_inf_battalion_platoon_remove_effect = {
 			index = equipment_index
 			if = {
 				limit = { check_variable = { tom_inf_bat_popup_equipment_stats_array_2_type^equipment_index = token:support_equipment } }
-				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -6 }
+				add_to_variable = { tom_inf_bat_popup_equipment_stats_array_2_count^equipment_index = -2 }
 			}
 		}
 	}
