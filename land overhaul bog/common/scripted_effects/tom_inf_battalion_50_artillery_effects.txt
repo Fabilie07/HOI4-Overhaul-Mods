@@ -79,6 +79,46 @@ tom_inf_bat_startup_effect_artillery = {
 	set_variable = { tom_inf_bat_artillery_5000_min = 6 }
 	
 	set_variable = { tom_inf_bat_artillery_platoon_count_org = 12 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 1 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 2 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -5 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = 0 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 3 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = 0 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 6 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = -25 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 7 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -30 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 10 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = 0 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = 10 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 11 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = 0 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = -40 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
+	
+	add_to_array = { tom_inf_bat_artillery_terrain_bonus_array = 12 }
+	add_to_array = { tom_inf_bat_artillery_terrain_movement_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_attack_array = -20 }
+	add_to_array = { tom_inf_bat_artillery_terrain_defense_array = 0 }
 }
 
 
