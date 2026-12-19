@@ -215,8 +215,8 @@ nom_naval_exercise = {
 					}
 					has_war = no
 				}
-				country_event = NOM_exercise
-				activate_mission = international_navy_exercise_mission
+				country_event = NOM_exercise.1
+				activate_decision = international_navy_exercise_mission
 			}
 		}
 
@@ -233,17 +233,16 @@ nom_naval_exercise = {
 	}
 	
 	international_navy_exercise_mission = {
-		allowed = { always = no }
+		visible = { always = no }
 		
-		is_good = yes
-		days_mission_timeout = 60
+		days_remove = 60
 
 		modifier = {
 			naval_mastery_gain_factor = 1
 			experience_gain_navy_unit_factor = 0.25
 			navy_fuel_consumption_factor = -0.6
 		}
-		timeout_effect = {
+		remove_effect = {
 			navy_experience = 50
 			add_doctrine_cost_reduction = {
 				cost_reduction = 1
