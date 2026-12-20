@@ -3303,6 +3303,7 @@ technologies = {
 		
 		enable_equipment_modules = {
 			auxiliary_role_mine_ship
+			auxiliary_role_mine_sweeper
 			auxiliary_role_seaplane_tender
 			
 			light_ship_engine_0

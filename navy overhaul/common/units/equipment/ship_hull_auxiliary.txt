@@ -292,6 +292,8 @@ equipments = {
 		
 		max_strength = 20
 		
+		naval_light_gun_hit_chance_factor = -0.25
+		
 
 		fuel_consumption = 0
 		

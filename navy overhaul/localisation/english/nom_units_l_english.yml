@@ -2,4 +2,18 @@
 
  super_heavy_battleship:0 "Super-Heavy Battleship"
  mine_layer:0 "Mine Vessel"
+ mine_sweeper:0 "Mine Sweeper"
  seaplane_tender:0 "Seaplane Tender"
+ 
+ modifier_experience_gain_super_heavy_battleship_training_factor:0 "Super-Heavy Battleship Training Experience Gain"
+ modifier_experience_gain_super_heavy_battleship_mission_factor:0 "Super-Heavy Battleship mission Experience Gain"
+ modifier_experience_gain_super_heavy_battleship_combat_factor:0 "Super-Heavy Battleship Combat Experience Gain"
+ modifier_experience_gain_mine_layer_training_factor:0 "Mine Layer Training Experience Gain"
+ modifier_experience_gain_mine_layer_mission_factor:0 "Mine Layer mission Experience Gain"
+ modifier_experience_gain_mine_layer_combat_factor:0 "Mine Layer Combat Experience Gain"
+ modifier_experience_gain_mine_sweeper_training_factor:0 "Mine Sweeper Training Experience Gain"
+ modifier_experience_gain_mine_sweeper_mission_factor:0 "Mine Sweeper mission Experience Gain"
+ modifier_experience_gain_mine_sweeper_combat_factor:0 "Mine Sweeper Combat Experience Gain"
+ modifier_experience_gain_seaplane_tender_training_factor:0 "Seaplane Tender Training Experience Gain"
+ modifier_experience_gain_seaplane_tender_mission_factor:0 "Seaplane Tender mission Experience Gain"
+ modifier_experience_gain_seaplane_tender_combat_factor:0 "Seaplane Tender Combat Experience Gain"

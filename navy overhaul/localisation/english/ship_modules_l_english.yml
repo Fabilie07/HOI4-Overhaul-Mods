@@ -931,8 +931,10 @@
  
  ### Auxiliary
  EQ_MOD_CAT_ship_auxiliary_role_TITLE:0 "Auxiliary Role"
- auxiliary_role_mine_ship:0 "Mine Warfare Vessel"
- auxiliary_role_mine_ship_desc:0 "Auxiliary Mine Layers or Sweepers support fleets by ensuring selective passage of contested waters."
+ auxiliary_role_mine_ship:0 "Mine Layer"
+ auxiliary_role_mine_ship_desc:0 "Auxiliary Mine Layers lock down naval routes and limit the enemy's movements."
+ auxiliary_role_mine_sweeper:0 "Mine Sweeper"
+ auxiliary_role_mine_sweeper_desc:0 "Auxiliary Mine Sweepers support fleets by ensuring safe passage of dangerous waters."
  auxiliary_role_seaplane_tender:0 "Seaplane Tender"
  auxiliary_role_seaplane_tender_desc:0 "Seaplane Tenders can ensure Seaplanes operating far beyond the shore."
 

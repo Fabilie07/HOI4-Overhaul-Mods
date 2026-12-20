@@ -1645,6 +1645,10 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/auxiliary_role_mine.dds"
 	}
 	spriteType = {
+		name = "GFX_SMI_auxiliary_role_mine_sweeper"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/auxiliary_role_mine_sweeper.dds"
+	}
+	spriteType = {
 		name = "GFX_SMI_auxiliary_role_seaplane_tender"
 		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/auxiliary_role_seaplane.dds"
 	}

@@ -10,12 +10,27 @@ equipment_modules = {
 		category = ship_auxiliary_role
 		allowed_module_categories = {
 			rear_1_custom_slot = { ship_mine_layer ship_mine_warfare }
-			left_1_custom_slot = { ship_mine_layer ship_mine_warfare }
-			right_1_custom_slot = { ship_mine_layer ship_mine_warfare }
+			left_1_custom_slot = { ship_mine_layer }
+			right_1_custom_slot = { ship_mine_layer }
 		}
 		
 		add_stats = {
 			build_cost_ic = 100
+		}
+		xp_cost = 0
+	}
+	
+	auxiliary_role_mine_sweeper = {
+		abbreviation = "am1"
+		category = ship_auxiliary_role
+		allowed_module_categories = {
+			rear_1_custom_slot = { ship_mine_warfare }
+			left_1_custom_slot = { ship_mine_warfare }
+			right_1_custom_slot = { ship_mine_warfare }
+		}
+		
+		multiply_stats = {
+			build_cost_ic = -0.05
 		}
 		xp_cost = 0
 	}
