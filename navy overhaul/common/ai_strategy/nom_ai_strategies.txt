@@ -1,29 +1,3 @@
-nom_ai_reduced_desire_to_invade = {
-	allowed = {
-		always = yes
-	}
-
-	ai_strategy = {
-		type = naval_invasion_focus
-		value = -30
-	}
-}
-
-nom_allies_reduced_desire_to_invade = {
-	allowed = {
-		OR = {
-			original_tag = USA
-			original_tag = ENG
-		}
-		is_historical_focus_on = yes
-	}
-
-	ai_strategy = {
-		type = naval_invasion_focus
-		value = -20
-	}
-}
-
 nom_major_dockyard_construction = {
 	enable = {
 		is_major = yes
@@ -32,7 +6,7 @@ nom_major_dockyard_construction = {
 	ai_strategy = {
 		type = building_target
 		id = dockyard
-		value = 10
+		value = 5
 	}
 }
 
@@ -45,6 +19,6 @@ nom_major_dockyard_construction = {
 	ai_strategy = {
 		type = building_target
 		id = dockyard
-		value = 20
+		value = 10
 	}
 }
