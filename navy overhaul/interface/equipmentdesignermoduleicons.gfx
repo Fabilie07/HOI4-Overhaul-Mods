@@ -1652,6 +1652,19 @@ spriteTypes = {
 		name = "GFX_SMI_auxiliary_role_seaplane_tender"
 		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/auxiliary_role_seaplane.dds"
 	}
+	spriteType = {
+		name = "GFX_SMI_auxiliary_role_rocket_barge"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/auxiliary_role_rocket.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_SMI_ship_auxiliary_rocket_artillery"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_rocket_launcher.dds"
+	}
+	spriteType = {
+		name = "GFX_SMI_auxiliary_rocket_artillery"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_rocket_launcher.dds"
+	}
 }
 
 

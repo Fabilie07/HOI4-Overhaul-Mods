@@ -33,3 +33,5 @@ nom_naval_academy_decisions = {
 	scripted_gui = nom_academy_gui
 	priority = 897
 }
+
+# nom_naval_invasion_preparation = { }

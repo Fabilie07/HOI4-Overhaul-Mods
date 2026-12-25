@@ -1,0 +1,7 @@
+nom_is_planning_invasion = {
+	any_state = {
+		ROOT = {
+			has_naval_invasion_against_state = PREV
+		}
+	}
+}

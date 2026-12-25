@@ -1,0 +1,47 @@
+scripted_gui = {
+	nom_invasion_modes = {
+		context_type = player_context
+		parent_window_name = "battleplantools_window"
+		window_name = "nom_naval_invasion_mode_window"
+
+		effects = {
+			mode_button_1_click = {
+				set_variable = { nom_naval_invasion_mode_selected = 1 }
+				set_variable = { nom_naval_invasion_mode_outline_x = 4 }
+				nom_update_mode_ideas = yes
+			}
+			
+			mode_button_2_click = {
+				set_variable = { nom_naval_invasion_mode_selected = 2 }
+				set_variable = { nom_naval_invasion_mode_outline_x = 24 }
+				nom_update_mode_ideas = yes
+			}
+			
+			mode_button_3_click = {
+				set_variable = { nom_naval_invasion_mode_selected = 3 }
+				set_variable = { nom_naval_invasion_mode_outline_x = 44 }
+				nom_update_mode_ideas = yes
+			}
+		}
+		
+		triggers = {
+			mode_button_1_click_enabled = {
+				nom_is_planning_invasion = no
+			}
+			mode_button_2_click_enabled = {
+				nom_is_planning_invasion = no
+				has_tech = mtg_transport
+			}
+			mode_button_3_click_enabled = {
+				nom_is_planning_invasion = no
+				has_tech = mtg_transport
+			}
+		}
+		
+		properties = {
+			selected_mode_icon = {
+				x = nom_naval_invasion_mode_outline_x
+			}
+		}
+	}
+}

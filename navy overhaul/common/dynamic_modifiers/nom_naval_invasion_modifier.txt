@@ -1,0 +1,8 @@
+large_landing_ship_modifier = {
+	enable = { always = yes }
+
+	no_supply_grace = 36
+	amphibious_invasion = 0.5
+	amphibious_invasion_defence = 0.2
+	coastal_bunker_effectiveness_factor = -0.5
+}

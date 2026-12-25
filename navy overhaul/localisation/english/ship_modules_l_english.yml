@@ -931,12 +931,18 @@
  
  ### Auxiliary
  EQ_MOD_CAT_ship_auxiliary_role_TITLE:0 "Auxiliary Role"
+ EQ_MOD_CAT_ship_auxiliary_rocket_artillery_TITLE:0 "Rocket Artillery"
  auxiliary_role_mine_ship:0 "Mine Layer"
  auxiliary_role_mine_ship_desc:0 "Auxiliary Mine Layers lock down naval routes and limit the enemy's movements."
  auxiliary_role_mine_sweeper:0 "Mine Sweeper"
  auxiliary_role_mine_sweeper_desc:0 "Auxiliary Mine Sweepers support fleets by ensuring safe passage of dangerous waters."
  auxiliary_role_seaplane_tender:0 "Seaplane Tender"
  auxiliary_role_seaplane_tender_desc:0 "Seaplane Tenders can ensure Seaplanes operating far beyond the shore."
+ auxiliary_role_rocket_barge:0 "Rocket Barge"
+ auxiliary_role_rocket_barge_desc:0 "Armed with a large number of rocket-propelled projectiles, this ship provides Artillery Support for Naval Landings."
+ 
+ auxiliary_rocket_artillery:0 "Multi-Launch Rocket System"
+ auxiliary_rocket_artillery_desc:0 "An Array of unguided Rockets which can be fired off in barrages against shore targets."
 
 
  SHIP_DESIGNER_MODULE_SELECTION:1 "§HModule Slot:§! $NAME$\nSelect a Module:"

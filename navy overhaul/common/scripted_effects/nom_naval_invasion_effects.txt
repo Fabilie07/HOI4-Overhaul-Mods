@@ -1,0 +1,122 @@
+nom_update_mode_ideas = {
+	nom_remove_mode_ideas = yes
+	nom_add_mode_ideas = yes
+}
+
+nom_remove_mode_ideas = {
+	remove_ideas = {
+		nom_naval_invasion_mode_1_tier_0
+		nom_naval_invasion_mode_1_tier_1
+		nom_naval_invasion_mode_1_tier_2
+		nom_naval_invasion_mode_1_tier_3
+		nom_naval_invasion_mode_1_tier_4
+		
+		nom_naval_invasion_mode_2_tier_1
+		nom_naval_invasion_mode_2_tier_2
+		nom_naval_invasion_mode_2_tier_3
+		nom_naval_invasion_mode_2_tier_4
+		
+		nom_naval_invasion_mode_3_tier_1
+		nom_naval_invasion_mode_3_tier_2
+		nom_naval_invasion_mode_3_tier_3
+		nom_naval_invasion_mode_3_tier_4
+	}
+}
+
+nom_add_mode_ideas = {
+	if = {
+		limit = {
+			check_variable = { nom_naval_invasion_mode_selected = 1 }
+		}
+		
+		if = {
+			limit = {
+				has_tech = mtg_amphibious_assault_craft
+			}
+			add_ideas = nom_naval_invasion_mode_1_tier_4
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_tank_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_1_tier_3
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_1_tier_2
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_transport
+			}
+			add_ideas = nom_naval_invasion_mode_1_tier_1
+		}
+		else = {
+			add_ideas = nom_naval_invasion_mode_1_tier_0
+		}
+	}
+	
+	else_if = {
+		limit = {
+			check_variable = { nom_naval_invasion_mode_selected = 2 }
+		}
+		
+		if = {
+			limit = {
+				has_tech = mtg_amphibious_assault_craft
+			}
+			add_ideas = nom_naval_invasion_mode_2_tier_4
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_tank_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_2_tier_3
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_2_tier_2
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_transport
+			}
+			add_ideas = nom_naval_invasion_mode_2_tier_1
+		}
+	}
+	
+	else_if = {
+		limit = {
+			check_variable = { nom_naval_invasion_mode_selected = 3 }
+		}
+		
+		if = {
+			limit = {
+				has_tech = mtg_amphibious_assault_craft
+			}
+			add_ideas = nom_naval_invasion_mode_3_tier_4
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_tank_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_3_tier_3
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_landing_craft
+			}
+			add_ideas = nom_naval_invasion_mode_3_tier_2
+		}
+		else_if = {
+			limit = {
+				has_tech = mtg_transport
+			}
+			add_ideas = nom_naval_invasion_mode_3_tier_1
+		}
+	}
+}

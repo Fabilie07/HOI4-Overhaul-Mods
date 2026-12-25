@@ -1,0 +1,31 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_nom_invasion_plan_small"
+		texturefile = "gfx/texticons/nom_invasion_plan_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_nom_invasion_plan_medium"
+		texturefile = "gfx/texticons/nom_invasion_plan_medium.dds"
+	}
+	SpriteType = {
+		name = "GFX_nom_invasion_plan_large"
+		texturefile = "gfx/texticons/nom_invasion_plan_large.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_nom_invasion_plan_outline"
+		texturefile = "gfx/texticons/nom_invasion_plan_outline.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_raid_category_small_amphibious_assault_preparation_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_naval_commando_raids.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_raid_unit_icon_amphibious_assault_preparation_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_naval_commando_raids.dds"
+		noOfFrames = 1
+	}
+}

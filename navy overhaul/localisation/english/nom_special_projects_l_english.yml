@@ -1,5 +1,7 @@
 ﻿l_english:
 
+ sp_naval_rocket_artillery:0 "Rocket Artillery Ship"
+ sp_naval_rocket_artillery_desc:0 "An Auxiliary Ship that fires off unguided Rocket Barrages against targets on the Shore."
  sp_naval_nuclear_shell:0 "Nuclear Shells"
  sp_naval_nuclear_shell_desc:0 "Successfully shrinking atomic warheads to the point they can be fired from Battleship Cannons."
  

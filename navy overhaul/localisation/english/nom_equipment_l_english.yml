@@ -166,3 +166,7 @@
  
  repair_ship_3:0 "Advanced Repair Ship"
  support_ship_3:0 "Advanced Support Ship"
+ 
+ large_landing_ship:0 "Landing Ship"
+ large_landing_ship_desc:0 "A ship carrying multiple Tank Platoons that is beached on the shore."
+ large_landing_ship_1:0 "Landing Ship"

@@ -1,5 +1,16 @@
 on_actions = {
 	on_monthly = {
+		effect = {
+			every_country = {
+				limit = {
+					NOT = { has_variable = nom_naval_invasion_mode_selected }
+				}
+				set_variable = { nom_naval_invasion_mode_selected = 1 }
+				set_variable = { nom_naval_invasion_mode_outline_x = 4 }
+				nom_update_mode_ideas = yes
+			}
+		}
+	
 		# AI Boosts
 		effect = {
 			if = {

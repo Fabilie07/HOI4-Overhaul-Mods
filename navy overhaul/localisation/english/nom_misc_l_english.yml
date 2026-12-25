@@ -48,6 +48,47 @@
  NOM_event.2.t:0 "Joint Exercise Ends"
  NOM_event.2.d:0 "The naval exercise that has been held in the last few weeks has come to an end. Now we can utilize the knowledge earned during it to advance our navy to new standards."
  NOM_event.2.a:0 "This was a worthwhile effort."
+ 
+ tooltip_raid_category_amphibious_assault_preparation_raids:0 "§YNaval Invasion Preparation Raids§! \nOperations in preparation of Amphibious Operations, especially when enemy opposition is expected."
+ raid_category_amphibious_assault_preparation_raids:0 "Naval Invasion Preparation Raid"
+ raid_type_large_landing_barge_raid:0 "Prepare for Large Landing"
+ large_landing_ship_modifier:0 "Beached Landing Ships"
+ 
+ nom_fake_naval_invasion_tank_buff_1:0 "Immediate Armored Support"
+ nom_fake_naval_invasion_tank_buff_2:0 "Immediate Armored Support"
+ nom_fake_naval_invasion_tank_buff_3:0 "Immediate Armored Support"
+ 
+ nom_naval_invasion_tank_buff_small_effect:0 "[nom_tank_buff_small]"
+ nom_naval_invasion_tank_buff_medium_effect:0 "[nom_tank_buff_medium]"
+ nom_naval_invasion_tank_buff_large_effect:0 "[nom_tank_buff_large]"
+ 
+ nom_naval_invasion_mode_1_name:0 "Fast Planning"
+ nom_naval_invasion_mode_1_tier_0:0 "$nom_naval_invasion_mode_1_name$"
+ nom_naval_invasion_mode_1_tier_1:0 "$nom_naval_invasion_mode_1_name$"
+ nom_naval_invasion_mode_1_tier_2:0 "$nom_naval_invasion_mode_1_name$"
+ nom_naval_invasion_mode_1_tier_3:0 "$nom_naval_invasion_mode_1_name$"
+ nom_naval_invasion_mode_1_tier_4:0 "$nom_naval_invasion_mode_1_name$"
+ 
+ nom_naval_invasion_mode_2_name:0 "Balanced Planning"
+ nom_naval_invasion_mode_2_tier_1:0 "$nom_naval_invasion_mode_2_name$"
+ nom_naval_invasion_mode_2_tier_2:0 "$nom_naval_invasion_mode_2_name$"
+ nom_naval_invasion_mode_2_tier_3:0 "$nom_naval_invasion_mode_2_name$"
+ nom_naval_invasion_mode_2_tier_4:0 "$nom_naval_invasion_mode_2_name$"
+ 
+ nom_naval_invasion_mode_3_name:0 "Long Planning"
+ nom_naval_invasion_mode_3_tier_1:0 "$nom_naval_invasion_mode_3_name$"
+ nom_naval_invasion_mode_3_tier_2:0 "$nom_naval_invasion_mode_3_name$"
+ nom_naval_invasion_mode_3_tier_3:0 "$nom_naval_invasion_mode_3_name$"
+ nom_naval_invasion_mode_3_tier_4:0 "$nom_naval_invasion_mode_3_name$"
+ 
+ nom_naval_invasion_mode_1:0 "§YIsland Hopping§! \nInvasions of a smaller scale, executed in rapid succession. \n\n[nom_mode_1_desc][nom_change_mode_unavailable_tt]"
+ nom_naval_invasion_mode_2:0 "§YAmphibious Operation§! \nA balanced approach to planning invasions. \n\n[nom_mode_2_desc][nom_change_mode_unavailable_tt]"
+ nom_naval_invasion_mode_3:0 "§YLarge-Scale Landing§! \nMassive Amphibious Operations where fierce enemy resistance is expected. \n\n[nom_mode_3_desc][nom_change_mode_unavailable_tt]"
+ 
+ nom_upgrade_mode_tt:0 "Upgrade $MODE|Y$ Plan to:"
+ nom_unlock_mode_tt:0 "Unlock Naval Invasion Plan:"
+ nom_unlocked_by_transport:0 "§RUnlocked by researching $mtg_transport$§!"
+ nom_change_mode_unavailable:0 "\n\n§RNaval Invasion Mode cannot be changed while planning an Invasion§!" 
 
 
  talented_joungster:0 "Talented Youngster"

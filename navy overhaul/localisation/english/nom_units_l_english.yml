@@ -4,6 +4,8 @@
  mine_layer:0 "Mine Vessel"
  mine_sweeper:0 "Mine Sweeper"
  seaplane_tender:0 "Seaplane Tender"
+ rocket_barge:0 "Rocket Barge"
+ large_landing_ship:0 "Large Landing Ship"
  
  modifier_experience_gain_super_heavy_battleship_training_factor:0 "Super-Heavy Battleship Training Experience Gain"
  modifier_experience_gain_super_heavy_battleship_mission_factor:0 "Super-Heavy Battleship mission Experience Gain"
@@ -17,3 +19,9 @@
  modifier_experience_gain_seaplane_tender_training_factor:0 "Seaplane Tender Training Experience Gain"
  modifier_experience_gain_seaplane_tender_mission_factor:0 "Seaplane Tender mission Experience Gain"
  modifier_experience_gain_seaplane_tender_combat_factor:0 "Seaplane Tender Combat Experience Gain"
+ modifier_experience_gain_rocket_barge_training_factor:0 "Rocket Barge Training Experience Gain"
+ modifier_experience_gain_rocket_barge_mission_factor:0 "Rocket Barge mission Experience Gain"
+ modifier_experience_gain_rocket_barge_combat_factor:0 "Rocket Barge Combat Experience Gain"
+ modifier_experience_gain_large_landing_ship_training_factor:0 "Large Landing Ship Training Experience Gain"
+ modifier_experience_gain_large_landing_ship_mission_factor:0 "Large Landing Ship mission Experience Gain"
+ modifier_experience_gain_large_landing_ship_combat_factor:0 "Large Landing Ship Combat Experience Gain"

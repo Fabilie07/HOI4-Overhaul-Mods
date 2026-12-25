@@ -1,0 +1,28 @@
+ideas = {
+	country = {
+		# Not real Ideas, just here for Tooltips
+		nom_fake_naval_invasion_tank_buff_1 = {
+			picture = generic_navy_bonus
+			allowed_civil_war = { always = yes }
+			modifier = {
+				custom_modifier_tooltip = nom_naval_invasion_tank_buff_small_effect
+			}
+		}
+		
+		nom_fake_naval_invasion_tank_buff_2 = {
+			picture = generic_navy_bonus
+			allowed_civil_war = { always = yes }
+			modifier = {
+				custom_modifier_tooltip = nom_naval_invasion_tank_buff_medium_effect
+			}
+		}
+		
+		nom_fake_naval_invasion_tank_buff_3 = {
+			picture = generic_navy_bonus
+			allowed_civil_war = { always = yes }
+			modifier = {
+				custom_modifier_tooltip = nom_naval_invasion_tank_buff_large_effect
+			}
+		}
+	}
+}

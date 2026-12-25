@@ -71,6 +71,19 @@ default = {
 			}
 		}
 	}
+	
+	large_landing_ship = {
+		pool = {
+		icons_weight = 5001.1
+		models_weight = 0.1
+
+			icons = {
+			}
+			models = {
+				support_ship_entity #Generic
+			}
+		}
+	}
 
 #   ###  ##  #  # ###      ## #  # ### ###  
 #    #  #    #  #  #      #   #  #  #  #  # 

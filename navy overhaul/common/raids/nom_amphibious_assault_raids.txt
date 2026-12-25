@@ -1,0 +1,308 @@
+types = {
+	large_landing_barge_raid = {
+		days_to_prepare = 5
+		speed_multiplier = 10
+
+		category = amphibious_assault_preparation_raids
+
+		ai_will_do = {
+			base = 4 # There won't be so many of these, so better bump them a bit
+			modifier = {
+				factor = 2 # Probably more needed if invading a major
+				FROM = {
+					is_major = yes
+				}
+			}
+			modifier = {
+				factor = 2 # More likely to have paras to spare if major
+				is_major = yes
+			}
+		}
+
+		command_power = 10 # command power allocation cost
+		
+		visible = {
+			has_tech = mtg_tank_landing_craft
+		}
+
+		# Specific Target is visible
+		show_target = {
+			has_naval_invasion_against_state = var:target_state
+		}
+
+		# Can prepare
+		available = {
+
+			has_naval_invasion_against_state = {
+				state = var:target_state
+				preparation > 0.1
+			}
+		}
+		launchable = {
+			has_war_with = FROM
+			has_naval_invasion_against_state = {
+				state = var:target_state
+				preparation > 0.95
+			}
+		}
+		unit_requirements = {
+			
+		}
+
+		additional_equipment = {
+			# list of equipment archetypes and numbers
+			large_landing_ship = 24
+		}
+
+		target_type = {
+			state = {
+				is_coastal = yes
+			}
+		}
+		custom_map_icon = GFX_raid_unit_icon_naval_commando_raids
+		target_icon = GFX_other_target_icon
+		target_loc_key = raid_target_name_pathfinder_raid
+
+		launch_sound = raid_launch_marine
+		arrow = {
+		    type = naval
+		}
+        unit_model = {
+            entity = "westerngfx_traderoute_convoy"
+			start_offset = 15
+        }
+
+		starting_point = {
+			types = { naval_base }
+		}
+
+		success_factors = {
+			success = {
+				base = 0.7
+
+				# Raiding unit modifiers
+				experience = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 0.5
+				}
+
+				organisation = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 100
+				}
+				strength = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 1
+				}
+				recon = {
+					weight = 0.05
+					reference = 10
+				}
+
+				### Target Modifiers
+				intel = {
+					weight = 0.2
+					#start_reference = 50
+					reference = 100
+				}
+			}
+
+			critical = {
+				base = 0.25
+				
+				air_superiority = {
+					reference = 1
+					weight = 0.25
+				}
+			}
+		}
+
+		success_levels = {
+			failure = {
+				actor_effects = {
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 100
+						str_damage = 50
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.05
+                    add_raid_history_entry = yes
+
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 50
+				}
+				visual_effect = {
+					entity = "raid_failed_entity"
+					animation = "attack"
+				}
+			}
+			limited_success = {
+			    victim_effects = {
+					var:target_state = {
+						add_dynamic_modifier = {
+							modifier = large_landing_ship_modifier
+							days = 20
+						}
+					}
+			    }
+				actor_effects = {
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 80
+						str_damage = 30
+					}
+					
+					var:actor_country = {
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = nom_naval_invasion_tank_buff_active
+								}
+							}
+							
+							add_timed_idea = {
+								idea = nom_fake_naval_invasion_tank_buff_1
+								days = 20
+							}
+							
+							hidden_effect = {
+								set_country_flag = {
+									flag = nom_naval_invasion_tank_buff_active
+									days = 20
+									value = 1
+								}
+								country_event = NOM_naval_invasion.1
+							}
+						}
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.1
+                    add_raid_history_entry = yes
+				}
+				division_effects = {
+					add_divisional_commander_xp = 100
+				}
+				visual_effect = {
+					entity = "land_raids_limited_success_entity"
+					animation = "attack"
+				}
+			}
+			success = {
+			    victim_effects = {
+					var:target_state = {
+						add_dynamic_modifier = {
+							modifier = large_landing_ship_modifier
+							days = 40
+						}
+					}
+			    }
+				actor_effects = {
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 60
+						str_damage = 20
+					}
+					
+					var:actor_country = {
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = nom_naval_invasion_tank_buff_active
+								}
+							}
+							
+							add_timed_idea = {
+								idea = nom_fake_naval_invasion_tank_buff_2
+								days = 40
+							}
+							
+							hidden_effect = {
+								set_country_flag = {
+									flag = nom_naval_invasion_tank_buff_active
+									days = 40
+									value = 1
+								}
+								country_event = NOM_naval_invasion.2
+							}
+						}
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.2
+                    add_raid_history_entry = yes
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 250
+				}
+				visual_effect = {
+					entity = "land_raids_success_entity"
+					animation = "attack"
+				}
+			}
+			critical_success = {
+			    victim_effects = {
+					var:target_state = {
+						add_dynamic_modifier = {
+							modifier = large_landing_ship_modifier
+							days = 60
+						}
+					}
+			    }
+				actor_effects = {
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 40
+						str_damage = 10
+					}
+					
+					var:actor_country = {
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = nom_naval_invasion_tank_buff_active
+								}
+							}
+							
+							add_timed_idea = {
+								idea = nom_fake_naval_invasion_tank_buff_3
+								days = 20
+							}
+							
+							hidden_effect = {
+								set_country_flag = {
+									flag = nom_naval_invasion_tank_buff_active
+									days = 60
+									value = 1
+								}
+								country_event = NOM_naval_invasion.3
+							}
+						}
+					}
+
+
+					# Unit Experience
+					raid_add_unit_experience = 0.35
+                    add_raid_history_entry = yes
+
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 500
+				}
+				visual_effect = {
+					entity = "land_raids_critical_success_entity"
+					animation = "attack"
+				}
+			}
+		}
+	}
+}

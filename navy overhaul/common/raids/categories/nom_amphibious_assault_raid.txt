@@ -1,0 +1,8 @@
+categories = {
+	amphibious_assault_preparation_raids = {
+		visible = {
+			# always = no
+		}
+		intel_source = naval
+	}
+}

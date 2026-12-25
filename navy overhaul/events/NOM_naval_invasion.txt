@@ -1,0 +1,256 @@
+add_namespace = NOM_naval_invasion
+add_namespace = NOM_naval_invasion_revert
+
+country_event = {
+	id = NOM_naval_invasion.1
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+		}
+		
+		country_event = {
+			id = NOM_naval_invasion_revert.1
+			days = 20
+		}
+	}
+}
+
+country_event = {
+	id = NOM_naval_invasion.2
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = 0.1
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = 0.1
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = 0.1
+				}
+			}
+			heavy_armor = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = 0.1
+				}
+			}
+			mechanized = {
+				amphibious = {
+					attack = 0.05
+				}
+			}
+		}
+		
+		country_event = {
+			id = NOM_naval_invasion_revert.2
+			days = 40
+		}
+	}
+}
+
+country_event = {
+	id = NOM_naval_invasion.3
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+			heavy_armor = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+			mechanized = {
+				amphibious = {
+					attack = 0.15
+				}
+			}
+		}
+		
+		country_event = {
+			id = NOM_naval_invasion_revert.3
+			days = 60
+		}
+	}
+}
+
+
+
+
+
+country_event = {
+	id = NOM_naval_invasion_revert.1
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = NOM_naval_invasion_revert.2
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = -0.1
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = -0.1
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = -0.1
+				}
+			}
+			heavy_armor = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = -0.1
+				}
+			}
+			mechanized = {
+				amphibious = {
+					attack = -0.05
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = NOM_naval_invasion_revert.3
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		add_unit_bonus = {
+			light_armor = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+			medium_armor = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+			modern_armor = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+			heavy_armor = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+			motorized = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+			mechanized = {
+				amphibious = {
+					attack = -0.15
+				}
+			}
+		}
+	}
+}
+
+
+

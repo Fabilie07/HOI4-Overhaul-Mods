@@ -47,4 +47,39 @@ equipment_modules = {
 		}
 		xp_cost = 0
 	}
+	
+	auxiliary_role_rocket_barge = {
+		abbreviation = "am1"
+		category = ship_auxiliary_role
+		allowed_module_categories = {
+			mid_1_custom_slot = { ship_auxiliary_rocket_artillery }
+			mid_2_custom_slot = { ship_auxiliary_rocket_artillery }
+			mid_3_custom_slot = { ship_auxiliary_rocket_artillery }
+			mid_4_custom_slot = { ship_auxiliary_rocket_artillery }
+			front_1_custom_slot = { ship_auxiliary_rocket_artillery }
+			left_2_custom_slot = { ship_auxiliary_rocket_artillery }
+			left_3_custom_slot = { ship_auxiliary_rocket_artillery }
+			left_4_custom_slot = { ship_auxiliary_rocket_artillery }
+			right_2_custom_slot = { ship_auxiliary_rocket_artillery }
+			right_3_custom_slot = { ship_auxiliary_rocket_artillery }
+			right_4_custom_slot = { ship_auxiliary_rocket_artillery }
+		}
+		
+		add_stats = {
+			naval_heavy_gun_hit_chance_factor = -0.9
+		}
+		xp_cost = 0
+	}
+	
+	### Weapons
+	auxiliary_rocket_artillery = {
+		abbreviation = "aro"
+		category = ship_auxiliary_rocket_artillery
+		
+		add_stats = {
+			hg_attack = 5
+			build_cost_ic = 25
+		}
+		xp_cost = 1
+	}
 }

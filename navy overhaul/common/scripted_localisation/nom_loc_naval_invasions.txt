@@ -1,0 +1,125 @@
+defined_text = {
+	name = nom_mode_1_desc
+	text = {
+		trigger = {
+			has_tech = mtg_amphibious_assault_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_1_tier_4
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_tank_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_1_tier_3
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_1_tier_2
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_transport
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_1_tier_1
+	}
+	text = {
+		localization_key = idea_desc|nom_naval_invasion_mode_1_tier_0
+	}
+}
+
+defined_text = {
+	name = nom_mode_2_desc
+	text = {
+		trigger = {
+			has_tech = mtg_amphibious_assault_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_2_tier_4
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_tank_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_2_tier_3
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_2_tier_2
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_transport
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_2_tier_1
+	}
+	text = {
+		localization_key = nom_unlocked_by_transport
+	}
+}
+
+defined_text = {
+	name = nom_mode_3_desc
+	text = {
+		trigger = {
+			has_tech = mtg_amphibious_assault_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_3_tier_4
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_tank_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_3_tier_3
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_landing_craft
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_3_tier_2
+	}
+	text = {
+		trigger = {
+			has_tech = mtg_transport
+		}
+		localization_key = idea_desc|nom_naval_invasion_mode_3_tier_1
+	}
+	text = {
+		localization_key = nom_unlocked_by_transport
+	}
+}
+
+defined_text = {
+	name = nom_change_mode_unavailable_tt
+	text = {
+		trigger = {
+			nom_is_planning_invasion = yes
+		}
+		localization_key = nom_change_mode_unavailable
+	}
+}
+
+
+
+defined_text = {
+	name = nom_tank_buff_small
+	text = {
+		localization_key = tech_effect|nom_naval_invasion_tank_buff_small
+	}
+}
+
+defined_text = {
+	name = nom_tank_buff_medium
+	text = {
+		localization_key = tech_effect|nom_naval_invasion_tank_buff_medium
+	}
+}
+
+defined_text = {
+	name = nom_tank_buff_large
+	text = {
+		localization_key = tech_effect|nom_naval_invasion_tank_buff_large
+	}
+}

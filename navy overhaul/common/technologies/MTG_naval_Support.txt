@@ -26,6 +26,9 @@ technologies = {
 			
 			ship_citadel_1
 			ship_citadel_2
+			
+			auxiliary_role_rocket_barge
+			auxiliary_rocket_artillery
 		}
 
 		path = {
@@ -2841,14 +2844,27 @@ technologies = {
 	mtg_transport = { 
 
 		transport_capacity = -0.33
-		naval_invasion_prep_days = -10
-		naval_invasion_division_cap = 2 
-		naval_invasion_plan_cap = 3
+		show_effect_as_desc = yes
 
 		on_research_complete = {
 			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_naval_support_ships	
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Island Hopping"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_1_tier_1
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = nom_unlock_mode_tt
+			show_ideas_tooltip = nom_naval_invasion_mode_2_tier_1
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = nom_unlock_mode_tt
+			show_ideas_tooltip = nom_naval_invasion_mode_3_tier_1
+			
+			hidden_effect = {
+				nom_update_mode_ideas = yes
 			}
 		}
 
@@ -2909,10 +2925,37 @@ technologies = {
 
 		#invasion_preparation = -0.25
 		amphibious_invasion_defence = 0.15
-		naval_invasion_prep_days = -15
-		naval_invasion_division_cap = 4 
-		naval_invasion_plan_cap = 2
 		#naval_invasion_capacity = 20
+		
+		show_effect_as_desc = yes
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Island Hopping"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_1_tier_2
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Amphibious Operation"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_2_tier_2
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Large-Scale Landing"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_3_tier_2
+			
+			hidden_effect = {
+				nom_update_mode_ideas = yes
+			}
+		}
 
 		path = {
 			leads_to_tech = mtg_tank_landing_craft
@@ -2990,16 +3033,44 @@ technologies = {
 
 		amphibious_invasion = 0.25
 		amphibious_invasion_defence = 0.5
-		naval_invasion_prep_days = -15
-		naval_invasion_division_cap = 4
-		naval_invasion_plan_cap = 4			
 		#naval_invasion_capacity = 100
 		
 		enable_equipments = {
 			floating_harbor_equipment_1
+			large_landing_ship_1
 		}
 		force_use_small_tech_layout = yes
 		show_equipment_icon = yes
+		
+		show_effect_as_desc = yes
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Island Hopping"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_1_tier_3
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Amphibious Operation"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_2_tier_3
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Large-Scale Landing"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_3_tier_3
+			
+			hidden_effect = {
+				nom_update_mode_ideas = yes
+			}
+		}
 		
 		path = {
 			leads_to_tech = mtg_amphibious_assault_craft
@@ -3050,9 +3121,36 @@ technologies = {
 	mtg_amphibious_assault_craft = {
 
 		amphibious_invasion = 0.25
-		naval_invasion_prep_days = -10
-		naval_invasion_division_cap = 10
-		naval_invasion_plan_cap = 2
+		
+		show_effect_as_desc = yes
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Island Hopping"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_1_tier_4
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Amphibious Operation"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_2_tier_4
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = {
+				localization_key = nom_upgrade_mode_tt
+				MODE = "Large-Scale Landing"
+			}
+			show_ideas_tooltip = nom_naval_invasion_mode_3_tier_4
+			
+			hidden_effect = {
+				nom_update_mode_ideas = yes
+			}
+		}
 
 		research_cost = 2
 		start_year = 1950
