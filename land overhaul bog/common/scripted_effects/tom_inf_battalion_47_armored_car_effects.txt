@@ -57,7 +57,7 @@ tom_inf_bat_startup_effect_armored_car = {
 	set_variable = { tom_inf_bat_armored_car_47_count = 3 }
 	set_variable = { tom_inf_bat_armored_car_38_count = 0 }
 	
-	set_variable = { tom_inf_bat_armored_car_4600_count = 9 }
+	set_variable = { tom_inf_bat_armored_car_4700_count = 9 }
 	set_variable = { tom_inf_bat_armored_car_4010_count = 0 }
 	
 	set_variable = { tom_inf_bat_armored_car_3810_count = 0 }
