@@ -10945,9 +10945,9 @@ tom_inf_bat_add_subunit_effect = {
 	if = {
 		limit = {
 			has_tech = bicycle_infantry
-			NOT = { is_in_array = { tom_inf_bat_mobile_array = 25 } }
+			NOT = { is_in_array = { tom_inf_bat_array = 25 } }
 		}
-		add_to_array = { tom_inf_bat_mobile_array = 25 }
+		add_to_array = { tom_inf_bat_array = 25 }
 	}
 	if = {
 		limit = {
