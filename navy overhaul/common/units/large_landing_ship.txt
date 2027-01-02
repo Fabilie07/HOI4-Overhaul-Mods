@@ -1,6 +1,6 @@
 sub_units = {
 	large_landing_ship = {
-		sprite = convoy
+		sprite = large_landing_ship
 		map_icon_category = ship
 		priority = 3
 		active = yes
