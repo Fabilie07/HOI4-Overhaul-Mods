@@ -1,0 +1,144 @@
+overseas_bases = {
+    track = power_projection
+    name = SUBDOCTRINE_POWER_PROJECTION_OVERSEAS_BASES
+    description = SUBDOCTRINE_POWER_PROJECTION_OVERSEAS_BASES_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	production_speed_naval_base_factor = -0.1
+
+    rewards = {
+		milestone_1 = {
+			light_cruiser = {
+				max_organisation = 10
+			}
+			heavy_cruiser = {
+				max_organisation = 20
+			}
+		}
+		milestone_2 = {
+			production_speed_naval_base_factor = -0.1
+			production_speed_naval_supply_hub_factor = -0.2
+		}
+		milestone_3 = {
+			annex_cost_factor = -0.05
+			generate_wargoal_tension = -0.1
+		}
+		milestone_4 = {
+			convoy_escort_efficiency = 0.1
+		}
+		milestone_5 = {
+			production_speed_naval_base_factor = -0.15
+		}
+	}
+}
+
+establish_control = {
+    track = power_projection
+    name = SUBDOCTRINE_POWER_PROJECTION_ESTABLISH_CONTROL
+    description = SUBDOCTRINE_POWER_PROJECTION_ESTABLISH_CONTROL_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	naval_coordination = 0.05
+	battleship = {
+		max_organisation = 30
+	}
+
+    rewards = {
+		milestone_1 = {
+			naval_enemy_retreat_chance = -0.2
+			naval_has_potf_in_combat_defense = 0.08
+		}
+		milestone_2 = {
+			mines_planting_by_fleets_factor = 0.2
+		}
+		milestone_3 = {
+			naval_critical_score_chance_factor = 0.1
+		}
+		milestone_4 = {
+			battleship = {
+				hg_attack = 0.05
+				max_organisation = 10
+			}
+			carrier = {
+				air_attack = 0.1
+				max_organisation = 30
+			}
+		}
+		milestone_5 = {
+			critical_receive_chance = -0.05
+			naval_retreat_chance = -0.1
+		}
+	}
+}
+
+power_from_home = {
+    track = power_projection
+    name = SUBDOCTRINE_POWER_PROJECTION_POWER_FROM_HOME
+    description = SUBDOCTRINE_POWER_PROJECTION_POWER_FROM_HOME_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	navy_max_range_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			naval_enemy_retreat_chance = -0.2
+			naval_has_potf_in_combat_defense = 0.08
+		}
+		milestone_2 = {
+			mines_planting_by_fleets_factor = 0.2
+		}
+		milestone_3 = {
+			naval_critical_score_chance_factor = 0.1
+		}
+		milestone_4 = {
+			battleship = {
+				hg_attack = 0.05
+				max_organisation = 10
+			}
+			carrier = {
+				air_attack = 0.1
+				max_organisation = 30
+			}
+		}
+		milestone_5 = {
+			critical_receive_chance = -0.05
+			naval_retreat_chance = -0.1
+		}
+	}
+}

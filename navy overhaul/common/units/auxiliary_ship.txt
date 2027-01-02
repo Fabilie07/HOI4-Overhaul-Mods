@@ -23,7 +23,7 @@ sub_units = {
 	}
 	
 	mine_sweeper = {
-		sprite = mine_layer
+		sprite = mine_sweeper
 		map_icon_category = ship
 		priority = 0
 		active = yes
@@ -69,7 +69,7 @@ sub_units = {
 	}
 	
 	rocket_barge = {
-		sprite = convoy
+		sprite = rocket_barge
 		map_icon_category = ship
 		priority = 0
 		active = yes

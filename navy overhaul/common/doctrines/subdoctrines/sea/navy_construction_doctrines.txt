@@ -1,0 +1,434 @@
+armored_docks = {
+    track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_ARMORED_DOCKS
+    description = SUBDOCTRINE_CONSTRUCTION_ARMORED_DOCKS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+		modifier = {
+			factor = 10
+			tag = GER
+		}
+    }
+
+    # EFFECTS
+	repair_speed_dockyard_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			submarine = {
+				anti_air_attack = 0.1
+				max_strength_factor = 0.2
+			}
+		}
+		milestone_2 = {
+			repair_speed_dockyard_factor = 0.15
+		}
+		milestone_3 = {
+			submarine = {
+				anti_air_attack = 0.15
+			}
+		}
+		milestone_4 = {
+			repair_speed_dockyard_factor = 0.15
+		}
+		milestone_5 = {
+			submarine = {
+				anti_air_attack = 0.15
+			}
+		}
+	}
+}
+
+
+watertight_quality_control = {
+    track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_WATERTIGHT_QUALITY_CONTROL
+    description = SUBDOCTRINE_CONSTRUCTION_WATERTIGHT_QUALITY_CONTROL_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	naval_critical_effect_factor = -0.2
+	equipment_bonus = {
+		convoy = {
+			reliability = 0.1
+			instant = yes
+		}
+		ship_hull_light = {
+			reliability = 0.15
+			instant = yes
+		}
+		ship_hull_submarine = {
+			reliability = 0.1
+			instant = yes
+		}
+	}
+
+    rewards = {
+		milestone_1 = {
+			equipment_bonus = {
+				ship_hull_auxiliary = {
+					reliability = 0.1
+					instant = yes
+				}
+				ship_hull_cruiser = {
+					reliability = 0.15
+					instant = yes
+				}
+			}
+		}
+		milestone_2 = {
+			critical_receive_chance = -0.1
+		}
+		milestone_3 = {
+			equipment_bonus = {
+				ship_hull_heavy_cruiser = {
+					reliability = 0.1
+					instant = yes
+				}
+				ship_hull_battlecruiser = {
+					reliability = 0.1
+					instant = yes
+				}
+			}
+		}
+		milestone_4 = {
+			critical_receive_chance = -0.1
+		}
+		milestone_5 = {
+			equipment_bonus = {
+				ship_hull_heavy = {
+					reliability = 0.1
+					instant = yes
+				}
+				ship_hull_super_heavy = {
+					reliability = 0.1
+					instant = yes
+				}
+				ship_hull_carrier = {
+					reliability = 0.05
+					instant = yes
+				}
+			}
+		}
+	}
+}
+
+homogenous_armor_usage = {
+    track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_HOMOGENOUS_ARMOR_USAGE
+    description = SUBDOCTRINE_CONSTRUCTION_HOMOGENOUS_ARMOR_USAGE_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	navy_capital_ship_defence_factor = 0.2
+	navy_screen_defence_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			super_heavy_battleship = {
+				armor_value = 0.12
+				max_strength_factor = 0.05
+			}
+			battleship = {
+				armor_value = 0.12
+				max_strength_factor = 0.05
+			}
+			battle_cruiser = {
+				armor_value = 0.1
+				max_strength_factor = 0.05
+			}
+		}
+		milestone_2 = {
+			navy_capital_ship_defence_factor = 0.05
+			naval_torpedo_damage_reduction_factor = 0.05
+		}
+		milestone_3 = {
+			light_cruiser = {
+				armor_value = 0.1
+				max_strength_factor = 0.05
+			}
+			heavy_cruiser = {
+				armor_value = 0.1
+				max_strength_factor = 0.05
+			}
+			carrier = {
+				armor_value = 0.05
+				max_strength_factor = 0.1
+			}
+		}
+		milestone_4 = {
+			light_cruiser = {
+				anti_air_attack = 0.15
+			}
+			heavy_cruiser = {
+				armor_value = 0.05
+				anti_air_attack = 0.12
+			}
+			super_heavy_battleship = {
+				armor_value = 0.08
+				anti_air_attack = 0.1
+			}
+			battleship = {
+				armor_value = 0.08
+				anti_air_attack = 0.1
+			}
+			battle_cruiser = {
+				armor_value = 0.05
+				anti_air_attack = 0.1
+			}
+			carrier = {
+				armor_value = 0.05
+				anti_air_attack = 0.1
+			}
+		}
+		milestone_5 = {
+			navy_capital_ship_defence_factor = 0.05
+			navy_screen_defence_factor = 0.05
+		}
+	}
+}
+
+super_heavy_cranes = {
+    track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_SUPER_HEAVY_CRANES
+    description = SUBDOCTRINE_CONSTRUCTION_SUPER_HEAVY_CRANES_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	production_cost_dockyard_factor = 0.15
+	industrial_capacity_dockyard = 0.2
+
+    rewards = {
+		milestone_1 = {
+			equipment_bonus = {
+				ship_hull_battlecruiser = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_super_heavy = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		milestone_2 = {
+			heavy_cruiser = {
+				armor_value = 0.1
+			}
+			super_heavy_battleship = {
+				armor_value = 0.1
+			}
+			battleship = {
+				armor_value = 0.1
+			}
+			battle_cruiser = {
+				armor_value = 0.1
+			}
+		}
+		milestone_3 = {
+			production_cost_dockyard_factor = -0.1
+			refit_speed = 0.15
+		}
+		milestone_4 = {
+			equipment_bonus = {
+				ship_hull_battlecruiser = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				ship_hull_super_heavy = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				ship_hull_carrier = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+			}
+		}
+		milestone_5 = {
+			production_cost_dockyard_factor = -0.1
+			repair_speed_factor = 0.1
+		}
+	}
+}
+
+prebuilt_parts = {
+    track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_PREBUILT_PARTS
+    description = SUBDOCTRINE_CONSTRUCTION_PREBUILT_PARTS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	refit_speed = 0.15
+	repair_speed_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			equipment_bonus = {
+				ship_hull_light = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_submarine = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				convoy = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		milestone_2 = {
+			refit_speed = 0.20
+		}
+		milestone_3 = {
+			equipment_bonus = {
+				ship_hull_light = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_submarine = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				convoy = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		milestone_4 = {
+			equipment_bonus = {
+				ship_hull_cruiser = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				ship_hull_auxiliary = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_heavy_cruiser = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				ship_hull_escort_carrier = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		milestone_5 = {
+			refit_speed = 0.15
+			repair_speed_factor = 0.15
+		}
+	}
+}
+
+civilian_contractors = {
+	track = naval_construction
+    name = SUBDOCTRINE_CONSTRUCTION_CIVILIAN_CONTRACTORS
+    description = SUBDOCTRINE_CONSTRUCTION_CIVILIAN_CONTRACTORS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	production_cost_dockyard_factor = -0.1
+	repair_speed_factor = 0.05
+
+    rewards = {
+		milestone_1 = {
+			consumer_goods_factor = -0.05
+			industrial_capacity_dockyard = 0.05
+		}
+		milestone_2 = {
+			production_cost_dockyard_factor = -0.1
+		}
+		milestone_3 = {
+			equipment_bonus = {
+				convoy = {
+					build_cost_ic = -0.25
+					instant = yes
+				}
+			}
+		}
+		milestone_4 = {
+			production_cost_dockyard_factor = -0.1
+		}
+		milestone_5 = {
+			refit_speed = 0.15
+			repair_speed_factor = 0.05
+		}
+	}
+}

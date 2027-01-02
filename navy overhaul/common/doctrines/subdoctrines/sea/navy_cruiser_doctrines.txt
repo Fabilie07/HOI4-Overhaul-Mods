@@ -1,0 +1,343 @@
+scouting_cruisers = {
+    track = cruisers
+    name = SUBDOCTRINE_CRUISER_SCOUTING_CRUISERS
+    description = SUBDOCTRINE_CRUISER_SCOUTING_CRUISERS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 95
+            original_tag = ENG
+        }
+    }
+
+    # EFFECTS
+	light_cruiser = {
+		surface_detection = 0.1
+		patrol_coordination = 0.2
+	}
+	heavy_cruiser = {
+		surface_detection = 0.1
+		patrol_coordination = 0.2
+	}
+
+    rewards = {
+		milestone_1 = {
+			light_cruiser = {
+				max_organisation = 10
+			}
+			heavy_cruiser = {
+				max_organisation = 10
+			}
+		}
+        milestone_2 = {
+			naval_retreat_speed = 0.1
+		}
+		milestone_3 = {
+			light_cruiser = {
+				surface_detection = 0.1
+				surface_visibility = -0.1
+			}
+			heavy_cruiser = {
+				surface_detection = 0.1
+				surface_visibility = -0.1
+			}
+		}
+		milestone_4 = {
+			naval_retreat_speed = 0.05
+			light_cruiser = {
+				naval_speed = 0.1
+			}
+			heavy_cruiser = {
+				naval_speed = 0.1
+			}
+		}
+		milestone_5 = {
+			light_cruiser = {
+				surface_detection = 0.15
+			}
+			heavy_cruiser = {
+				surface_detection = 0.15
+			}
+		}
+    }
+}
+
+large_screens = {
+    track = cruisers
+    name = SUBDOCTRINE_CRUISER_LARGE_SCREENS
+    description = SUBDOCTRINE_CRUISER_LARGE_SCREENS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 95
+            original_tag = ENG
+        }
+    }
+
+    # EFFECTS
+	light_cruiser = {
+		max_organisation = 10
+		lg_attack = 0.05
+	}
+
+    rewards = {
+		milestone_1 = {
+			screening_efficiency = 0.10
+		}
+        milestone_2 = {
+			light_cruiser = {
+				lg_attack = 0.1
+				naval_light_gun_hit_chance_factor = 0.05
+			}
+		}
+		milestone_3 = {
+			light_cruiser = {
+				anti_air_attack = 0.1
+				armor_value = 0.05
+			}
+		}
+		milestone_4 = {
+			light_cruiser = {
+				naval_light_gun_hit_chance_factor = 0.15
+			}
+		}
+		milestone_5 = {
+			light_cruiser = {
+				max_organisation = 10
+				armor_value = 0.1
+			}
+		}
+    }
+}
+
+treaty_cruisers = {
+    track = cruisers
+    name = SUBDOCTRINE_CRUISER_TREATY_CRUISERS
+    description = SUBDOCTRINE_CRUISER_TREATY_CRUISERS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 95
+            original_tag = ENG
+        }
+    }
+
+    # EFFECTS
+	heavy_cruiser = {
+		max_organisation = 10
+	}
+	equipment_bonus ={
+		ship_hull_heavy_cruiser = {
+			build_cost_ic = -0.1
+			instant = yes
+		}
+	}
+
+    rewards = {
+		milestone_1 = {
+			heavy_cruiser = {
+				hg_attack = 0.1
+				armor_value = 0.1
+			}
+		}
+        milestone_2 = {
+			heavy_cruiser = {
+				anti_air_attack = 0.15
+				lg_attack = 0.1
+			}
+		}
+		milestone_3 = {
+			light_cruiser = {
+				max_organisation = 10
+				armor_value = 0.05
+			}
+		}
+		milestone_4 = {
+			light_cruiser = {
+				hg_attack = 0.05
+				hg_armor_piercing = 0.1
+			}
+		}
+		milestone_5 = {
+			light_cruiser = {
+				max_strength_factor = 0.3
+				armor_value = 0.1
+			}
+		}
+    }
+}
+
+cruiser_killers = {
+    track = cruisers
+    name = SUBDOCTRINE_CRUISER_CRUISER_KILLERS
+    description = SUBDOCTRINE_CRUISER_CRUISER_KILLERS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 95
+            original_tag = ENG
+        }
+    }
+	
+	mastery = {
+        multiplier = 6.0 # TODO - balance this number
+        sub_units = {
+            heavy_cruiser
+			battle_cruiser
+        }
+    }
+
+    # EFFECTS
+	battle_cruiser = {
+		max_organisation = 10
+		hg_attack = 0.1
+	}
+	heavy_cruiser = {
+		max_organisation = 10
+		hg_attack = 0.1
+	}
+
+    rewards = {
+		milestone_1 = {
+			naval_critical_score_chance_factor = 0.1
+		}
+        milestone_2 = {
+			battle_cruiser = {
+				hg_attack = 0.1
+			}
+			heavy_cruiser = {
+				hg_attack = 0.05
+				surface_detection = 0.1
+			}
+		}
+		milestone_3 = {
+			battle_cruiser = {
+				armor_value = 0.2
+			}
+			heavy_cruiser = {
+				armor_value = 0.2
+			}
+		}
+		milestone_4 = {
+			battle_cruiser = {
+				hg_attack = 0.1
+			}
+			heavy_cruiser = {
+				hg_attack = 0.1
+			}
+		}
+		milestone_5 = {
+			battle_cruiser = {
+				max_organisation = 10
+				lg_attack = 0.1
+			}
+			heavy_cruiser = {
+				max_organisation = 10
+				lg_attack = 0.1
+			}
+		}
+    }
+}
+
+anti_aircraft_cruisers = {
+	track = cruisers
+    name = SUBDOCTRINE_SCREEN_ANTI_AIRCRAFT_CRUISERS
+    description = SUBDOCTRINE_SCREEN_ANTI_AIRCRAFT_CRUISERS_DESC
+    icon = GFX_doctrine_massed_strikes_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+   		always = yes
+    }
+
+    visible = {
+    	has_dlc = "No Compromise, No Surrender"
+    }
+    navy_anti_air_attack_factor = 0.1
+	light_cruiser = {
+        max_strength_factor = 0.1
+    }
+    heavy_cruiser = {
+        max_strength_factor = 0.15
+    }
+
+    rewards = {
+    	calibrated_deck_guns = {
+    		light_cruiser = {
+    			anti_air_attack = 0.2
+    		}
+    	}
+    	priority_air_targets = {
+    		heavy_cruiser = {
+    			anti_air_attack = 0.2
+    		}
+    	}
+    	evasion_techniques = {
+    		heavy_cruiser = {
+    			naval_speed = 0.1
+    			max_organisation = 10
+    		}
+    		light_cruiser = {
+    			naval_speed = 0.1
+    			max_organisation = 10
+    		}
+    	}
+    	air_interdiction_screening = {
+    		light_cruiser = {
+    			anti_air_attack = 0.1
+    			lg_attack = 0.05
+    		}
+			heavy_cruiser = {
+    			anti_air_attack = 0.1
+    			lg_attack = 0.1
+    		}
+    	}
+    	sustained_engagements = {
+    		light_cruiser = {
+    			armor_value = 0.1
+    		}
+    		heavy_cruiser = {
+    			armor_value = 0.1
+    		}
+    	}
+    }
+}
+

@@ -4,9 +4,10 @@ capital_ships = {
     icon = "GFX_doctrine_milestone_ships_naval"
     icon_frame = "GFX_doctrine_decor_naval"
     mastery = {
-        multiplier = 8.0 # TODO - balance this number
-        equipment = {
-            capital_ship
+        multiplier = 10.0 # TODO - balance this number
+        sub_units = {
+            battleship
+			battle_cruiser
         }
     }
 }
@@ -24,15 +25,29 @@ carriers = {
     }
 }
 
+cruisers = {
+    name = DOCTRINE_TRACK_CRUISERS
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 6.0 # TODO - balance this number
+        sub_units = {
+            heavy_cruiser
+			light_cruiser
+        }
+    }
+}
+
 screens = {
     name = DOCTRINE_TRACK_SCREENS
     background = "GFX_screens_bg"
     icon = "GFX_doctrine_milestone_screens_naval"
     icon_frame = "GFX_doctrine_decor_naval"
     mastery = {
-        multiplier = 4.0 # TODO - balance this number
-        equipment = {
-            screen_ship
+        multiplier = 5.0 # TODO - balance this number
+        sub_units = {
+            destroyer
         }
     }
 }
@@ -43,9 +58,89 @@ submarines = {
     icon = "GFX_doctrine_milestone_submarine_naval"
     icon_frame = "GFX_doctrine_decor_naval"
     mastery = {
-        multiplier = 4.0 # TODO - balance this number
+        multiplier = 10.0 # TODO - balance this number
         equipment = {
             submarine
+        }
+    }
+}
+
+naval_construction = {
+    name = DOCTRINE_TRACK_CONSTRUCTION
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 3.0 # TODO - balance this number
+        equipment = {
+			carrier
+			capital_ship
+            screen_ship
+			support_ship
+        }
+    }
+}
+
+naval_support = {
+    name = DOCTRINE_TRACK_SUPPORT
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 3.0 # TODO - balance this number
+        equipment = {
+			carrier
+			capital_ship
+            screen_ship
+			support_ship
+        }
+    }
+}
+
+power_projection = {
+    name = DOCTRINE_TRACK_POWER_PROJECTION
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 3.0 # TODO - balance this number
+        equipment = {
+			carrier
+			capital_ship
+            screen_ship
+			support_ship
+        }
+    }
+}
+
+naval_training = {
+    name = DOCTRINE_TRACK_TRAINING
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 3.0 # TODO - balance this number
+        equipment = {
+			carrier
+			capital_ship
+            screen_ship
+			support_ship
+        }
+    }
+}
+
+naval_operations = {
+    name = DOCTRINE_TRACK_OPERATIONS
+    background = "GFX_screens_bg"
+    icon = "GFX_doctrine_milestone_screens_naval"
+    icon_frame = "GFX_doctrine_decor_naval"
+    mastery = {
+        multiplier = 3.0 # TODO - balance this number
+        equipment = {
+			carrier
+			capital_ship
+            screen_ship
+			support_ship
         }
     }
 }

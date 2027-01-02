@@ -49,6 +49,12 @@
  NOM_event.2.d:0 "The naval exercise that has been held in the last few weeks has come to an end. Now we can utilize the knowledge earned during it to advance our navy to new standards."
  NOM_event.2.a:0 "This was a worthwhile effort."
  
+ nom_naval_invasion_preparation:0 "Naval Invasion Preparation"
+ nom_naval_invasion_preparation_desc:0 "An opposed landing can be the pivotal point in any war. Whether defending or attacking, the success of such an operation comes from careful planning and preparation."
+ nom_prepare_for_imminent_landing:0 "Prepare for imminent Landings in [FROM.GetName]"
+ 
+ nom_prepared_defense_modifier:0 "Concentrate Coastal Forces"
+ 
  tooltip_raid_category_amphibious_assault_preparation_raids:0 "§YNaval Invasion Preparation Raids§! \nOperations in preparation of Amphibious Operations, especially when enemy opposition is expected."
  raid_category_amphibious_assault_preparation_raids:0 "Naval Invasion Preparation Raid"
  raid_type_large_landing_barge_raid:0 "Prepare for Large Landing"

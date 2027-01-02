@@ -1,0 +1,418 @@
+line_of_battle = {
+    track = capital_ships
+    name = SUBDOCTRINE_LINE_OF_BATTLE
+    description = SUBDOCTRINE_LINE_OF_BATTLE_DESC
+    icon = GFX_doctrine_grand_battlefleet_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 75
+            OR = {
+                original_tag = ENG
+                original_tag = USA
+                original_tag = JAP
+                original_tag = ITA
+                original_tag = SOV
+            }
+        }
+    }
+
+    # EFFECTS
+	naval_coordination = 0.05
+	naval_has_potf_in_combat_attack = 0.10
+
+    rewards = {
+        flagships={
+            battleship= {
+                max_organisation = 15
+            }
+			battle_cruiser = {
+				max_organisation = 15
+			}
+        }
+        ordnance_handling_training = {
+			battleship = {
+				hg_attack = 0.05
+				hg_armor_piercing = 0.05
+			}
+			battle_cruiser = {
+				hg_attack = 0.05
+				hg_armor_piercing = 0.05
+			}
+        }
+        blue_water_logistics = { #TODO see if these make sense
+            battleship = {
+				max_organisation = 15
+			}
+			battle_cruiser = {
+				max_organisation = 10
+			}
+        }
+        bulkhead_drills = {
+            battleship = {
+				naval_torpedo_damage_reduction_factor = 0.15
+			}
+			battle_cruiser = {
+				naval_torpedo_damage_reduction_factor = 0.1
+			}
+        }
+        modernized_line_of_battle={
+            battleship = {
+				max_organisation = 20
+			}
+			battle_cruiser = {
+                max_organisation = 15
+            }
+        }
+    }
+}
+
+battlecruiser_supremacy = {
+    track = capital_ships
+    name = SUBDOCTRINE_BATTLECRUISER_SUPREMACY
+    description = SUBDOCTRINE_BATTLECRUISER_SUPREMACY_DESC
+    icon = GFX_doctrine_battlecruiser_supremacy_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 75
+            original_tag = FRA
+        }
+    }
+
+    # EFFECTS
+	naval_supply_consumption_factor = -0.05
+	naval_critical_score_chance_factor = 0.03
+
+    rewards = {
+        ship_of_the_line={
+            battle_cruiser= {
+                max_organisation = 20
+            }
+        }
+        coordinated_strike_protocol = {
+			battle_cruiser = {
+				hg_attack = 0.10
+				lg_attack = 0.05
+			}
+			battleship = {
+				lg_attack = 0.05
+			}
+        }
+        open_water_patrolling = {
+            battle_cruiser = {
+				surface_detection = 0.1
+			}
+        }
+        planning_at_speed = {
+			battle_cruiser = {
+				naval_speed = 0.15
+			}
+        }
+        capital_drills={
+			battle_cruiser= {
+                max_strength_factor = 0.1
+            }
+        }
+    }
+}
+
+armored_raiders = {
+    track = capital_ships
+    name = SUBDOCTRINE_ARMORED_RAIDERS
+    description = SUBDOCTRINE_ARMORED_RAIDERS_DESC
+    icon = GFX_doctrine_capital_ship_raiders_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+        modifier = {
+            factor = 50
+            original_tag = GER
+        }
+    }
+
+    # EFFECTS
+	naval_supply_consumption_factor = -0.10
+	screening_without_screens = 0.10
+
+    rewards = {
+        expert_reconnaissance={
+			heavy_cruiser= {
+                surface_detection = 0.1
+            }
+            battle_cruiser= {
+				surface_detection = 0.05
+                surface_visibility = -0.05
+            }
+			battleship = {
+				surface_visibility = -0.1
+			}
+        }
+        speed_trials = {
+            heavy_cruiser= {
+                naval_speed = 0.15
+            }
+            battle_cruiser= {
+                naval_speed = 0.15
+            }
+			battleship = {
+				naval_speed = 0.05
+			} 
+        }
+        modernized_officer_education = {
+            battle_cruiser= {
+                max_organisation = 5
+            }
+			battleship = {
+				max_organisation = 5
+			}
+        }
+        capital_raiders = {
+            battleship = {
+				max_organisation = 25
+				convoy_raiding_coordination = 0.25
+				surface_detection = 0.10
+			}
+			battle_cruiser = {
+				max_organisation = 25
+				convoy_raiding_coordination = 0.25
+				surface_detection = 0.15
+			}
+			heavy_cruiser = {
+				max_organisation = 15
+				convoy_raiding_coordination = 0.2
+				surface_detection = 0.10
+			}
+        }
+        crisis_management={
+            screening_without_screens = 0.15
+        }
+    }
+}
+
+coastal_defence_fleet = {
+    track = capital_ships
+    name = SUBDOCTRINE_COASTAL_DEFENCE
+    description = SUBDOCTRINE_COASTAL_DEFENCE_DESC
+    icon = GFX_doctrine_floating_fortress_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+
+    ai_will_do = { }
+	
+	mastery = {
+        multiplier = 8.0 # TODO - balance this number
+        sub_units = {
+            battleship
+			battle_cruiser
+			heavy_cruiser
+        }
+    }
+
+    # EFFECTS
+	naval_supply_consumption_factor = -0.15
+	navy_max_range_factor = -0.10
+
+    rewards = {
+        aging_navy={
+            modifier = { refit_speed = 0.15 }
+        }
+        casemate_upgrades = {
+            equipment_bonus = {
+                ship_hull_cruiser_coastal_defense_ship = {
+                    anti_air_attack = 0.15
+                    lg_attack = 0.05
+                    instant = yes
+                }
+            }
+        }
+        escort_duties= {
+            heavy_cruiser= {
+                sub_detection = 0.15
+            }
+        }
+        hail_of_fire = {
+            equipment_bonus = {
+                ship_hull_cruiser_coastal_defense_ship = {
+                    hg_attack = 0.1
+                    lg_attack = 0.05
+                    instant = yes
+                }
+            }
+        }
+        spare_part_logistics={
+            modifier = {
+				refit_ic_cost = -0.1
+			}
+        }
+    }
+}
+
+naval_gunfire_support = {
+    track = capital_ships
+    name = SUBDOCTRINE_NAVAL_GUNFIRE_SUPPORT
+    description = SUBDOCTRINE_NAVAL_GUNFIRE_SUPPORT_DESC
+    icon = GFX_doctrine_naval_gunfire_support_medium 
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    visible = {
+        has_dlc = "No Compromise, No Surrender"
+    }
+
+    ai_will_do = { }
+
+	shore_bombardment_bonus = 0.15
+
+    rewards = {
+        landing_lane_clearance = {
+            modifier = { 
+				naval_mine_hit_chance = -0.10
+				mines_sweeping_by_fleets_factor = 0.10
+            }
+        }
+
+        inshore_aa_screen = {		
+			battleship = {
+				anti_air_attack = 0.15
+			}
+			battle_cruiser = {
+				anti_air_attack = 0.15
+			}				
+
+        }
+
+        joint_operations= {
+        	naval_invasion_planning_bonus_speed = 0.1
+        }
+
+        floating_base={
+            modifier = {
+        		navy_casualty_on_hit = -0.1
+        		navy_casualty_on_sink = -0.1
+    			floating_harbor_supply = 0.15
+        	}
+        }
+
+        green_water_operations={
+    		battleship = {
+    			surface_visibility = -0.05
+			}
+			battle_cruiser = {
+    			surface_visibility = -0.05
+			}
+			naval_coordination = 0.1
+   		}
+   	}
+}
+
+
+battleship_antiair_screen = {
+    track = capital_ships
+    name = SUBDOCTRINE_BATTLESHIP_ANTIAIR_SCREEN
+    description = SUBDOCTRINE_BATTLESHIP_ANTIAIR_SCREEN_DESC
+    icon = GFX_doctrine_battleship_antiair_screen_medium 
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    visible = {
+    	has_dlc = "No Compromise, No Surrender"
+    }
+
+    navy_anti_air_attack_factor = 0.1
+
+    rewards = {
+
+    	all_seas_anti_aircraft = {
+    		battleship = {
+    			anti_air_attack = 0.1
+    		}
+    		battle_cruiser = {
+    			anti_air_attack = 0.1
+    		}
+    	}
+
+    	efficient_navigation = {
+    		battleship = {
+    			fuel_consumption = -0.1
+    		}
+    	}
+
+    	broad_air_cover = {
+    		battleship = {
+    			max_organisation = 15
+    			surface_detection = 0.05
+    		}
+    		battle_cruiser = {
+    			max_organisation = 15
+    			surface_detection = 0.05
+    		}
+    	}
+    	inaccessible_skies = {
+            battleship = {
+                anti_air_attack = 0.15
+                lg_attack = 0.05
+            }
+            battle_cruiser = {
+                anti_air_attack = 0.15
+                lg_attack = 0.05
+            }
+        }
+
+    	capital_screens = {
+    		equipment_bonus = {
+    			ship_hull_heavy = {
+    				armor_value = 0.1
+    				max_strength = 0.05
+    				instant = yes
+    			}
+				ship_hull_battlecruiser = {
+    				armor_value = 0.1
+    				max_strength = 0.05
+    				instant = yes
+    			}
+    		}
+    	}
+    }
+}
+
+
+

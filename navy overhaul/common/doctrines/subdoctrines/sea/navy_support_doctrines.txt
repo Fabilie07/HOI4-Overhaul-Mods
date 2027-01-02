@@ -1,0 +1,245 @@
+dispersed_network = {
+    track = naval_support
+    name = SUBDOCTRINE_SUPPORT_DISPERSED_NETWORK
+    description = SUBDOCTRINE_SUPPORT_DISPERSED_NETWORK_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	naval_general_support_factor = 0.1
+	naval_repair_support_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			support_ship = {
+				surface_visibility = -0.05
+			}
+			repair_ship = {
+				surface_visibility = -0.05
+			}
+		}
+		milestone_2 = {
+			naval_general_support_factor = 0.05
+			naval_repair_support_factor = 0.05
+		}
+		milestone_3 = {
+			support_ship = {
+				naval_speed = 0.15
+				fuel_consumption = -0.1
+			}
+			repair_ship = {
+				naval_speed = 0.15
+				fuel_consumption = -0.1
+			}
+		}
+		milestone_4 = {
+			naval_general_support_factor = 0.15
+		}
+		milestone_5 = {
+			naval_repair_support_factor = 0.15
+		}
+	}
+}
+
+integrated_suppliers = {
+    track = naval_support
+    name = SUBDOCTRINE_SUPPORT_INTEGRATED_SUPPLIERS
+    description = SUBDOCTRINE_SUPPORT_INTEGRATED_SUPPLIERS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	naval_general_support_value_factor = 0.1
+	naval_repair_support_value_factor = 0.1
+
+    rewards = {
+		milestone_1 = {
+			naval_morale_factor = 0.1
+		}
+		milestone_2 = {
+			naval_general_support_value_factor = 0.05
+			naval_repair_support_value_factor = 0.05
+		}
+		milestone_3 = {
+			equipment_bonus = {
+				support_ship_hull = {
+					build_cost_ic = -0.2
+					instant = yes
+				}
+				repair_ship_hull = {
+					build_cost_ic = -0.2
+					instant = yes
+				}
+			}
+		}
+		milestone_4 = {
+			naval_general_support_value_factor = 0.15
+		}
+		milestone_5 = {
+			naval_repair_support_value_factor = 0.15
+		}
+	}
+}
+
+specialized_ships = {
+    track = naval_support
+    name = SUBDOCTRINE_SUPPORT_SPECIALIZED_SHIPS
+    description = SUBDOCTRINE_SUPPORT_SPECIALIZED_SHIPS_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	equipment_bonus = {
+		ship_hull_auxiliary = {
+			build_cost_ic = -0.1
+			instant = yes
+		}
+	}
+
+    rewards = {
+		milestone_1 = {
+			mine_layer = {
+				mines_planting = 0.25
+			}
+			mine_sweeper = {
+				mines_sweeping = 0.25
+			}
+		}
+		milestone_2 = {
+			equipment_bonus = {
+				ship_hull_auxiliary = {
+					naval_speed = 0.1
+					surface_visibility = -0.05
+					instant = yes
+				}
+			}
+		}
+		milestone_3 = {
+			seaplane_tender = {
+				max_organisation = 40
+				max_strength = 50
+			}
+		}
+		milestone_4 = {
+			rocket_barge = {
+				hg_attack = 0.3
+			}
+		}
+		milestone_5 = {
+			mine_layer = {
+				max_organisation = 20
+			}
+			mine_sweeper = {
+				max_organisation = 20
+			}
+		}
+	}
+}
+
+oceangoing_supply_fleet = {
+    track = naval_support
+    name = SUBDOCTRINE_SUPPORT_OCEANGOING_SUPPLY_FLEET
+    description = SUBDOCTRINE_SUPPORT_OCEANGOING_SUPPLY_FLEET_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	navy_max_range = 200
+
+    rewards = {
+		milestone_1 = {
+			navy_max_range_factor = 0.1
+		}
+		milestone_2 = {
+			naval_supply_consumption_factor = -0.1
+		}
+		milestone_3 = {
+			navy_max_range = 300
+		}
+		milestone_4 = {
+			navy_max_range_factor = 0.1
+		}
+		milestone_5 = {
+			navy_org_factor = 0.15
+		}
+	}
+}
+
+coastal_supply_fleet = {
+    track = naval_support
+    name = SUBDOCTRINE_SUPPORT_COASTAL_SUPPLY_FLEET
+    description = SUBDOCTRINE_SUPPORT_COASTAL_SUPPLY_FLEET_DESC
+    icon = GFX_doctrine_convoy_sailing_medium
+
+    xp_cost = 20
+    xp_type = navy
+
+    available = {
+        always = yes
+    }
+
+    ai_will_do = { 
+        base = 1
+    }
+
+    # EFFECTS
+	convoy_escort_efficiency = 0.1
+
+    rewards = {
+		milestone_1 = {
+			naval_morale_factor = 0.1
+		}
+		milestone_2 = {
+			naval_supply_consumption_factor = -0.1
+		}
+		milestone_3 = {
+			naval_morale_factor = 0.1
+		}
+		milestone_4 = {
+			naval_supply_consumption_factor = -0.1
+		}
+		milestone_5 = {
+			navy_org_factor = 0.15
+		}
+	}
+}

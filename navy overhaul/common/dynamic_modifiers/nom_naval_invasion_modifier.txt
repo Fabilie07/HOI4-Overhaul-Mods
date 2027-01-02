@@ -1,8 +1,18 @@
 large_landing_ship_modifier = {
 	enable = { always = yes }
+	icon = GFX_idea_AUS_naval_efficiency_idea
 
 	no_supply_grace = 36
 	amphibious_invasion = 0.5
 	amphibious_invasion_defence = 0.2
 	coastal_bunker_effectiveness_factor = -0.5
+}
+
+nom_prepared_defense_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_fortify_the_borders
+
+	naval_invasion_penalty = 0.25
+	coastal_bunker_effectiveness_factor = 0.2
+	dig_in_speed_factor = 0.1
 }

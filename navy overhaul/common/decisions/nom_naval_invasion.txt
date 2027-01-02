@@ -1,0 +1,54 @@
+nom_naval_invasion_preparation = {
+	nom_prepare_for_imminent_landing = {
+		icon = generic_protection
+		on_map_mode = map_and_decisions_view
+		
+		state_target = any_controlled_state
+		target_trigger = {
+			FROM = {
+				is_coastal = yes
+				NOT = {
+					has_dynamic_modifier = nom_prepared_defense_modifier
+				}
+				
+				# any_enemy_country = {
+					# has_naval_invasion_against_state = PREV
+					
+					# ROOT = {
+						# intel_level_over = {
+							# target = PREV
+							# army_intel > 0.5
+							# navy_intel > 0.5
+						# }
+					# }
+				# }
+			}
+		}
+		
+		custom_cost_trigger = {
+			command_power > 14
+		}
+		custom_cost_text = decision_cost_CP_15
+		
+		days_remove = 5
+		
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+			}
+		}
+		
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = nom_prepared_defense_modifier
+					days = 90
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+	}
+}

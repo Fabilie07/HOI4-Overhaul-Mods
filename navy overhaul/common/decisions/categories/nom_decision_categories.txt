@@ -34,4 +34,4 @@ nom_naval_academy_decisions = {
 	priority = 897
 }
 
-# nom_naval_invasion_preparation = { }
+nom_naval_invasion_preparation = { }
